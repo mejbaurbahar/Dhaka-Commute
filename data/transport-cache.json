@@ -13,7 +13,7 @@
     "fareMax": 100,
     "topSpeedKmh": 100,
     "stations": 17,
-    "fetchedAt": "2026-11-22T20:31:19.659Z",
+    "fetchedAt": "2026-11-29T21:30:29.943Z",
     "source": "dmtcl.gov.bd (static schedule)"
   },
   "brtaFares": {
@@ -25,7 +25,7 @@
     "minimumMinibusFare": 8,
     "effectiveDate": "2026-09-23",
     "source": "BRTA circular dated 23 September 2026",
-    "fetchedAt": "2026-11-22T20:31:19.659Z"
+    "fetchedAt": "2026-11-29T21:30:29.943Z"
   },
   "launchRoutes": {
     "routes": [
@@ -111,7 +111,7 @@
       }
     ],
     "totalRoutes": 67,
-    "fetchedAt": "2026-11-22T20:31:19.660Z",
+    "fetchedAt": "2026-11-29T21:30:29.944Z",
     "source": "biwtc.gov.bd"
   },
   "trainFaresSpotCheck": {
@@ -121,13 +121,13 @@
     "maxTicketsPerOrder": "4",
     "tripSearchDayLimit": 10,
     "totalStations": 263,
-    "totalTrainNames": 166,
+    "totalTrainNames": 164,
     "seniorCitizenDiscount": 25,
     "seniorCitizenAge": 65,
-    "fetchedAt": "2026-11-22T20:31:20.387Z",
+    "fetchedAt": "2026-11-29T21:30:30.894Z",
     "source": "railspaapi.shohoz.com/handshake"
   },
-  "_refreshedAt": "2026-11-22T20:31:25.820Z",
+  "_refreshedAt": "2026-11-29T21:30:36.925Z",
   "trainRoutes": {
     "routes": [
       {
@@ -4173,7 +4173,7 @@
       }
     ],
     "totalTrains": 134,
-    "fetchedAt": "2026-11-22T20:31:25.820Z",
+    "fetchedAt": "2026-11-29T21:30:36.925Z",
     "source": "railspaapi.shohoz.com"
   }
 }
