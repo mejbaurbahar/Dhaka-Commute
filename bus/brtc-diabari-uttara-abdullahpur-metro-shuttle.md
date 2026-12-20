@@ -3,15 +3,17 @@
 > Official route profile, stops list, and commuter travel info for BRTC Diabari-Uttara-Abdullahpur (Metro Shuttle) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Diabari-Uttara-Abdullahpur (Metro Shuttle) (বিআরটিসি দিয়াবাড়ী-উত্তরা-আব্দুল্লাহপুর)
-- **Total Stops**: 4 stops
+- **Total Stops**: 6 stops
 - **Origin / Starting Terminal**: diabari_metro
 - **Destination Terminal**: abdullahpur
 
 ## Complete Stop Sequence
 1. **diabari_metro**
-2. **uttara**
-3. **house_building**
-4. **abdullahpur**
+2. **uttara_sector7**
+3. **uttara_sector5**
+4. **uttara**
+5. **house_building**
+6. **abdullahpur**
 
 ---
 ### How to Ride & Fares

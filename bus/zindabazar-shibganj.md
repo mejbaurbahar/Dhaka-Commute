@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Zindabazar–Shibganj operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Zindabazar–Shibganj (জিন্দাবাজার–শিবগঞ্জ)
-- **Total Stops**: 11 stops
+- **Total Stops**: 13 stops
 - **Origin / Starting Terminal**: zindabazar
 - **Destination Terminal**: shibganj_syl
 
@@ -12,13 +12,15 @@
 2. **kazir_bazar**
 3. **bondor_bazar_syl**
 4. **taltola_syl**
-5. **ambarkhana**
-6. **chouhatta**
-7. **dorgah_gate**
-8. **kumarpara_syl**
-9. **medical_syl**
-10. **tilagor**
-11. **shibganj_syl**
+5. **chouhatta**
+6. **ambarkhana**
+7. **pathantula**
+8. **dorgah_gate**
+9. **uposhohor_syl**
+10. **kumarpara_syl**
+11. **medical_syl**
+12. **tilagor**
+13. **shibganj_syl**
 
 ---
 ### How to Ride & Fares

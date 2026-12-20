@@ -3,23 +3,47 @@
 > Official route profile, stops list, and commuter travel info for Raida Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Raida Paribahan (রাইদা পরিবহন)
-- **Total Stops**: 12 stops
+- **Total Stops**: 36 stops
 - **Origin / Starting Terminal**: diabari
 - **Destination Terminal**: postagola
 
 ## Complete Stop Sequence
 1. **diabari**
 2. **uttara**
-3. **airport**
-4. **khilkhet**
-5. **kuril**
-6. **notun_bazar**
-7. **badda**
-8. **rampura**
-9. **malibagh**
-10. **sayedabad**
-11. **jatrabari**
-12. **postagola**
+3. **uttara_sector5**
+4. **uttara_sector7**
+5. **azampur**
+6. **rajlakshmi**
+7. **rajlakshmi_crossing**
+8. **jashimuddin**
+9. **jasimuddin_square**
+10. **airport**
+11. **kawla**
+12. **khilkhet**
+13. **kuril_chourasta**
+14. **kuril**
+15. **notun_bazar**
+16. **bashtola**
+17. **shahjadpur**
+18. **uttar_badda**
+19. **badda_link_road**
+20. **badda**
+21. **madhya_badda**
+22. **merul**
+23. **rampura**
+24. **rampura_bazar**
+25. **hazipara**
+26. **khidma_hospital**
+27. **malibagh_railgate**
+28. **moghbazar_crossing**
+29. **mouchak**
+30. **malibagh**
+31. **sayedabad**
+32. **janapath_moor**
+33. **jatrabari**
+34. **dholairpar**
+35. **jurain**
+36. **postagola**
 
 ---
 ### How to Ride & Fares

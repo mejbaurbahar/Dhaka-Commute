@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Boishaki Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Boishaki Paribahan (বৈশাখী পরিবহন)
-- **Total Stops**: 19 stops
+- **Total Stops**: 30 stops
 - **Origin / Starting Terminal**: gabtoli
 - **Destination Terminal**: motijheel
 
@@ -11,22 +11,33 @@
 1. **gabtoli**
 2. **mazar_road**
 3. **technical**
-4. **kallyanpur**
-5. **shyamoli**
-6. **college_gate**
-7. **asad_gate**
-8. **dhanmondi27**
-9. **dhanmondi32**
-10. **kalabagan**
-11. **science_lab**
-12. **katabon**
-13. **shahbag**
-14. **matsya_bhaban**
-15. **high_court**
-16. **press_club**
-17. **paltan**
-18. **gulistan**
-19. **motijheel**
+4. **darussalam**
+5. **kallyanpur**
+6. **shyamoli**
+7. **shishu_mela**
+8. **college_gate**
+9. **chinese**
+10. **asad_gate**
+11. **dhanmondi27**
+12. **shukrabad**
+13. **dhanmondi32**
+14. **kalabagan**
+15. **city_college**
+16. **science_lab**
+17. **bata_signal**
+18. **katabon**
+19. **shahbag**
+20. **high_court**
+21. **matsya_bhaban**
+22. **engineering_institute**
+23. **press_club**
+24. **paltan**
+25. **gpo**
+26. **golap_shah_mazar**
+27. **gulistan**
+28. **ittefaq_moor**
+29. **dainik_bangla_moor**
+30. **motijheel**
 
 ---
 ### How to Ride & Fares

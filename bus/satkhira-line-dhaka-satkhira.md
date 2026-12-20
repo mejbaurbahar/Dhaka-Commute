@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Satkhira Line (Dhaka-Satkhira) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Satkhira Line (Dhaka-Satkhira) (সাতক্ষীরা লাইন (ঢাকা-সাতক্ষীরা))
-- **Total Stops**: 6 stops
+- **Total Stops**: 7 stops
 - **Origin / Starting Terminal**: sayedabad
 - **Destination Terminal**: satkhira
 
@@ -11,9 +11,10 @@
 1. **sayedabad**
 2. **magura**
 3. **jessore**
-4. **navaron**
-5. **kalaroa**
-6. **satkhira**
+4. **jhikargacha**
+5. **navaron**
+6. **kalaroa**
+7. **satkhira**
 
 ---
 ### How to Ride & Fares

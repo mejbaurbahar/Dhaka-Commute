@@ -3,18 +3,19 @@
 > Official route profile, stops list, and commuter travel info for BRTC Khulna-Chittagong (AC) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Khulna-Chittagong (AC) (বিআরটিসি খুলনা-চট্টগ্রাম (এসি))
-- **Total Stops**: 7 stops
+- **Total Stops**: 8 stops
 - **Origin / Starting Terminal**: khulna
 - **Destination Terminal**: chittagong
 
 ## Complete Stop Sequence
 1. **khulna**
 2. **bagerhat**
-3. **barisal**
-4. **bhola**
-5. **noakhali**
-6. **feni**
-7. **chittagong**
+3. **pirojpur**
+4. **barisal**
+5. **bhola**
+6. **noakhali**
+7. **feni**
+8. **chittagong**
 
 ---
 ### How to Ride & Fares

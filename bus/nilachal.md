@@ -3,18 +3,21 @@
 > Official route profile, stops list, and commuter travel info for Nilachal operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Nilachal (নীলাচল)
-- **Total Stops**: 7 stops
+- **Total Stops**: 10 stops
 - **Origin / Starting Terminal**: gabtoli
 - **Destination Terminal**: aricha_ghat
 
 ## Complete Stop Sequence
 1. **gabtoli**
-2. **technical**
-3. **hemayetpur**
-4. **savar**
-5. **nabinagar_bazar**
-6. **manikganj_bazar**
-7. **aricha_ghat**
+2. **mazar_road**
+3. **technical**
+4. **hemayetpur**
+5. **bank_town**
+6. **nabinagar_savar**
+7. **savar**
+8. **nabinagar_bazar**
+9. **manikganj_bazar**
+10. **aricha_ghat**
 
 ---
 ### How to Ride & Fares

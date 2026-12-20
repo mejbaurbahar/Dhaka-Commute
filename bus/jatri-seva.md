@@ -3,24 +3,35 @@
 > Official route profile, stops list, and commuter travel info for Jatri Seva operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Jatri Seva (যাত্রী সেবা)
-- **Total Stops**: 13 stops
+- **Total Stops**: 24 stops
 - **Origin / Starting Terminal**: jatrabari
-- **Destination Terminal**: mirpur10
+- **Destination Terminal**: mirpur9
 
 ## Complete Stop Sequence
 1. **jatrabari**
-2. **sayedabad**
-3. **tikatuli**
-4. **gulistan**
-5. **paltan**
-6. **shahbag**
-7. **bangla_motor**
-8. **farmgate**
-9. **bijoy_sarani**
-10. **shewrapara**
-11. **kazipara**
-12. **mirpur2**
-13. **mirpur10**
+2. **janapath_moor**
+3. **sayedabad**
+4. **tikatuli**
+5. **gulistan**
+6. **golap_shah_mazar**
+7. **gpo**
+8. **paltan**
+9. **press_club**
+10. **high_court**
+11. **engineering_institute**
+12. **matsya_bhaban**
+13. **shahbag**
+14. **bangla_motor**
+15. **kawran_bazar**
+16. **bot_tola**
+17. **farmgate**
+18. **bijoy_sarani**
+19. **shewrapara**
+20. **kazipara**
+21. **mirpur10**
+22. **mirpur2**
+23. **mirpur8**
+24. **mirpur9**
 
 ---
 ### How to Ride & Fares

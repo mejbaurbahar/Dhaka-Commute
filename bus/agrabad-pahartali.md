@@ -3,20 +3,22 @@
 > Official route profile, stops list, and commuter travel info for Agrabad–Pahartali operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Agrabad–Pahartali (আগ্রাবাদ–পাহাড়তলী)
-- **Total Stops**: 9 stops
+- **Total Stops**: 11 stops
 - **Origin / Starting Terminal**: agrabad
 - **Destination Terminal**: pahartali
 
 ## Complete Stop Sequence
 1. **agrabad**
-2. **lalkhan_bazar**
-3. **gec_circle**
-4. **khulshi**
-5. **nasirabad_ctg**
-6. **sholoshahar**
-7. **muradpur**
-8. **foys_lake**
-9. **pahartali**
+2. **dampara**
+3. **lalkhan_bazar**
+4. **jubilee_road**
+5. **gec_circle**
+6. **khulshi**
+7. **nasirabad_ctg**
+8. **sholoshahar**
+9. **muradpur**
+10. **foys_lake**
+11. **pahartali**
 
 ---
 ### How to Ride & Fares

@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Dipon operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Dipon (দিপন)
-- **Total Stops**: 19 stops
+- **Total Stops**: 23 stops
 - **Origin / Starting Terminal**: tajmahal_road
 - **Destination Terminal**: arambagh
 
@@ -12,21 +12,25 @@
 2. **salimullah_road**
 3. **jakir_hossen_road**
 4. **shankar**
-5. **dhanmondi15**
-6. **jigatola**
-7. **city_college**
-8. **science_lab**
-9. **shahbag**
-10. **matsya_bhaban**
-11. **high_court**
-12. **press_club**
-13. **paltan**
-14. **baitul_mukarram**
-15. **gulistan**
-16. **motijheel**
-17. **dainik_bangla_moor**
-18. **ittefaq_moor**
-19. **arambagh**
+5. **star_kabab**
+6. **dhanmondi15**
+7. **jigatola**
+8. **city_college**
+9. **science_lab**
+10. **katabon**
+11. **bata_signal**
+12. **shahbag**
+13. **high_court**
+14. **matsya_bhaban**
+15. **engineering_institute**
+16. **press_club**
+17. **paltan**
+18. **baitul_mukarram**
+19. **gulistan**
+20. **ittefaq_moor**
+21. **dainik_bangla_moor**
+22. **motijheel**
+23. **arambagh**
 
 ---
 ### How to Ride & Fares

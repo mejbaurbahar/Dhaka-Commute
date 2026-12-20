@@ -3,32 +3,43 @@
 > Official route profile, stops list, and commuter travel info for Hazi Transport operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Hazi Transport (হাজী ট্রান্সপোর্ট)
-- **Total Stops**: 21 stops
+- **Total Stops**: 32 stops
 - **Origin / Starting Terminal**: mirpur12
-- **Destination Terminal**: azimpur
+- **Destination Terminal**: eden_college
 
 ## Complete Stop Sequence
 1. **mirpur12**
-2. **mirpur11**
-3. **mirpur10**
-4. **mirpur2**
-5. **mirpur1**
-6. **ansar_camp**
-7. **technical**
-8. **mazar_road**
-9. **kallyanpur**
-10. **shyamoli**
-11. **shishu_mela**
-12. **college_gate**
-13. **asad_gate**
-14. **dhanmondi27**
-15. **dhanmondi32**
-16. **shukrabad**
-17. **kalabagan**
-18. **city_college**
-19. **newmarket**
-20. **nilkhet**
-21. **azimpur**
+2. **pallabi**
+3. **purobi**
+4. **mirpur11**
+5. **mirpur10**
+6. **mirpur9**
+7. **mirpur8**
+8. **mirpur2**
+9. **sony_cinema**
+10. **mirpur1**
+11. **ansar_camp**
+12. **tolarbag**
+13. **bangla_college**
+14. **mazar_road**
+15. **technical**
+16. **darussalam**
+17. **kallyanpur**
+18. **shyamoli**
+19. **shishu_mela**
+20. **college_gate**
+21. **chinese**
+22. **asad_gate**
+23. **dhanmondi27**
+24. **shukrabad**
+25. **dhanmondi32**
+26. **kalabagan**
+27. **city_college**
+28. **bata_signal**
+29. **azimpur**
+30. **nilkhet**
+31. **newmarket**
+32. **eden_college**
 
 ---
 ### How to Ride & Fares

@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Nishorgo operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Nishorgo (নিসর্গ)
-- **Total Stops**: 17 stops
+- **Total Stops**: 20 stops
 - **Origin / Starting Terminal**: mirpur14
 - **Destination Terminal**: azimpur
 
@@ -14,17 +14,20 @@
 4. **shewrapara**
 5. **taltola**
 6. **agargaon**
-7. **asad_gate**
-8. **shyamoli**
-9. **mohammadpur**
-10. **shankar**
-11. **dhanmondi15**
-12. **jigatola**
-13. **science_lab**
-14. **newmarket**
-15. **nilkhet**
-16. **eden_college**
-17. **azimpur**
+7. **shyamoli**
+8. **shishu_mela**
+9. **college_gate**
+10. **asad_gate**
+11. **mohammadpur**
+12. **shankar**
+13. **star_kabab**
+14. **dhanmondi15**
+15. **jigatola**
+16. **science_lab**
+17. **newmarket**
+18. **nilkhet**
+19. **eden_college**
+20. **azimpur**
 
 ---
 ### How to Ride & Fares

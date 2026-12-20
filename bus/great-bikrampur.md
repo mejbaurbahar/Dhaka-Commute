@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Great Bikrampur operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Great Bikrampur (গ্রেট বিক্রমপুর)
-- **Total Stops**: 11 stops
+- **Total Stops**: 15 stops
 - **Origin / Starting Terminal**: gulistan
 - **Destination Terminal**: mawa
 
@@ -11,14 +11,18 @@
 1. **gulistan**
 2. **tikatuli**
 3. **sayedabad**
-4. **jatrabari**
-5. **jurain**
-6. **postagola**
-7. **keraniganj**
-8. **kuchimura**
-9. **nimtola**
-10. **sreenagar**
-11. **mawa**
+4. **janapath_moor**
+5. **jatrabari**
+6. **shanir_akhra**
+7. **shonir_akhra**
+8. **postagola**
+9. **jurain**
+10. **dholairpar**
+11. **keraniganj**
+12. **kuchimura**
+13. **nimtola**
+14. **sreenagar**
+15. **mawa**
 
 ---
 ### How to Ride & Fares

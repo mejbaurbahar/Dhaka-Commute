@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Rng Station–Modern More operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Rng Station–Modern More (রংপুর স্টেশন–মডার্ন মোড়)
-- **Total Stops**: 6 stops
+- **Total Stops**: 7 stops
 - **Origin / Starting Terminal**: rng_station
 - **Destination Terminal**: modern_more
 
@@ -11,9 +11,10 @@
 1. **rng_station**
 2. **rng_bus_stand**
 3. **zero_point_rng**
-4. **shapla_chattar**
-5. **dhap**
-6. **modern_more**
+4. **jail_mohar**
+5. **shapla_chattar**
+6. **dhap**
+7. **modern_more**
 
 ---
 ### How to Ride & Fares

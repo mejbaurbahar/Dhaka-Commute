@@ -3,14 +3,16 @@
 > Official route profile, stops list, and commuter travel info for Shyamoli Paribahan (Dhaka-Bandarban) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Shyamoli Paribahan (Dhaka-Bandarban) (শ্যামলী পরিবহন (ঢাকা-বান্দরবান))
-- **Total Stops**: 3 stops
+- **Total Stops**: 5 stops
 - **Origin / Starting Terminal**: sayedabad
 - **Destination Terminal**: bandarban
 
 ## Complete Stop Sequence
 1. **sayedabad**
-2. **chittagong**
-3. **bandarban**
+2. **comilla**
+3. **feni**
+4. **chittagong**
+5. **bandarban**
 
 ---
 ### How to Ride & Fares

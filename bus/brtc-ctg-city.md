@@ -3,19 +3,20 @@
 > Official route profile, stops list, and commuter travel info for BRTC Ctg City operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Ctg City (বিআরটিসি চট্টগ্রাম সিটি)
-- **Total Stops**: 8 stops
+- **Total Stops**: 9 stops
 - **Origin / Starting Terminal**: dampara
 - **Destination Terminal**: oxygen
 
 ## Complete Stop Sequence
 1. **dampara**
-2. **kotwali_ctg**
+2. **lalkhan_bazar**
 3. **agrabad**
-4. **lalkhan_bazar**
-5. **gec_circle**
-6. **sholoshahar**
-7. **muradpur**
-8. **oxygen**
+4. **kotwali_ctg**
+5. **jubilee_road**
+6. **gec_circle**
+7. **sholoshahar**
+8. **muradpur**
+9. **oxygen**
 
 ---
 ### How to Ride & Fares

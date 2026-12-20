@@ -3,18 +3,23 @@
 > Official route profile, stops list, and commuter travel info for BRTC Dhaka-Lakshmipur (AC) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Dhaka-Lakshmipur (AC) (বিআরটিসি ঢাকা-লক্ষ্মীপুর (এসি))
-- **Total Stops**: 7 stops
+- **Total Stops**: 12 stops
 - **Origin / Starting Terminal**: kamalapur
 - **Destination Terminal**: lakshmipur
 
 ## Complete Stop Sequence
 1. **kamalapur**
-2. **motijheel**
-3. **narayanganj**
-4. **comilla**
-5. **chandpur**
-6. **ramganj**
-7. **lakshmipur**
+2. **arambagh**
+3. **ittefaq_moor**
+4. **dainik_bangla_moor**
+5. **motijheel**
+6. **jatrabari**
+7. **demra**
+8. **narayanganj**
+9. **comilla**
+10. **chandpur**
+11. **ramganj**
+12. **lakshmipur**
 
 ---
 ### How to Ride & Fares

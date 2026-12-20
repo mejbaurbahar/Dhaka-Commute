@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC Bhurunagamari-Gopalganj (AC Nightly) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Bhurunagamari-Gopalganj (AC Nightly) (বিআরটিসি ভুরুঙ্গামারী-গোপালগঞ্জ (এসি নৈশ))
-- **Total Stops**: 7 stops
+- **Total Stops**: 11 stops
 - **Origin / Starting Terminal**: bhurunagamari
 - **Destination Terminal**: gopalganj
 
@@ -11,10 +11,14 @@
 1. **bhurunagamari**
 2. **kurigram**
 3. **rangpur**
-4. **bogra**
-5. **pabna**
-6. **faridpur**
-7. **gopalganj**
+4. **palashbari**
+5. **gobindaganj**
+6. **mokamtola**
+7. **bogra**
+8. **pabna**
+9. **kushtia**
+10. **faridpur**
+11. **gopalganj**
 
 ---
 ### How to Ride & Fares

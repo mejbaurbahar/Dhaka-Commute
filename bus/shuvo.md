@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Shuvo Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Shuvo Paribahan (শুভ পরিবহন)
-- **Total Stops**: 14 stops
+- **Total Stops**: 31 stops
 - **Origin / Starting Terminal**: ashulia
 - **Destination Terminal**: motijheel
 
@@ -13,15 +13,32 @@
 3. **baipayl**
 4. **nobinagar**
 5. **savar**
-6. **hemayetpur**
-7. **amin_bazar**
-8. **gabtoli**
-9. **technical**
-10. **shyamoli**
-11. **farmgate**
-12. **shahbag**
-13. **paltan**
-14. **motijheel**
+6. **nabinagar_savar**
+7. **bank_town**
+8. **hemayetpur**
+9. **amin_bazar**
+10. **parbat**
+11. **gabtoli**
+12. **mazar_road**
+13. **technical**
+14. **darussalam**
+15. **kallyanpur**
+16. **shyamoli**
+17. **farmgate**
+18. **bot_tola**
+19. **kawran_bazar**
+20. **bangla_motor**
+21. **shahbag**
+22. **matsya_bhaban**
+23. **engineering_institute**
+24. **high_court**
+25. **press_club**
+26. **paltan**
+27. **gpo**
+28. **gulistan**
+29. **ittefaq_moor**
+30. **dainik_bangla_moor**
+31. **motijheel**
 
 ---
 ### How to Ride & Fares

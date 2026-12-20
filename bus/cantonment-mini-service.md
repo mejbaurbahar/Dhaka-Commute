@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Cantonment Mini Service operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Cantonment Mini Service (ক্যান্টনমেন্ট মিনি সার্ভিস)
-- **Total Stops**: 8 stops
+- **Total Stops**: 12 stops
 - **Origin / Starting Terminal**: mirpur14
 - **Destination Terminal**: mohakhali
 
@@ -13,9 +13,13 @@
 3. **garrison**
 4. **adamjee_college**
 5. **sainik_club**
-6. **banani**
-7. **kakali**
-8. **mohakhali**
+6. **kakali**
+7. **banani**
+8. **chairman_bari**
+9. **amtola**
+10. **mohakhali_bus_stand**
+11. **mohakhali_flyover**
+12. **mohakhali**
 
 ---
 ### How to Ride & Fares

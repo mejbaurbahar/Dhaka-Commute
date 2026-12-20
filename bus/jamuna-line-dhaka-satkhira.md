@@ -3,18 +3,20 @@
 > Official route profile, stops list, and commuter travel info for Jamuna Line Paribahan (Dhaka-Satkhira) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Jamuna Line Paribahan (Dhaka-Satkhira) (যমুনা লাইন পরিবহন (ঢাকা-সাতক্ষীরা))
-- **Total Stops**: 7 stops
+- **Total Stops**: 9 stops
 - **Origin / Starting Terminal**: sayedabad
 - **Destination Terminal**: satkhira
 
 ## Complete Stop Sequence
 1. **sayedabad**
-2. **narail**
-3. **jessore**
-4. **jhikargacha**
-5. **navaron**
-6. **kalaroa**
-7. **satkhira**
+2. **gulistan**
+3. **muksudpur**
+4. **narail**
+5. **jessore**
+6. **jhikargacha**
+7. **navaron**
+8. **kalaroa**
+9. **satkhira**
 
 ---
 ### How to Ride & Fares

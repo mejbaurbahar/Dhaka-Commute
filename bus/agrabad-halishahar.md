@@ -3,14 +3,18 @@
 > Official route profile, stops list, and commuter travel info for Agrabad–Halishahar operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Agrabad–Halishahar (আগ্রাবাদ–হালিশহর)
-- **Total Stops**: 3 stops
+- **Total Stops**: 7 stops
 - **Origin / Starting Terminal**: agrabad
 - **Destination Terminal**: halishahar
 
 ## Complete Stop Sequence
 1. **agrabad**
-2. **two_no_gate**
-3. **halishahar**
+2. **kotwali_ctg**
+3. **akshar_dighi**
+4. **new_market_ctg**
+5. **bahaddarhat**
+6. **two_no_gate**
+7. **halishahar**
 
 ---
 ### How to Ride & Fares

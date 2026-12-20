@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Elite operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Elite (এলিট)
-- **Total Stops**: 21 stops
+- **Total Stops**: 27 stops
 - **Origin / Starting Terminal**: agargaon
 - **Destination Terminal**: abdullahpur
 
@@ -13,22 +13,28 @@
 3. **shewrapara**
 4. **kazipara**
 5. **mirpur10**
-6. **mirpur11**
-7. **purobi**
+6. **purobi**
+7. **mirpur11**
 8. **pallabi**
 9. **kalshi**
 10. **ecb**
 11. **mes**
 12. **shewra**
-13. **kuril**
-14. **kuril_chourasta**
+13. **kuril_chourasta**
+14. **kuril**
 15. **khilkhet**
-16. **airport**
-17. **jashimuddin**
-18. **rajlakshmi**
-19. **azampur**
-20. **uttara**
-21. **abdullahpur**
+16. **kawla**
+17. **airport**
+18. **jasimuddin_square**
+19. **jashimuddin**
+20. **rajlakshmi_crossing**
+21. **rajlakshmi**
+22. **azampur**
+23. **uttara_sector7**
+24. **uttara_sector5**
+25. **uttara**
+26. **house_building**
+27. **abdullahpur**
 
 ---
 ### How to Ride & Fares

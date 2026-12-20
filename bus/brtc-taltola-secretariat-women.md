@@ -3,19 +3,27 @@
 > Official route profile, stops list, and commuter travel info for BRTC Taltola-Secretariat (Women) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Taltola-Secretariat (Women) (বিআরটিসি তালতলা-সচিবালয় (মহিলা))
-- **Total Stops**: 8 stops
+- **Total Stops**: 16 stops
 - **Origin / Starting Terminal**: taltola
 - **Destination Terminal**: secretariat
 
 ## Complete Stop Sequence
 1. **taltola**
-2. **shyamoli**
-3. **asad_gate**
-4. **dhanmondi**
-5. **science_lab**
-6. **shahbag**
-7. **press_club**
-8. **secretariat**
+2. **agargaon**
+3. **shishu_mela**
+4. **shyamoli**
+5. **college_gate**
+6. **asad_gate**
+7. **dhanmondi**
+8. **science_lab**
+9. **katabon**
+10. **bata_signal**
+11. **shahbag**
+12. **matsya_bhaban**
+13. **engineering_institute**
+14. **high_court**
+15. **press_club**
+16. **secretariat**
 
 ---
 ### How to Ride & Fares

@@ -3,16 +3,18 @@
 > Official route profile, stops list, and commuter travel info for New Market–Shiromoni operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: New Market–Shiromoni (নিউ মার্কেট–শিরোমণি)
-- **Total Stops**: 5 stops
+- **Total Stops**: 7 stops
 - **Origin / Starting Terminal**: new_market_khu
 - **Destination Terminal**: shiromoni
 
 ## Complete Stop Sequence
 1. **new_market_khu**
-2. **majhirghat**
-3. **sonadanga**
-4. **khalishpur**
-5. **shiromoni**
+2. **khulna_station**
+3. **majhirghat**
+4. **khu_bus_terminal**
+5. **sonadanga**
+6. **khalishpur**
+7. **shiromoni**
 
 ---
 ### How to Ride & Fares

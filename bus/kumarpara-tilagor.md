@@ -3,16 +3,17 @@
 > Official route profile, stops list, and commuter travel info for Kumarpara–Tilagor operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Kumarpara–Tilagor (কুমারপাড়া–তিলাগড়)
-- **Total Stops**: 5 stops
+- **Total Stops**: 6 stops
 - **Origin / Starting Terminal**: kumarpara_syl
 - **Destination Terminal**: tilagor
 
 ## Complete Stop Sequence
 1. **kumarpara_syl**
 2. **uposhohor_syl**
-3. **chouhatta**
-4. **dorgah_gate**
-5. **tilagor**
+3. **dorgah_gate**
+4. **chouhatta**
+5. **medical_syl**
+6. **tilagor**
 
 ---
 ### How to Ride & Fares

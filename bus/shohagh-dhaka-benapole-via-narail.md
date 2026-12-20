@@ -3,19 +3,20 @@
 > Official route profile, stops list, and commuter travel info for Shohagh Paribahan (Dhaka-Benapole via Narail) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Shohagh Paribahan (Dhaka-Benapole via Narail) (শোহাগ পরিবহন (ঢাকা-বেনাপোল))
-- **Total Stops**: 8 stops
+- **Total Stops**: 9 stops
 - **Origin / Starting Terminal**: kamalapur
 - **Destination Terminal**: benapole
 
 ## Complete Stop Sequence
 1. **kamalapur**
-2. **sayedabad**
-3. **gulistan**
-4. **narail**
-5. **jessore**
-6. **navaron**
+2. **maniknagar**
+3. **sayedabad**
+4. **gulistan**
+5. **narail**
+6. **jessore**
 7. **jhikargacha**
-8. **benapole**
+8. **navaron**
+9. **benapole**
 
 ---
 ### How to Ride & Fares

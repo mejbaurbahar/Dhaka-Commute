@@ -3,17 +3,19 @@
 > Official route profile, stops list, and commuter travel info for Royal Coach (Dhaka-Benapole, AC) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Royal Coach (Dhaka-Benapole, AC) (রয়েল কোচ (ঢাকা-বেনাপোল, এসি))
-- **Total Stops**: 6 stops
+- **Total Stops**: 8 stops
 - **Origin / Starting Terminal**: kamalapur
 - **Destination Terminal**: benapole
 
 ## Complete Stop Sequence
 1. **kamalapur**
 2. **abdullahpur**
-3. **narail**
-4. **jessore**
-5. **navaron**
-6. **benapole**
+3. **muksudpur**
+4. **narail**
+5. **jessore**
+6. **jhikargacha**
+7. **navaron**
+8. **benapole**
 
 ---
 ### How to Ride & Fares

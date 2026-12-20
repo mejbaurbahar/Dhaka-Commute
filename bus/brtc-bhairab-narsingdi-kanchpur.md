@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC Bhairab-Narsingdi-Kanchpur operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Bhairab-Narsingdi-Kanchpur (বিআরটিসি ভৈরব-নরসিংদী-কাচপুর)
-- **Total Stops**: 12 stops
+- **Total Stops**: 30 stops
 - **Origin / Starting Terminal**: bhairab
 - **Destination Terminal**: kanchpur
 
@@ -14,12 +14,30 @@
 4. **katchpur**
 5. **shimrail**
 6. **demra**
-7. **jatrabari**
-8. **malibagh**
-9. **mogbazar**
-10. **mohakhali**
-11. **kuril**
-12. **kanchpur**
+7. **golapbagh**
+8. **dhalpur**
+9. **jatrabari**
+10. **malibagh**
+11. **mouchak**
+12. **moghbazar_crossing**
+13. **mogbazar**
+14. **mohakhali**
+15. **mohakhali_flyover**
+16. **mohakhali_bus_stand**
+17. **wireless**
+18. **gulshan1**
+19. **badda_link_road**
+20. **madhya_badda**
+21. **badda**
+22. **uttar_badda**
+23. **shahjadpur**
+24. **bashtola**
+25. **notun_bazar**
+26. **nadda**
+27. **bashundhara**
+28. **jamuna_future_park**
+29. **kuril**
+30. **kanchpur**
 
 ---
 ### How to Ride & Fares

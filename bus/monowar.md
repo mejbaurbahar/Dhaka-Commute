@@ -3,24 +3,38 @@
 > Official route profile, stops list, and commuter travel info for Monowar Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Monowar Paribahan (মনোয়ার পরিবহন)
-- **Total Stops**: 13 stops
+- **Total Stops**: 27 stops
 - **Origin / Starting Terminal**: jatrabari
 - **Destination Terminal**: gabtoli
 
 ## Complete Stop Sequence
 1. **jatrabari**
-2. **sayedabad**
-3. **tikatuli**
-4. **gulistan**
-5. **paltan**
-6. **shahbag**
-7. **bangla_motor**
-8. **farmgate**
-9. **college_gate**
-10. **shyamoli**
-11. **kallyanpur**
-12. **technical**
-13. **gabtoli**
+2. **janapath_moor**
+3. **sayedabad**
+4. **tikatuli**
+5. **gulistan**
+6. **golap_shah_mazar**
+7. **gpo**
+8. **paltan**
+9. **press_club**
+10. **high_court**
+11. **engineering_institute**
+12. **matsya_bhaban**
+13. **shahbag**
+14. **bangla_motor**
+15. **kawran_bazar**
+16. **bot_tola**
+17. **farmgate**
+18. **khamar_bari**
+19. **asad_gate**
+20. **college_gate**
+21. **shishu_mela**
+22. **shyamoli**
+23. **kallyanpur**
+24. **darussalam**
+25. **mazar_road**
+26. **technical**
+27. **gabtoli**
 
 ---
 ### How to Ride & Fares

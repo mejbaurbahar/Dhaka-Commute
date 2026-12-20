@@ -3,27 +3,36 @@
 > Official route profile, stops list, and commuter travel info for Trust Transport (DOHS-Motijheel) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Trust Transport (DOHS-Motijheel) (ট্রাস্ট ট্রান্সপোর্ট)
-- **Total Stops**: 16 stops
+- **Total Stops**: 25 stops
 - **Origin / Starting Terminal**: mirpur_dohs
-- **Destination Terminal**: motijheel
+- **Destination Terminal**: dainik_bangla_moor
 
 ## Complete Stop Sequence
 1. **mirpur_dohs**
 2. **kalshi**
 3. **ecb**
 4. **cantonment**
-5. **workshop**
-6. **saudi_colony**
-7. **jahangir_gate**
-8. **farmgate**
-9. **kawran_bazar**
-10. **bangla_motor**
-11. **shahbag**
-12. **high_court**
-13. **press_club**
-14. **paltan**
-15. **dainik_bangla_moor**
-16. **motijheel**
+5. **adamjee_college**
+6. **garrison**
+7. **workshop**
+8. **saudi_colony**
+9. **jahangir_gate**
+10. **tejgaon**
+11. **bijoy_sarani**
+12. **farmgate**
+13. **bot_tola**
+14. **kawran_bazar**
+15. **bangla_motor**
+16. **shahbag**
+17. **matsya_bhaban**
+18. **engineering_institute**
+19. **high_court**
+20. **press_club**
+21. **paltan**
+22. **gpo**
+23. **gulistan**
+24. **motijheel**
+25. **dainik_bangla_moor**
 
 ---
 ### How to Ride & Fares

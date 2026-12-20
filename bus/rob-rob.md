@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Rob Rob operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Rob Rob (রব রব)
-- **Total Stops**: 20 stops
+- **Total Stops**: 30 stops
 - **Origin / Starting Terminal**: gabtoli
 - **Destination Terminal**: banasree
 
@@ -11,23 +11,33 @@
 1. **gabtoli**
 2. **mazar_road**
 3. **technical**
-4. **ansar_camp**
-5. **mirpur1**
-6. **mirpur2**
-7. **mirpur10**
-8. **purobi**
-9. **kalshi**
-10. **ecb**
-11. **mes**
-12. **banani**
-13. **kakali**
-14. **post_office_gulshan**
-15. **gulshan2**
-16. **gulshan1**
-17. **badda_link_road**
-18. **merul**
-19. **rampura**
-20. **banasree**
+4. **bangla_college**
+5. **tolarbag**
+6. **ansar_camp**
+7. **mirpur1**
+8. **sony_cinema**
+9. **mirpur2**
+10. **mirpur8**
+11. **mirpur9**
+12. **mirpur10**
+13. **mirpur11**
+14. **pallabi**
+15. **purobi**
+16. **kalshi**
+17. **ecb**
+18. **mes**
+19. **post_office_gulshan**
+20. **staff_road**
+21. **kakali**
+22. **banani**
+23. **gulshan2**
+24. **gulshan1**
+25. **badda**
+26. **badda_link_road**
+27. **madhya_badda**
+28. **merul**
+29. **rampura**
+30. **banasree**
 
 ---
 ### How to Ride & Fares

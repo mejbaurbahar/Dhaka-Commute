@@ -3,27 +3,41 @@
 > Official route profile, stops list, and commuter travel info for Progati Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Progati Paribahan (প্রগতি পরিবহন)
-- **Total Stops**: 16 stops
+- **Total Stops**: 30 stops
 - **Origin / Starting Terminal**: savar
 - **Destination Terminal**: motijheel
 
 ## Complete Stop Sequence
 1. **savar**
-2. **hemayetpur**
-3. **boliarpur**
-4. **modhumoti**
-5. **amin_bazar**
-6. **parbat**
-7. **gabtoli**
-8. **technical**
-9. **kallyanpur**
-10. **shyamoli**
-11. **farmgate**
-12. **kawran_bazar**
-13. **bangla_motor**
-14. **shahbag**
-15. **paltan**
-16. **motijheel**
+2. **nabinagar_savar**
+3. **bank_town**
+4. **hemayetpur**
+5. **boliarpur**
+6. **bilamalia**
+7. **modhumoti**
+8. **amin_bazar**
+9. **parbat**
+10. **gabtoli**
+11. **mazar_road**
+12. **technical**
+13. **darussalam**
+14. **kallyanpur**
+15. **shyamoli**
+16. **farmgate**
+17. **bot_tola**
+18. **kawran_bazar**
+19. **bangla_motor**
+20. **shahbag**
+21. **matsya_bhaban**
+22. **engineering_institute**
+23. **high_court**
+24. **press_club**
+25. **paltan**
+26. **gpo**
+27. **gulistan**
+28. **ittefaq_moor**
+29. **dainik_bangla_moor**
+30. **motijheel**
 
 ---
 ### How to Ride & Fares

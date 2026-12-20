@@ -3,18 +3,19 @@
 > Official route profile, stops list, and commuter travel info for Hanif Enterprise (Dhaka-Benapole) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Hanif Enterprise (Dhaka-Benapole) (হানিফ এন্টারপ্রাইজ (ঢাকা-বেনাপোল))
-- **Total Stops**: 7 stops
+- **Total Stops**: 8 stops
 - **Origin / Starting Terminal**: kamalapur
 - **Destination Terminal**: benapole
 
 ## Complete Stop Sequence
 1. **kamalapur**
-2. **sayedabad**
-3. **magura**
-4. **jessore**
-5. **jhikargacha**
-6. **navaron**
-7. **benapole**
+2. **maniknagar**
+3. **sayedabad**
+4. **magura**
+5. **jessore**
+6. **jhikargacha**
+7. **navaron**
+8. **benapole**
 
 ---
 ### How to Ride & Fares

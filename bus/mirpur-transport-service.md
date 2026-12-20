@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Mirpur Transport Service operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Mirpur Transport Service (মিরপুর ট্রান্সপোর্ট সার্ভিস)
-- **Total Stops**: 22 stops
+- **Total Stops**: 24 stops
 - **Origin / Starting Terminal**: gulistan
 - **Destination Terminal**: mirpur12
 
@@ -13,23 +13,25 @@
 3. **gpo**
 4. **paltan**
 5. **press_club**
-6. **high_court**
-7. **matsya_bhaban**
-8. **shahbag**
-9. **bangla_motor**
-10. **kawran_bazar**
+6. **matsya_bhaban**
+7. **high_court**
+8. **engineering_institute**
+9. **shahbag**
+10. **bangla_motor**
 11. **bot_tola**
-12. **farmgate**
-13. **khamar_bari**
-14. **agargaon**
-15. **taltola**
-16. **shewrapara**
-17. **kazipara**
-18. **mirpur10**
-19. **mirpur11**
+12. **kawran_bazar**
+13. **farmgate**
+14. **khamar_bari**
+15. **agargaon**
+16. **taltola**
+17. **shewrapara**
+18. **kazipara**
+19. **mirpur10**
 20. **purobi**
-21. **pallabi**
-22. **mirpur12**
+21. **mirpur11**
+22. **pallabi**
+23. **buet_market**
+24. **mirpur12**
 
 ---
 ### How to Ride & Fares

@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Midline operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Midline (মিডলাইন)
-- **Total Stops**: 24 stops
+- **Total Stops**: 27 stops
 - **Origin / Starting Terminal**: mohammadpur
 - **Destination Terminal**: khidma_hospital
 
@@ -15,23 +15,26 @@
 5. **jigatola**
 6. **city_college**
 7. **science_lab**
-8. **katabon**
-9. **shahbag**
-10. **matsya_bhaban**
-11. **engineering_institute**
-12. **high_court**
-13. **press_club**
-14. **paltan**
-15. **gpo**
-16. **gulistan**
-17. **motijheel**
-18. **dainik_bangla_moor**
+8. **bata_signal**
+9. **katabon**
+10. **shahbag**
+11. **high_court**
+12. **matsya_bhaban**
+13. **engineering_institute**
+14. **press_club**
+15. **paltan**
+16. **gpo**
+17. **golap_shah_mazar**
+18. **gulistan**
 19. **ittefaq_moor**
-20. **arambagh**
-21. **kamalapur**
-22. **bashabo**
-23. **khilgaon**
-24. **khidma_hospital**
+20. **dainik_bangla_moor**
+21. **motijheel**
+22. **arambagh**
+23. **kamalapur**
+24. **bashabo**
+25. **khilgaon**
+26. **malibagh_railgate**
+27. **khidma_hospital**
 
 ---
 ### How to Ride & Fares

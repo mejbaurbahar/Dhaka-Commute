@@ -3,21 +3,27 @@
 > Official route profile, stops list, and commuter travel info for Lams operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Lams (ল্যামস)
-- **Total Stops**: 10 stops
+- **Total Stops**: 16 stops
 - **Origin / Starting Terminal**: mirpur12
 - **Destination Terminal**: gabtoli
 
 ## Complete Stop Sequence
 1. **mirpur12**
-2. **mirpur11**
-3. **mirpur10**
-4. **mirpur2**
-5. **sony_cinema**
-6. **mirpur1**
-7. **ansar_camp**
-8. **technical**
-9. **mazar_road**
-10. **gabtoli**
+2. **pallabi**
+3. **purobi**
+4. **mirpur11**
+5. **mirpur10**
+6. **mirpur9**
+7. **mirpur8**
+8. **mirpur2**
+9. **sony_cinema**
+10. **mirpur1**
+11. **ansar_camp**
+12. **tolarbag**
+13. **bangla_college**
+14. **mazar_road**
+15. **technical**
+16. **gabtoli**
 
 ---
 ### How to Ride & Fares

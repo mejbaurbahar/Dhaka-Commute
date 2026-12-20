@@ -3,20 +3,24 @@
 > Official route profile, stops list, and commuter travel info for Grameen operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Grameen (গ্রামীণ)
-- **Total Stops**: 9 stops
+- **Total Stops**: 13 stops
 - **Origin / Starting Terminal**: mirpur14
 - **Destination Terminal**: gabtoli
 
 ## Complete Stop Sequence
 1. **mirpur14**
 2. **mirpur10**
-3. **mirpur2**
-4. **sony_cinema**
-5. **mirpur1**
-6. **ansar_camp**
-7. **technical**
-8. **mazar_road**
-9. **gabtoli**
+3. **mirpur9**
+4. **mirpur8**
+5. **mirpur2**
+6. **sony_cinema**
+7. **mirpur1**
+8. **ansar_camp**
+9. **tolarbag**
+10. **bangla_college**
+11. **mazar_road**
+12. **technical**
+13. **gabtoli**
 
 ---
 ### How to Ride & Fares

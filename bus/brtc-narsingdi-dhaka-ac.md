@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC Narsingdi-Dhaka (AC) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Narsingdi-Dhaka (AC) (বিআরটিসি নরসিংদী-ঢাকা (এসি))
-- **Total Stops**: 6 stops
+- **Total Stops**: 8 stops
 - **Origin / Starting Terminal**: narsingdi
 - **Destination Terminal**: gulistan
 
@@ -12,8 +12,10 @@
 2. **bhairab**
 3. **narayanganj**
 4. **demra**
-5. **jatrabari**
-6. **gulistan**
+5. **golapbagh**
+6. **dhalpur**
+7. **jatrabari**
+8. **gulistan**
 
 ---
 ### How to Ride & Fares

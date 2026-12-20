@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Dewan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Dewan (দেওয়ান বাস)
-- **Total Stops**: 20 stops
+- **Total Stops**: 27 stops
 - **Origin / Starting Terminal**: azimpur
 - **Destination Terminal**: jamuna_future_park
 
@@ -14,20 +14,27 @@
 4. **newmarket**
 5. **science_lab**
 6. **city_college**
-7. **shahbag**
-8. **bangla_motor**
-9. **farmgate**
-10. **khamar_bari**
-11. **bijoy_sarani**
-12. **mohakhali**
-13. **banani**
-14. **kakali**
-15. **sainik_club**
-16. **mes**
-17. **shewra**
-18. **kuril**
-19. **khilkhet**
-20. **jamuna_future_park**
+7. **katabon**
+8. **bata_signal**
+9. **shahbag**
+10. **bangla_motor**
+11. **kawran_bazar**
+12. **bot_tola**
+13. **farmgate**
+14. **khamar_bari**
+15. **bijoy_sarani**
+16. **tejgaon**
+17. **jahangir_gate**
+18. **mohakhali**
+19. **banani**
+20. **kakali**
+21. **sainik_club**
+22. **mes**
+23. **shewra**
+24. **kuril_chourasta**
+25. **kuril**
+26. **khilkhet**
+27. **jamuna_future_park**
 
 ---
 ### How to Ride & Fares

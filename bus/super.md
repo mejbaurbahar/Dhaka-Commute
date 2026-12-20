@@ -3,32 +3,45 @@
 > Official route profile, stops list, and commuter travel info for Super operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Super (সুপার)
-- **Total Stops**: 21 stops
+- **Total Stops**: 34 stops
 - **Origin / Starting Terminal**: gulistan
 - **Destination Terminal**: nobinagar
 
 ## Complete Stop Sequence
 1. **gulistan**
-2. **shahbag**
-3. **farmgate**
-4. **shishu_mela**
-5. **shyamoli**
-6. **kallyanpur**
-7. **technical**
-8. **mazar_road**
-9. **gabtoli**
-10. **parbat**
-11. **amin_bazar**
-12. **modhumoti**
-13. **boliarpur**
-14. **tetuljhora**
-15. **dhamsona**
-16. **yearpur**
-17. **hemayetpur**
-18. **bank_town**
-19. **nabinagar_savar**
-20. **savar**
-21. **nobinagar**
+2. **golap_shah_mazar**
+3. **gpo**
+4. **paltan**
+5. **press_club**
+6. **high_court**
+7. **engineering_institute**
+8. **matsya_bhaban**
+9. **shahbag**
+10. **bangla_motor**
+11. **kawran_bazar**
+12. **bot_tola**
+13. **farmgate**
+14. **shishu_mela**
+15. **shyamoli**
+16. **kallyanpur**
+17. **darussalam**
+18. **mazar_road**
+19. **technical**
+20. **gabtoli**
+21. **parbat**
+22. **amin_bazar**
+23. **modhumoti**
+24. **bilamalia**
+25. **boliarpur**
+26. **tetuljhora**
+27. **dhamsona**
+28. **yearpur**
+29. **hemayetpur**
+30. **bank_town**
+31. **savar_bus_stand**
+32. **nabinagar_savar**
+33. **savar**
+34. **nobinagar**
 
 ---
 ### How to Ride & Fares

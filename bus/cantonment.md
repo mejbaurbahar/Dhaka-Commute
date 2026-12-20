@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Cantonment operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Cantonment (ক্যান্টনমেন্ট)
-- **Total Stops**: 21 stops
+- **Total Stops**: 26 stops
 - **Origin / Starting Terminal**: mirpur14
 - **Destination Terminal**: savar
 
@@ -11,24 +11,29 @@
 1. **mirpur14**
 2. **mirpur13**
 3. **mirpur11**
-4. **mirpur10**
-5. **mirpur9**
-6. **mirpur8**
-7. **mirpur2**
-8. **sony_cinema**
-9. **mirpur1**
-10. **ansar_camp**
-11. **technical**
-12. **mazar_road**
-13. **gabtoli**
-14. **parbat**
-15. **amin_bazar**
-16. **modhumoti**
-17. **boliarpur**
-18. **hemayetpur**
-19. **bank_town**
-20. **nabinagar_savar**
-21. **savar**
+4. **purobi**
+5. **mirpur10**
+6. **mirpur9**
+7. **mirpur8**
+8. **mirpur2**
+9. **sony_cinema**
+10. **mirpur1**
+11. **ansar_camp**
+12. **tolarbag**
+13. **bangla_college**
+14. **mazar_road**
+15. **technical**
+16. **gabtoli**
+17. **parbat**
+18. **amin_bazar**
+19. **modhumoti**
+20. **bilamalia**
+21. **boliarpur**
+22. **hemayetpur**
+23. **bank_town**
+24. **savar_bus_stand**
+25. **nabinagar_savar**
+26. **savar**
 
 ---
 ### How to Ride & Fares

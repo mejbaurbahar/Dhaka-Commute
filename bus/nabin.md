@@ -3,25 +3,43 @@
 > Official route profile, stops list, and commuter travel info for Nabin Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Nabin Paribahan (নবীন পরিবহন)
-- **Total Stops**: 14 stops
+- **Total Stops**: 32 stops
 - **Origin / Starting Terminal**: uttara
 - **Destination Terminal**: motijheel
 
 ## Complete Stop Sequence
 1. **uttara**
-2. **azampur**
-3. **airport**
-4. **khilkhet**
-5. **kuril**
-6. **kuril_chourasta**
-7. **mohakhali**
-8. **jahangir_gate**
-9. **farmgate**
-10. **kawran_bazar**
-11. **bangla_motor**
-12. **shahbag**
-13. **paltan**
-14. **motijheel**
+2. **uttara_sector5**
+3. **uttara_sector7**
+4. **azampur**
+5. **rajlakshmi**
+6. **rajlakshmi_crossing**
+7. **jashimuddin**
+8. **jasimuddin_square**
+9. **airport**
+10. **kawla**
+11. **khilkhet**
+12. **kuril_chourasta**
+13. **kuril**
+14. **mohakhali**
+15. **jahangir_gate**
+16. **tejgaon**
+17. **bijoy_sarani**
+18. **farmgate**
+19. **bot_tola**
+20. **kawran_bazar**
+21. **bangla_motor**
+22. **shahbag**
+23. **matsya_bhaban**
+24. **engineering_institute**
+25. **high_court**
+26. **press_club**
+27. **paltan**
+28. **gpo**
+29. **gulistan**
+30. **ittefaq_moor**
+31. **dainik_bangla_moor**
+32. **motijheel**
 
 ---
 ### How to Ride & Fares

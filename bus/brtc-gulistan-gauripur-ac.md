@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC Gulistan-Gauripur (AC) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Gulistan-Gauripur (AC) (বিআরটিসি গুলিস্তান-গৌরিপুর (এসি))
-- **Total Stops**: 13 stops
+- **Total Stops**: 40 stops
 - **Origin / Starting Terminal**: gulistan
 - **Destination Terminal**: gauripur
 
@@ -11,16 +11,43 @@
 1. **gulistan**
 2. **sheikh_russel_park**
 3. **farmgate**
-4. **mohakhali**
-5. **banani**
-6. **gulshan1**
-7. **badda**
-8. **shahjadpur**
-9. **uttara**
-10. **abdullahpur**
-11. **tongi**
-12. **board_bazar**
-13. **gauripur**
+4. **bijoy_sarani**
+5. **tejgaon**
+6. **jahangir_gate**
+7. **mohakhali**
+8. **banani**
+9. **kakali**
+10. **post_office_gulshan**
+11. **gulshan2**
+12. **gulshan1**
+13. **badda_link_road**
+14. **madhya_badda**
+15. **badda**
+16. **uttar_badda**
+17. **shahjadpur**
+18. **bashtola**
+19. **notun_bazar**
+20. **nadda**
+21. **bashundhara**
+22. **jamuna_future_park**
+23. **kuril**
+24. **kuril_chourasta**
+25. **khilkhet**
+26. **airport**
+27. **jasimuddin_square**
+28. **jashimuddin**
+29. **rajlakshmi_crossing**
+30. **rajlakshmi**
+31. **azampur**
+32. **uttara_sector7**
+33. **uttara_sector5**
+34. **uttara**
+35. **house_building**
+36. **abdullahpur**
+37. **tongi_college_gate**
+38. **tongi**
+39. **board_bazar**
+40. **gauripur**
 
 ---
 ### How to Ride & Fares

@@ -3,26 +3,31 @@
 > Official route profile, stops list, and commuter travel info for Power Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Power Paribahan (পাওয়ার পরিবহন)
-- **Total Stops**: 15 stops
+- **Total Stops**: 20 stops
 - **Origin / Starting Terminal**: mirpur14
 - **Destination Terminal**: konabari
 
 ## Complete Stop Sequence
 1. **mirpur14**
 2. **mirpur10**
-3. **mirpur2**
-4. **sony_cinema**
-5. **mirpur1**
-6. **mazar_road**
-7. **rupnagar**
-8. **beribadh**
-9. **birulia**
-10. **ashulia**
-11. **zirabo**
-12. **narsinghpur**
-13. **surabari**
-14. **jarun**
-15. **konabari**
+3. **mirpur9**
+4. **mirpur8**
+5. **mirpur2**
+6. **sony_cinema**
+7. **mirpur1**
+8. **ansar_camp**
+9. **bangla_college**
+10. **technical**
+11. **mazar_road**
+12. **rupnagar**
+13. **beribadh**
+14. **birulia**
+15. **ashulia**
+16. **zirabo**
+17. **narsinghpur**
+18. **surabari**
+19. **jarun**
+20. **konabari**
 
 ---
 ### How to Ride & Fares

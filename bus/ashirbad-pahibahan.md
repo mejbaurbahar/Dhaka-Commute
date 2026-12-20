@@ -3,9 +3,9 @@
 > Official route profile, stops list, and commuter travel info for Ashirbad Pahibahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Ashirbad Pahibahan (আশীর্বাদ পরিবহন)
-- **Total Stops**: 23 stops
+- **Total Stops**: 30 stops
 - **Origin / Starting Terminal**: duairipara
-- **Destination Terminal**: azimpur
+- **Destination Terminal**: eden_college
 
 ## Complete Stop Sequence
 1. **duairipara**
@@ -14,23 +14,30 @@
 4. **proshika_moor**
 5. **mirpur3**
 6. **mirpur2**
-7. **mirpur1**
-8. **ansar_camp**
-9. **technical**
-10. **mazar_road**
-11. **kallyanpur**
-12. **shyamoli**
-13. **shishu_mela**
-14. **college_gate**
-15. **asad_gate**
-16. **dhanmondi27**
-17. **shukrabad**
-18. **dhanmondi32**
-19. **kalabagan**
-20. **city_college**
-21. **newmarket**
-22. **nilkhet**
-23. **azimpur**
+7. **sony_cinema**
+8. **mirpur1**
+9. **ansar_camp**
+10. **tolarbag**
+11. **bangla_college**
+12. **mazar_road**
+13. **technical**
+14. **darussalam**
+15. **kallyanpur**
+16. **shyamoli**
+17. **shishu_mela**
+18. **college_gate**
+19. **chinese**
+20. **asad_gate**
+21. **dhanmondi27**
+22. **dhanmondi32**
+23. **shukrabad**
+24. **kalabagan**
+25. **city_college**
+26. **bata_signal**
+27. **azimpur**
+28. **nilkhet**
+29. **newmarket**
+30. **eden_college**
 
 ---
 ### How to Ride & Fares

@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Bonolata operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Bonolata (বনলতা)
-- **Total Stops**: 13 stops
+- **Total Stops**: 24 stops
 - **Origin / Starting Terminal**: mirpur10
 - **Destination Terminal**: sadarghat
 
@@ -11,16 +11,27 @@
 1. **mirpur10**
 2. **kallyanpur**
 3. **shyamoli**
-4. **asad_gate**
-5. **dhanmondi32**
-6. **kalabagan**
-7. **science_lab**
-8. **shahbag**
-9. **bangla_motor**
-10. **press_club**
-11. **gulistan**
-12. **naya_bazar**
-13. **sadarghat**
+4. **shishu_mela**
+5. **college_gate**
+6. **asad_gate**
+7. **dhanmondi32**
+8. **shukrabad**
+9. **kalabagan**
+10. **city_college**
+11. **science_lab**
+12. **katabon**
+13. **bata_signal**
+14. **shahbag**
+15. **bangla_motor**
+16. **high_court**
+17. **matsya_bhaban**
+18. **press_club**
+19. **paltan**
+20. **gpo**
+21. **golap_shah_mazar**
+22. **gulistan**
+23. **naya_bazar**
+24. **sadarghat**
 
 ---
 ### How to Ride & Fares

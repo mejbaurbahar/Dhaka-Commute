@@ -3,22 +3,26 @@
 > Official route profile, stops list, and commuter travel info for Kironmala Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Kironmala Paribahan (কিরণমালা)
-- **Total Stops**: 11 stops
+- **Total Stops**: 15 stops
 - **Origin / Starting Terminal**: chiriyakhana
 - **Destination Terminal**: konabari
 
 ## Complete Stop Sequence
 1. **chiriyakhana**
-2. **mirpur1**
-3. **sony_cinema**
-4. **rupnagar**
-5. **birulia**
-6. **ashulia**
-7. **zirabo**
-8. **narsinghpur**
-9. **surabari**
-10. **jarun**
-11. **konabari**
+2. **rainkhola**
+3. **shial_bari**
+4. **sony_cinema**
+5. **mirpur2**
+6. **mirpur1**
+7. **rupnagar**
+8. **beribadh**
+9. **birulia**
+10. **ashulia**
+11. **zirabo**
+12. **narsinghpur**
+13. **surabari**
+14. **jarun**
+15. **konabari**
 
 ---
 ### How to Ride & Fares

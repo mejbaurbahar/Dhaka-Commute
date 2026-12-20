@@ -3,29 +3,31 @@
 > Official route profile, stops list, and commuter travel info for Shadhin operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Shadhin (স্বাধীন)
-- **Total Stops**: 18 stops
+- **Total Stops**: 20 stops
 - **Origin / Starting Terminal**: bosila
 - **Destination Terminal**: demra
 
 ## Complete Stop Sequence
 1. **bosila**
-2. **mohammadpur**
-3. **asad_gate**
-4. **khamar_bari**
-5. **farmgate**
-6. **kawran_bazar**
-7. **bangla_motor**
-8. **moghbazar_crossing**
-9. **mogbazar**
-10. **mouchak**
-11. **malibagh_railgate**
-12. **khidma_hospital**
-13. **hazipara**
-14. **rampura_bazar**
-15. **rampura**
-16. **merul**
-17. **banasree**
-18. **demra**
+2. **dhaka_uddan**
+3. **mohammadpur**
+4. **asad_gate**
+5. **khamar_bari**
+6. **farmgate**
+7. **bot_tola**
+8. **kawran_bazar**
+9. **bangla_motor**
+10. **moghbazar_crossing**
+11. **mogbazar**
+12. **mouchak**
+13. **malibagh_railgate**
+14. **khidma_hospital**
+15. **hazipara**
+16. **rampura_bazar**
+17. **rampura**
+18. **merul**
+19. **banasree**
+20. **demra**
 
 ---
 ### How to Ride & Fares

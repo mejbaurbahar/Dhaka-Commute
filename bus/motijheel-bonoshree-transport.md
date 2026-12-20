@@ -3,30 +3,44 @@
 > Official route profile, stops list, and commuter travel info for Motijheel Bonoshree Transport operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Motijheel Bonoshree Transport (মতিঝিল বনশ্রী ট্রান্সপোর্ট)
-- **Total Stops**: 19 stops
+- **Total Stops**: 33 stops
 - **Origin / Starting Terminal**: motijheel
 - **Destination Terminal**: notun_bazar
 
 ## Complete Stop Sequence
 1. **motijheel**
-2. **gulistan**
-3. **gpo**
-4. **paltan**
-5. **kakrail**
-6. **shantinagar**
-7. **malibagh**
-8. **mouchak**
-9. **moghbazar_crossing**
-10. **mogbazar**
-11. **satrasta**
-12. **nabisco**
-13. **mohakhali**
-14. **mohakhali_flyover**
-15. **wireless**
-16. **gulshan1**
-17. **gulshan2**
-18. **badda_link_road**
-19. **notun_bazar**
+2. **dainik_bangla_moor**
+3. **ittefaq_moor**
+4. **gulistan**
+5. **golap_shah_mazar**
+6. **gpo**
+7. **paltan**
+8. **press_club**
+9. **high_court**
+10. **matsya_bhaban**
+11. **kakrail**
+12. **shantinagar**
+13. **malibagh**
+14. **mouchak**
+15. **mogbazar**
+16. **moghbazar_crossing**
+17. **nabisco**
+18. **satrasta**
+19. **mohakhali**
+20. **mohakhali_flyover**
+21. **mohakhali_bus_stand**
+22. **wireless**
+23. **brac_square**
+24. **post_office_gulshan**
+25. **gulshan1**
+26. **gulshan2**
+27. **badda_link_road**
+28. **madhya_badda**
+29. **badda**
+30. **uttar_badda**
+31. **shahjadpur**
+32. **bashtola**
+33. **notun_bazar**
 
 ---
 ### How to Ride & Fares

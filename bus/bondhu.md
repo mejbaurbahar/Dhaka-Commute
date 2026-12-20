@@ -3,31 +3,37 @@
 > Official route profile, stops list, and commuter travel info for Bondhu Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Bondhu Paribahan (বন্ধু পরিবহন)
-- **Total Stops**: 20 stops
+- **Total Stops**: 26 stops
 - **Origin / Starting Terminal**: gulistan
 - **Destination Terminal**: notun_bazar
 
 ## Complete Stop Sequence
 1. **gulistan**
-2. **gpo**
-3. **paltan**
-4. **kakrail**
-5. **shantinagar**
-6. **malibagh**
-7. **mouchak**
-8. **moghbazar_crossing**
-9. **malibagh_railgate**
-10. **khidma_hospital**
-11. **hazipara**
-12. **rampura_bazar**
-13. **rampura**
-14. **merul**
-15. **madhya_badda**
-16. **badda**
-17. **uttar_badda**
-18. **shahjadpur**
-19. **bashtola**
-20. **notun_bazar**
+2. **golap_shah_mazar**
+3. **gpo**
+4. **paltan**
+5. **press_club**
+6. **high_court**
+7. **matsya_bhaban**
+8. **kakrail**
+9. **shantinagar**
+10. **malibagh**
+11. **mouchak**
+12. **mogbazar**
+13. **moghbazar_crossing**
+14. **malibagh_railgate**
+15. **khidma_hospital**
+16. **hazipara**
+17. **rampura_bazar**
+18. **rampura**
+19. **merul**
+20. **madhya_badda**
+21. **badda**
+22. **badda_link_road**
+23. **uttar_badda**
+24. **shahjadpur**
+25. **bashtola**
+26. **notun_bazar**
 
 ---
 ### How to Ride & Fares

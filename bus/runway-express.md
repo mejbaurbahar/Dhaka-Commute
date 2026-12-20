@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Runway Express operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Runway Express (রানওয়ে এক্সপ্রেস)
-- **Total Stops**: 24 stops
+- **Total Stops**: 28 stops
 - **Origin / Starting Terminal**: keraniganj
 - **Destination Terminal**: ecb
 
@@ -11,27 +11,31 @@
 1. **keraniganj**
 2. **kadamtali**
 3. **babubazar**
-4. **naya_bazar**
-5. **ray_saheb_bazar**
-6. **golap_shah_mazar**
-7. **gpo**
-8. **paltan**
-9. **press_club**
-10. **high_court**
+4. **ray_saheb_bazar**
+5. **naya_bazar**
+6. **gulistan**
+7. **golap_shah_mazar**
+8. **gpo**
+9. **paltan**
+10. **press_club**
 11. **matsya_bhaban**
-12. **shahbag**
-13. **bangla_motor**
-14. **kawran_bazar**
-15. **bot_tola**
-16. **farmgate**
-17. **agargaon**
-18. **taltola**
-19. **shewrapara**
-20. **kazipara**
-21. **mirpur10**
-22. **mirpur11**
-23. **mirpur12**
-24. **ecb**
+12. **high_court**
+13. **engineering_institute**
+14. **shahbag**
+15. **bangla_motor**
+16. **bot_tola**
+17. **kawran_bazar**
+18. **farmgate**
+19. **agargaon**
+20. **taltola**
+21. **shewrapara**
+22. **kazipara**
+23. **mirpur10**
+24. **purobi**
+25. **mirpur11**
+26. **pallabi**
+27. **mirpur12**
+28. **ecb**
 
 ---
 ### How to Ride & Fares

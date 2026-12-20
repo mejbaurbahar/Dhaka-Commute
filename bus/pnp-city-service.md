@@ -3,32 +3,39 @@
 > Official route profile, stops list, and commuter travel info for PNP City Service operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: PNP City Service (পিএনপি সিটি সার্ভিস (৬-কোম্পানি ফ্র্যাঞ্চাইজি))
-- **Total Stops**: 21 stops
+- **Total Stops**: 28 stops
 - **Origin / Starting Terminal**: ghatar_char
 - **Destination Terminal**: dhour
 
 ## Complete Stop Sequence
 1. **ghatar_char**
 2. **bosila**
-3. **mohammadpur**
-4. **asad_gate**
-5. **college_gate**
-6. **shishu_mela**
-7. **shyamoli**
-8. **kallyanpur**
-9. **technical**
-10. **darussalam**
-11. **bangla_college**
-12. **ansar_camp**
-13. **mirpur1**
-14. **sony_cinema**
-15. **mirpur2**
-16. **mirpur10**
-17. **mirpur11**
-18. **purobi**
-19. **pallabi**
-20. **mirpur12**
-21. **dhour**
+3. **dhaka_uddan**
+4. **mohammadpur**
+5. **asad_gate**
+6. **chinese**
+7. **college_gate**
+8. **shishu_mela**
+9. **shyamoli**
+10. **kallyanpur**
+11. **darussalam**
+12. **mazar_road**
+13. **technical**
+14. **bangla_college**
+15. **tolarbag**
+16. **ansar_camp**
+17. **mirpur1**
+18. **mirpur2**
+19. **sony_cinema**
+20. **mirpur8**
+21. **mirpur9**
+22. **mirpur10**
+23. **purobi**
+24. **mirpur11**
+25. **pallabi**
+26. **buet_market**
+27. **mirpur12**
+28. **dhour**
 
 ---
 ### How to Ride & Fares

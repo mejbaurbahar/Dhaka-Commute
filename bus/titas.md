@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Titas operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Titas (তিতাস)
-- **Total Stops**: 16 stops
+- **Total Stops**: 21 stops
 - **Origin / Starting Terminal**: chiriyakhana
 - **Destination Terminal**: chandra
 
@@ -13,17 +13,22 @@
 3. **shial_bari**
 4. **mirpur1**
 5. **ansar_camp**
-6. **technical**
-7. **mazar_road**
-8. **gabtoli**
-9. **parbat**
-10. **amin_bazar**
-11. **modhumoti**
-12. **boliarpur**
-13. **hemayetpur**
-14. **savar**
-15. **nobinagar**
-16. **chandra**
+6. **tolarbag**
+7. **bangla_college**
+8. **mazar_road**
+9. **technical**
+10. **gabtoli**
+11. **parbat**
+12. **amin_bazar**
+13. **modhumoti**
+14. **bilamalia**
+15. **boliarpur**
+16. **hemayetpur**
+17. **bank_town**
+18. **nabinagar_savar**
+19. **savar**
+20. **nobinagar**
+21. **chandra**
 
 ---
 ### How to Ride & Fares

@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Meshkat operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Meshkat (মেশকাত)
-- **Total Stops**: 19 stops
+- **Total Stops**: 28 stops
 - **Origin / Starting Terminal**: mohammadpur
 - **Destination Terminal**: chittagong_road
 
@@ -12,21 +12,30 @@
 2. **asad_gate**
 3. **khamar_bari**
 4. **farmgate**
-5. **kawran_bazar**
-6. **bot_tola**
+5. **bot_tola**
+6. **kawran_bazar**
 7. **bangla_motor**
 8. **shahbag**
-9. **matsya_bhaban**
-10. **paltan**
-11. **dainik_bangla_moor**
-12. **motijheel**
-13. **ittefaq_moor**
-14. **jatrabari**
-15. **shonir_akhra**
-16. **rayerbag**
-17. **matuail**
-18. **signboard**
-19. **chittagong_road**
+9. **high_court**
+10. **matsya_bhaban**
+11. **engineering_institute**
+12. **press_club**
+13. **paltan**
+14. **gpo**
+15. **gulistan**
+16. **motijheel**
+17. **dainik_bangla_moor**
+18. **ittefaq_moor**
+19. **sayedabad**
+20. **janapath_moor**
+21. **jatrabari**
+22. **kazla**
+23. **shanir_akhra**
+24. **shonir_akhra**
+25. **rayerbag**
+26. **matuail**
+27. **signboard**
+28. **chittagong_road**
 
 ---
 ### How to Ride & Fares

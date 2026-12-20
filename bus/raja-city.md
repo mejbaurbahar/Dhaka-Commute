@@ -3,31 +3,41 @@
 > Official route profile, stops list, and commuter travel info for Raja City operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Raja City (রাজা সিটি)
-- **Total Stops**: 20 stops
+- **Total Stops**: 30 stops
 - **Origin / Starting Terminal**: postagola
 - **Destination Terminal**: ghatar_char
 
 ## Complete Stop Sequence
 1. **postagola**
-2. **dholairpar**
-3. **jurain**
-4. **dayaganj**
-5. **gulistan**
-6. **gpo**
-7. **paltan**
-8. **press_club**
-9. **high_court**
-10. **shahbag**
-11. **bata_signal**
-12. **science_lab**
-13. **city_college**
-14. **jigatola**
-15. **dhanmondi15**
-16. **star_kabab**
-17. **shankar**
-18. **mohammadpur**
-19. **bosila**
-20. **ghatar_char**
+2. **jurain**
+3. **dholairpar**
+4. **gandaria**
+5. **dayaganj**
+6. **tikatuli**
+7. **gulistan**
+8. **golap_shah_mazar**
+9. **gpo**
+10. **paltan**
+11. **press_club**
+12. **matsya_bhaban**
+13. **high_court**
+14. **engineering_institute**
+15. **shahbag**
+16. **katabon**
+17. **bata_signal**
+18. **azimpur**
+19. **nilkhet**
+20. **newmarket**
+21. **science_lab**
+22. **city_college**
+23. **jigatola**
+24. **shankar**
+25. **dhanmondi15**
+26. **star_kabab**
+27. **mohammadpur**
+28. **dhaka_uddan**
+29. **bosila**
+30. **ghatar_char**
 
 ---
 ### How to Ride & Fares

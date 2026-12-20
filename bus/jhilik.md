@@ -3,30 +3,49 @@
 > Official route profile, stops list, and commuter travel info for Jhilik Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Jhilik Paribahan (ঝিলিক পরিবহন)
-- **Total Stops**: 19 stops
+- **Total Stops**: 38 stops
 - **Origin / Starting Terminal**: savar
 - **Destination Terminal**: sadarghat
 
 ## Complete Stop Sequence
 1. **savar**
-2. **hemayetpur**
-3. **boliarpur**
-4. **modhumoti**
-5. **amin_bazar**
-6. **parbat**
-7. **gabtoli**
-8. **mazar_road**
-9. **technical**
-10. **kallyanpur**
-11. **shyamoli**
-12. **asad_gate**
-13. **katabon**
-14. **shahbag**
-15. **paltan**
-16. **gulistan**
-17. **naya_bazar**
-18. **ray_saheb_bazar**
-19. **sadarghat**
+2. **nabinagar_savar**
+3. **bank_town**
+4. **hemayetpur**
+5. **boliarpur**
+6. **bilamalia**
+7. **modhumoti**
+8. **amin_bazar**
+9. **parbat**
+10. **gabtoli**
+11. **mazar_road**
+12. **technical**
+13. **darussalam**
+14. **kallyanpur**
+15. **shyamoli**
+16. **shishu_mela**
+17. **college_gate**
+18. **asad_gate**
+19. **dhanmondi27**
+20. **dhanmondi32**
+21. **shukrabad**
+22. **kalabagan**
+23. **city_college**
+24. **science_lab**
+25. **katabon**
+26. **bata_signal**
+27. **shahbag**
+28. **matsya_bhaban**
+29. **engineering_institute**
+30. **high_court**
+31. **press_club**
+32. **paltan**
+33. **gpo**
+34. **golap_shah_mazar**
+35. **gulistan**
+36. **naya_bazar**
+37. **ray_saheb_bazar**
+38. **sadarghat**
 
 ---
 ### How to Ride & Fares

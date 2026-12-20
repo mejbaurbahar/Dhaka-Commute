@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC Barisal-Rangpur operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Barisal-Rangpur (বিআরটিসি বরিশাল-রংপুর)
-- **Total Stops**: 8 stops
+- **Total Stops**: 10 stops
 - **Origin / Starting Terminal**: barisal
 - **Destination Terminal**: rangpur
 
@@ -11,11 +11,13 @@
 1. **barisal**
 2. **gopalganj**
 3. **faridpur**
-4. **dhaka**
-5. **gazipur**
-6. **mymensingh**
-7. **jamalpur**
-8. **rangpur**
+4. **nawabganj_dhaka**
+5. **dohar**
+6. **dhaka**
+7. **gazipur**
+8. **mymensingh**
+9. **jamalpur**
+10. **rangpur**
 
 ---
 ### How to Ride & Fares

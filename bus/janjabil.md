@@ -3,18 +3,19 @@
 > Official route profile, stops list, and commuter travel info for Janjabil operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Janjabil (জানযাবিল)
-- **Total Stops**: 7 stops
+- **Total Stops**: 8 stops
 - **Origin / Starting Terminal**: gabtoli
 - **Destination Terminal**: babubazar
 
 ## Complete Stop Sequence
 1. **gabtoli**
-2. **beribadh**
-3. **sikder_medical**
-4. **hazaribag**
-5. **kamrangirchar**
-6. **showari_ghat**
-7. **babubazar**
+2. **mazar_road**
+3. **beribadh**
+4. **sikder_medical**
+5. **hazaribag**
+6. **kamrangirchar**
+7. **showari_ghat**
+8. **babubazar**
 
 ---
 ### How to Ride & Fares

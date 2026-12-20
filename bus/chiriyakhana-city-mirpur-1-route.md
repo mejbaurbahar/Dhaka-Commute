@@ -3,30 +3,34 @@
 > Official route profile, stops list, and commuter travel info for Chiriyakhana City Paribahan (Mirpur 1 Route) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Chiriyakhana City Paribahan (Mirpur 1 Route) (চিড়িয়াখানা সিটি পরিবহন (মিরপুর ১ রুট - সাবেক মিরপুর মেট্রো))
-- **Total Stops**: 19 stops
+- **Total Stops**: 23 stops
 - **Origin / Starting Terminal**: azimpur
 - **Destination Terminal**: mirpur1
 
 ## Complete Stop Sequence
 1. **azimpur**
-2. **nilkhet**
-3. **newmarket**
-4. **science_lab**
-5. **city_college**
-6. **kalabagan**
-7. **dhanmondi32**
-8. **dhanmondi27**
-9. **asad_gate**
-10. **college_gate**
-11. **shishu_mela**
-12. **shyamoli**
-13. **kallyanpur**
-14. **darussalam**
-15. **technical**
-16. **bangla_college**
-17. **tolarbag**
-18. **ansar_camp**
-19. **mirpur1**
+2. **eden_college**
+3. **nilkhet**
+4. **newmarket**
+5. **science_lab**
+6. **city_college**
+7. **kalabagan**
+8. **shukrabad**
+9. **dhanmondi32**
+10. **dhanmondi27**
+11. **asad_gate**
+12. **chinese**
+13. **college_gate**
+14. **shishu_mela**
+15. **shyamoli**
+16. **kallyanpur**
+17. **technical**
+18. **darussalam**
+19. **mazar_road**
+20. **bangla_college**
+21. **tolarbag**
+22. **ansar_camp**
+23. **mirpur1**
 
 ---
 ### How to Ride & Fares

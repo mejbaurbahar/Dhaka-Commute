@@ -3,18 +3,19 @@
 > Official route profile, stops list, and commuter travel info for BRTC Sonapur-Jaflong operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Sonapur-Jaflong (বিআরটিসি সোনাপুর-জাফলং)
-- **Total Stops**: 7 stops
+- **Total Stops**: 8 stops
 - **Origin / Starting Terminal**: sonapur
 - **Destination Terminal**: jaflong
 
 ## Complete Stop Sequence
 1. **sonapur**
 2. **noakhali**
-3. **comilla**
-4. **brahmanbaria**
-5. **habiganj**
-6. **sylhet**
-7. **jaflong**
+3. **feni**
+4. **comilla**
+5. **brahmanbaria**
+6. **habiganj**
+7. **sylhet**
+8. **jaflong**
 
 ---
 ### How to Ride & Fares

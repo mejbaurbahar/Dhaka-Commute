@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC Rampura-Bansree-Secretariat (Women) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Rampura-Bansree-Secretariat (Women) (বিআরটিসি রামপুরা-বনশ্রী-সচিবালয় (মহিলা))
-- **Total Stops**: 10 stops
+- **Total Stops**: 22 stops
 - **Origin / Starting Terminal**: rampura
 - **Destination Terminal**: secretariat
 
@@ -13,11 +13,23 @@
 3. **aftabnagar**
 4. **basabo**
 5. **khilgaon**
-6. **malibagh**
-7. **mogbazar**
-8. **wireless**
-9. **shahbag**
-10. **secretariat**
+6. **khidma_hospital**
+7. **malibagh**
+8. **mouchak**
+9. **moghbazar_crossing**
+10. **mogbazar**
+11. **satrasta**
+12. **nabisco**
+13. **mohakhali**
+14. **mohakhali_flyover**
+15. **wireless**
+16. **jahangir_gate**
+17. **farmgate**
+18. **kawran_bazar**
+19. **bangla_motor**
+20. **shahbag**
+21. **press_club**
+22. **secretariat**
 
 ---
 ### How to Ride & Fares

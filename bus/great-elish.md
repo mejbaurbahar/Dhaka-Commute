@@ -3,16 +3,19 @@
 > Official route profile, stops list, and commuter travel info for Great Elish operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Great Elish (গ্রেট ইলিশ)
-- **Total Stops**: 5 stops
+- **Total Stops**: 8 stops
 - **Origin / Starting Terminal**: gulistan
 - **Destination Terminal**: maowa
 
 ## Complete Stop Sequence
 1. **gulistan**
 2. **jatrabari**
-3. **sayedabad**
-4. **postagola**
-5. **maowa**
+3. **janapath_moor**
+4. **sayedabad**
+5. **jurain**
+6. **dholairpar**
+7. **postagola**
+8. **maowa**
 
 ---
 ### How to Ride & Fares

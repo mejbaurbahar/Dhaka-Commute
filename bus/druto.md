@@ -3,29 +3,37 @@
 > Official route profile, stops list, and commuter travel info for Druto Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Druto Paribahan (দ্রুতো পরিবহন)
-- **Total Stops**: 18 stops
+- **Total Stops**: 26 stops
 - **Origin / Starting Terminal**: gulshan1
 - **Destination Terminal**: hemayetpur
 
 ## Complete Stop Sequence
 1. **gulshan1**
-2. **wireless**
-3. **mohakhali**
-4. **jahangir_gate**
-5. **bijoy_sarani**
-6. **agargaon**
-7. **shishu_mela**
-8. **shyamoli**
-9. **kallyanpur**
-10. **darussalam**
-11. **technical**
-12. **mazar_road**
-13. **gabtoli**
-14. **parbat**
-15. **amin_bazar**
-16. **modhumoti**
-17. **boliarpur**
-18. **hemayetpur**
+2. **post_office_gulshan**
+3. **brac_square**
+4. **wireless**
+5. **mohakhali_bus_stand**
+6. **mohakhali_flyover**
+7. **mohakhali**
+8. **jahangir_gate**
+9. **tejgaon**
+10. **bijoy_sarani**
+11. **zia_uddyan**
+12. **taltola**
+13. **agargaon**
+14. **shyamoli**
+15. **shishu_mela**
+16. **kallyanpur**
+17. **technical**
+18. **darussalam**
+19. **mazar_road**
+20. **gabtoli**
+21. **parbat**
+22. **amin_bazar**
+23. **modhumoti**
+24. **bilamalia**
+25. **boliarpur**
+26. **hemayetpur**
 
 ---
 ### How to Ride & Fares

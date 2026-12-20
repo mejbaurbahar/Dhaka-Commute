@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Champion operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Champion (চ্যাম্পিয়ন)
-- **Total Stops**: 10 stops
+- **Total Stops**: 14 stops
 - **Origin / Starting Terminal**: vashantek
 - **Destination Terminal**: gabtoli
 
@@ -11,13 +11,17 @@
 1. **vashantek**
 2. **mirpur14**
 3. **mirpur10**
-4. **mirpur2**
-5. **sony_cinema**
-6. **mirpur1**
-7. **ansar_camp**
-8. **technical**
-9. **mazar_road**
-10. **gabtoli**
+4. **mirpur9**
+5. **mirpur8**
+6. **mirpur2**
+7. **sony_cinema**
+8. **mirpur1**
+9. **ansar_camp**
+10. **tolarbag**
+11. **bangla_college**
+12. **mazar_road**
+13. **technical**
+14. **gabtoli**
 
 ---
 ### How to Ride & Fares

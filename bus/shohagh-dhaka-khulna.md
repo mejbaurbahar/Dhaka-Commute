@@ -3,15 +3,17 @@
 > Official route profile, stops list, and commuter travel info for Shohagh Paribahan (Dhaka-Khulna) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Shohagh Paribahan (Dhaka-Khulna) (শোহাগ পরিবহন (ঢাকা-খুলনা))
-- **Total Stops**: 4 stops
+- **Total Stops**: 6 stops
 - **Origin / Starting Terminal**: sayedabad
 - **Destination Terminal**: khulna
 
 ## Complete Stop Sequence
 1. **sayedabad**
-2. **gopalganj**
-3. **mollahat**
-4. **khulna**
+2. **gulistan**
+3. **vatiapara**
+4. **gopalganj**
+5. **mollahat**
+6. **khulna**
 
 ---
 ### How to Ride & Fares

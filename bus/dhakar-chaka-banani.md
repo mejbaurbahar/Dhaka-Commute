@@ -3,14 +3,16 @@
 > Official route profile, stops list, and commuter travel info for Dhakar Chaka (Banani) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Dhakar Chaka (Banani) (ঢাকার চাকা)
-- **Total Stops**: 3 stops
+- **Total Stops**: 5 stops
 - **Origin / Starting Terminal**: banani
 - **Destination Terminal**: notun_bazar
 
 ## Complete Stop Sequence
 1. **banani**
-2. **gulshan2**
-3. **notun_bazar**
+2. **kakali**
+3. **post_office_gulshan**
+4. **gulshan2**
+5. **notun_bazar**
 
 ---
 ### How to Ride & Fares

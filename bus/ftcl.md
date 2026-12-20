@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for FTCL operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: FTCL (এফটিসিএল)
-- **Total Stops**: 20 stops
+- **Total Stops**: 26 stops
 - **Origin / Starting Terminal**: mohammadpur
 - **Destination Terminal**: banasree
 
@@ -11,23 +11,29 @@
 1. **mohammadpur**
 2. **shia_masjid**
 3. **japan_garden**
-4. **adabor**
-5. **shyamoli**
-6. **shishu_mela**
-7. **agargaon**
-8. **taltola**
-9. **zia_uddyan**
-10. **bijoy_sarani**
-11. **jahangir_gate**
-12. **mohakhali**
-13. **mohakhali_flyover**
-14. **wireless**
-15. **gulshan1**
-16. **badda_link_road**
-17. **madhya_badda**
-18. **merul**
-19. **rampura**
-20. **banasree**
+4. **ring_road**
+5. **adabor**
+6. **shyamoli**
+7. **shishu_mela**
+8. **agargaon**
+9. **taltola**
+10. **zia_uddyan**
+11. **bijoy_sarani**
+12. **tejgaon**
+13. **jahangir_gate**
+14. **mohakhali**
+15. **mohakhali_flyover**
+16. **mohakhali_bus_stand**
+17. **wireless**
+18. **brac_square**
+19. **post_office_gulshan**
+20. **gulshan1**
+21. **badda**
+22. **badda_link_road**
+23. **madhya_badda**
+24. **merul**
+25. **rampura**
+26. **banasree**
 
 ---
 ### How to Ride & Fares

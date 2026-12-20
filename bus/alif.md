@@ -3,34 +3,44 @@
 > Official route profile, stops list, and commuter travel info for Alif operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Alif (আলিফ)
-- **Total Stops**: 23 stops
+- **Total Stops**: 33 stops
 - **Origin / Starting Terminal**: mirpur10
 - **Destination Terminal**: rampura
 
 ## Complete Stop Sequence
 1. **mirpur10**
-2. **mirpur2**
-3. **sony_cinema**
-4. **mirpur1**
-5. **ansar_camp**
-6. **technical**
-7. **mazar_road**
-8. **kallyanpur**
-9. **shyamoli**
-10. **shishu_mela**
-11. **agargaon**
-12. **taltola**
-13. **zia_uddyan**
-14. **bijoy_sarani**
-15. **jahangir_gate**
-16. **mohakhali**
-17. **mohakhali_flyover**
-18. **wireless**
-19. **gulshan1**
-20. **badda_link_road**
-21. **madhya_badda**
-22. **merul**
-23. **rampura**
+2. **mirpur9**
+3. **mirpur8**
+4. **mirpur2**
+5. **sony_cinema**
+6. **mirpur1**
+7. **ansar_camp**
+8. **tolarbag**
+9. **bangla_college**
+10. **mazar_road**
+11. **technical**
+12. **darussalam**
+13. **kallyanpur**
+14. **shyamoli**
+15. **shishu_mela**
+16. **agargaon**
+17. **taltola**
+18. **zia_uddyan**
+19. **bijoy_sarani**
+20. **tejgaon**
+21. **jahangir_gate**
+22. **mohakhali**
+23. **mohakhali_flyover**
+24. **mohakhali_bus_stand**
+25. **wireless**
+26. **brac_square**
+27. **post_office_gulshan**
+28. **gulshan1**
+29. **badda**
+30. **badda_link_road**
+31. **madhya_badda**
+32. **merul**
+33. **rampura**
 
 ---
 ### How to Ride & Fares

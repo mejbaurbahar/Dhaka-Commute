@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC Panchagarh-Chapainawabganj (AC) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Panchagarh-Chapainawabganj (AC) (বিআরটিসি পঞ্চগড়-চাঁপাইনবাবগঞ্জ (এসি))
-- **Total Stops**: 6 stops
+- **Total Stops**: 7 stops
 - **Origin / Starting Terminal**: panchagarh
 - **Destination Terminal**: nawabganj
 
@@ -12,8 +12,9 @@
 2. **thakurgaon**
 3. **dinajpur**
 4. **natore**
-5. **rajshahi**
-6. **nawabganj**
+5. **puthia**
+6. **rajshahi**
+7. **nawabganj**
 
 ---
 ### How to Ride & Fares

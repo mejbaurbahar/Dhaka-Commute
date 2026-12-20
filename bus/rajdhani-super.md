@@ -3,30 +3,38 @@
 > Official route profile, stops list, and commuter travel info for Rajdhani Super operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Rajdhani Super (রাজধানী সুপার)
-- **Total Stops**: 19 stops
+- **Total Stops**: 27 stops
 - **Origin / Starting Terminal**: gulshan1
 - **Destination Terminal**: hemayetpur
 
 ## Complete Stop Sequence
 1. **gulshan1**
-2. **wireless**
-3. **mohakhali_flyover**
-4. **mohakhali**
-5. **jahangir_gate**
-6. **bijoy_sarani**
-7. **agargaon**
-8. **shishu_mela**
-9. **shyamoli**
-10. **kallyanpur**
-11. **technical**
-12. **mazar_road**
-13. **gabtoli**
-14. **parbat**
-15. **amin_bazar**
-16. **modhumoti**
-17. **boliarpur**
-18. **alomnagar**
-19. **hemayetpur**
+2. **post_office_gulshan**
+3. **brac_square**
+4. **wireless**
+5. **mohakhali_bus_stand**
+6. **mohakhali_flyover**
+7. **mohakhali**
+8. **jahangir_gate**
+9. **tejgaon**
+10. **bijoy_sarani**
+11. **zia_uddyan**
+12. **taltola**
+13. **agargaon**
+14. **shyamoli**
+15. **shishu_mela**
+16. **kallyanpur**
+17. **darussalam**
+18. **mazar_road**
+19. **technical**
+20. **gabtoli**
+21. **parbat**
+22. **amin_bazar**
+23. **modhumoti**
+24. **bilamalia**
+25. **boliarpur**
+26. **alomnagar**
+27. **hemayetpur**
 
 ---
 ### How to Ride & Fares

@@ -3,26 +3,33 @@
 > Official route profile, stops list, and commuter travel info for Alif (Mirpur-Nandan) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Alif (Mirpur-Nandan) (আলিফ)
-- **Total Stops**: 15 stops
+- **Total Stops**: 22 stops
 - **Origin / Starting Terminal**: mirpur14
 - **Destination Terminal**: nandan_park
 
 ## Complete Stop Sequence
 1. **mirpur14**
 2. **mirpur10**
-3. **mirpur2**
-4. **sony_cinema**
-5. **mirpur1**
-6. **ansar_camp**
-7. **mazar_road**
-8. **konabari**
-9. **rupnagar**
-10. **beribadh**
-11. **birulia**
-12. **ashulia**
-13. **zirabo**
-14. **fantasy_kingdom**
-15. **nandan_park**
+3. **mirpur9**
+4. **mirpur8**
+5. **mirpur2**
+6. **sony_cinema**
+7. **mirpur1**
+8. **ansar_camp**
+9. **bangla_college**
+10. **technical**
+11. **mazar_road**
+12. **rupnagar**
+13. **beribadh**
+14. **birulia**
+15. **ashulia**
+16. **zirabo**
+17. **narsinghpur**
+18. **surabari**
+19. **jarun**
+20. **konabari**
+21. **fantasy_kingdom**
+22. **nandan_park**
 
 ---
 ### How to Ride & Fares

@@ -3,24 +3,32 @@
 > Official route profile, stops list, and commuter travel info for Mohona operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Mohona (মোহনা)
-- **Total Stops**: 13 stops
+- **Total Stops**: 21 stops
 - **Origin / Starting Terminal**: mirpur14
 - **Destination Terminal**: fantasy_kingdom
 
 ## Complete Stop Sequence
 1. **mirpur14**
 2. **mirpur10**
-3. **mirpur2**
-4. **sony_cinema**
-5. **mirpur1**
-6. **mazar_road**
-7. **konabari**
-8. **rupnagar**
-9. **beribadh**
-10. **birulia**
-11. **ashulia**
-12. **zirabo**
-13. **fantasy_kingdom**
+3. **mirpur9**
+4. **mirpur8**
+5. **mirpur2**
+6. **sony_cinema**
+7. **mirpur1**
+8. **ansar_camp**
+9. **bangla_college**
+10. **technical**
+11. **mazar_road**
+12. **rupnagar**
+13. **beribadh**
+14. **birulia**
+15. **ashulia**
+16. **zirabo**
+17. **narsinghpur**
+18. **surabari**
+19. **jarun**
+20. **konabari**
+21. **fantasy_kingdom**
 
 ---
 ### How to Ride & Fares

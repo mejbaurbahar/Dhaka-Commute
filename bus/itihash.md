@@ -3,18 +3,26 @@
 > Official route profile, stops list, and commuter travel info for Itihash Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Itihash Paribahan (ইতিহাস পরিবহন)
-- **Total Stops**: 7 stops
+- **Total Stops**: 15 stops
 - **Origin / Starting Terminal**: mirpur14
 - **Destination Terminal**: chandra
 
 ## Complete Stop Sequence
 1. **mirpur14**
 2. **mirpur10**
-3. **mirpur1**
-4. **gabtoli**
-5. **savar**
-6. **nobinagar**
-7. **chandra**
+3. **mirpur9**
+4. **mirpur8**
+5. **mirpur2**
+6. **sony_cinema**
+7. **mirpur1**
+8. **ansar_camp**
+9. **bangla_college**
+10. **technical**
+11. **mazar_road**
+12. **gabtoli**
+13. **savar**
+14. **nobinagar**
+15. **chandra**
 
 ---
 ### How to Ride & Fares

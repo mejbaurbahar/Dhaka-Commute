@@ -3,17 +3,19 @@
 > Official route profile, stops list, and commuter travel info for Trust Transport (Mirpur-Banani) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Trust Transport (Mirpur-Banani) (ট্রাস্ট ট্রান্সপোর্ট)
-- **Total Stops**: 6 stops
+- **Total Stops**: 8 stops
 - **Origin / Starting Terminal**: mirpur10
 - **Destination Terminal**: banani
 
 ## Complete Stop Sequence
 1. **mirpur10**
-2. **mirpur13**
-3. **mirpur14**
-4. **kachukhet**
-5. **sainik_club**
-6. **banani**
+2. **mirpur11**
+3. **mirpur13**
+4. **mirpur14**
+5. **kachukhet**
+6. **sainik_club**
+7. **kakali**
+8. **banani**
 
 ---
 ### How to Ride & Fares

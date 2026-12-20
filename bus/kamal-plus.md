@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Kamal Plus Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Kamal Plus Paribahan (কামাল প্লাস পরিবহন)
-- **Total Stops**: 24 stops
+- **Total Stops**: 28 stops
 - **Origin / Starting Terminal**: chittagong_road
 - **Destination Terminal**: ghatar_char
 
@@ -12,26 +12,30 @@
 2. **signboard**
 3. **matuail**
 4. **rayerbag**
-5. **shonir_akhra**
-6. **kazla**
-7. **jatrabari**
-8. **janapath_moor**
-9. **sayedabad**
-10. **gulistan**
-11. **chankhar_pul**
-12. **bakshi_bazar**
-13. **azimpur**
-14. **nilkhet**
-15. **newmarket**
-16. **science_lab**
-17. **city_college**
-18. **jigatola**
-19. **dhanmondi15**
-20. **star_kabab**
-21. **shankar**
-22. **mohammadpur**
-23. **bosila**
-24. **ghatar_char**
+5. **shanir_akhra**
+6. **shonir_akhra**
+7. **kazla**
+8. **jatrabari**
+9. **janapath_moor**
+10. **sayedabad**
+11. **gulistan**
+12. **chankhar_pul**
+13. **bakshi_bazar**
+14. **dhakeshwari**
+15. **azimpur**
+16. **eden_college**
+17. **nilkhet**
+18. **newmarket**
+19. **science_lab**
+20. **city_college**
+21. **jigatola**
+22. **shankar**
+23. **dhanmondi15**
+24. **star_kabab**
+25. **mohammadpur**
+26. **dhaka_uddan**
+27. **bosila**
+28. **ghatar_char**
 
 ---
 ### How to Ride & Fares

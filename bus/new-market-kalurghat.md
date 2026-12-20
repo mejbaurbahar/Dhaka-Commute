@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for New Market–Kalurghat operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: New Market–Kalurghat (নিউ মার্কেট–কালুরঘাট)
-- **Total Stops**: 11 stops
+- **Total Stops**: 16 stops
 - **Origin / Starting Terminal**: new_market_ctg
 - **Destination Terminal**: kalurghat_ctg
 
@@ -15,10 +15,15 @@
 5. **anderkilla**
 6. **kotwali_ctg**
 7. **agrabad**
-8. **muradpur**
-9. **oxygen**
-10. **bayazid**
-11. **kalurghat_ctg**
+8. **lalkhan_bazar**
+9. **dampara**
+10. **jubilee_road**
+11. **gec_circle**
+12. **sholoshahar**
+13. **muradpur**
+14. **oxygen**
+15. **bayazid**
+16. **kalurghat_ctg**
 
 ---
 ### How to Ride & Fares

@@ -3,16 +3,20 @@
 > Official route profile, stops list, and commuter travel info for Royal Maitri Service (Dhaka-Benapole) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Royal Maitri Service (Dhaka-Benapole) (রয়েল মৈত্রী সার্ভিস (ঢাকা-বেনাপোল))
-- **Total Stops**: 5 stops
+- **Total Stops**: 9 stops
 - **Origin / Starting Terminal**: kamalapur
 - **Destination Terminal**: benapole
 
 ## Complete Stop Sequence
 1. **kamalapur**
-2. **narail**
-3. **jessore**
-4. **navaron**
-5. **benapole**
+2. **sayedabad**
+3. **gulistan**
+4. **muksudpur**
+5. **narail**
+6. **jessore**
+7. **jhikargacha**
+8. **navaron**
+9. **benapole**
 
 ---
 ### How to Ride & Fares

@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Shahin Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Shahin Paribahan (শাহীন পরিবহন)
-- **Total Stops**: 16 stops
+- **Total Stops**: 27 stops
 - **Origin / Starting Terminal**: gabtoli
 - **Destination Terminal**: sayedabad
 
@@ -11,19 +11,30 @@
 1. **gabtoli**
 2. **mazar_road**
 3. **technical**
-4. **kallyanpur**
-5. **shyamoli**
-6. **college_gate**
-7. **asad_gate**
-8. **farmgate**
-9. **kawran_bazar**
-10. **bangla_motor**
-11. **shahbag**
-12. **paltan**
-13. **gulistan**
-14. **tikatuli**
-15. **jatrabari**
-16. **sayedabad**
+4. **darussalam**
+5. **kallyanpur**
+6. **shyamoli**
+7. **shishu_mela**
+8. **college_gate**
+9. **chinese**
+10. **asad_gate**
+11. **farmgate**
+12. **bot_tola**
+13. **kawran_bazar**
+14. **bangla_motor**
+15. **shahbag**
+16. **matsya_bhaban**
+17. **engineering_institute**
+18. **high_court**
+19. **press_club**
+20. **paltan**
+21. **gpo**
+22. **golap_shah_mazar**
+23. **gulistan**
+24. **tikatuli**
+25. **jatrabari**
+26. **janapath_moor**
+27. **sayedabad**
 
 ---
 ### How to Ride & Fares

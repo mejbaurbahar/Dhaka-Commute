@@ -3,21 +3,30 @@
 > Official route profile, stops list, and commuter travel info for Shatabdi operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Shatabdi (শতাব্দী)
-- **Total Stops**: 10 stops
+- **Total Stops**: 19 stops
 - **Origin / Starting Terminal**: motijheel
 - **Destination Terminal**: nitolganj
 
 ## Complete Stop Sequence
 1. **motijheel**
-2. **gulistan**
-3. **tikatuli**
-4. **sayedabad**
-5. **jatrabari**
-6. **shanir_akhra**
-7. **signboard**
-8. **chashara**
-9. **mondolpara**
-10. **nitolganj**
+2. **dainik_bangla_moor**
+3. **ittefaq_moor**
+4. **gulistan**
+5. **tikatuli**
+6. **sayedabad**
+7. **janapath_moor**
+8. **jatrabari**
+9. **kazla**
+10. **shonir_akhra**
+11. **shanir_akhra**
+12. **rayerbag**
+13. **matuail**
+14. **signboard**
+15. **jalkuri**
+16. **shibu_market**
+17. **chashara**
+18. **mondolpara**
+19. **nitolganj**
 
 ---
 ### How to Ride & Fares

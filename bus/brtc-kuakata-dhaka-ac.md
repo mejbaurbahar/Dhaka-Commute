@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC Kuakata-Dhaka (AC) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Kuakata-Dhaka (AC) (বিআরটিসি কুয়াকাটা-ঢাকা (এসি))
-- **Total Stops**: 8 stops
+- **Total Stops**: 9 stops
 - **Origin / Starting Terminal**: kuakata
 - **Destination Terminal**: gulistan
 
@@ -15,7 +15,8 @@
 5. **faridpur**
 6. **munshiganj**
 7. **dhaka**
-8. **gulistan**
+8. **cbs_2**
+9. **gulistan**
 
 ---
 ### How to Ride & Fares

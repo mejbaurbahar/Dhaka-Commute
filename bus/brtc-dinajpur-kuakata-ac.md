@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC Dinajpur-Kuakata (AC) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Dinajpur-Kuakata (AC) (বিআরটিসি দিনাজপুর-কুয়াকাটা (এসি))
-- **Total Stops**: 8 stops
+- **Total Stops**: 9 stops
 - **Origin / Starting Terminal**: dinajpur
 - **Destination Terminal**: kuakata
 
@@ -11,11 +11,12 @@
 1. **dinajpur**
 2. **bogra**
 3. **pabna**
-4. **faridpur**
-5. **gopalganj**
-6. **barisal**
-7. **patuakhali**
-8. **kuakata**
+4. **kushtia**
+5. **faridpur**
+6. **gopalganj**
+7. **barisal**
+8. **patuakhali**
+9. **kuakata**
 
 ---
 ### How to Ride & Fares

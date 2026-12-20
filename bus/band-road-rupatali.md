@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Band Road–Rupatali operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Band Road–Rupatali (ব্যান্ড রোড–রুপাতলী)
-- **Total Stops**: 6 stops
+- **Total Stops**: 7 stops
 - **Origin / Starting Terminal**: band_road
 - **Destination Terminal**: rupatali
 
@@ -12,8 +12,9 @@
 2. **natuabazar**
 3. **sadar_hosp_bsl**
 4. **bsl_college**
-5. **amtala_bsl**
-6. **rupatali**
+5. **bsl_stadium**
+6. **amtala_bsl**
+7. **rupatali**
 
 ---
 ### How to Ride & Fares

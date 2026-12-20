@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for 5 No. operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: 5 No. (৫নং)
-- **Total Stops**: 13 stops
+- **Total Stops**: 25 stops
 - **Origin / Starting Terminal**: mohammadpur
 - **Destination Terminal**: gulistan
 
@@ -11,16 +11,28 @@
 1. **mohammadpur**
 2. **shankar**
 3. **shia_masjid**
-4. **adabor**
-5. **shyamoli**
-6. **asad_gate**
-7. **college_gate**
-8. **bangla_motor**
-9. **farmgate**
-10. **kawran_bazar**
-11. **shahbag**
-12. **paltan**
-13. **gulistan**
+4. **japan_garden**
+5. **ring_road**
+6. **adabor**
+7. **shyamoli**
+8. **shishu_mela**
+9. **college_gate**
+10. **asad_gate**
+11. **chinese**
+12. **khamar_bari**
+13. **farmgate**
+14. **bot_tola**
+15. **kawran_bazar**
+16. **bangla_motor**
+17. **shahbag**
+18. **matsya_bhaban**
+19. **engineering_institute**
+20. **high_court**
+21. **press_club**
+22. **paltan**
+23. **gpo**
+24. **golap_shah_mazar**
+25. **gulistan**
 
 ---
 ### How to Ride & Fares

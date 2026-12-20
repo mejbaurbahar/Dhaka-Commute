@@ -3,19 +3,20 @@
 > Official route profile, stops list, and commuter travel info for BRTC Rangpur-Shyamnagar (Nightly) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Rangpur-Shyamnagar (Nightly) (বিআরটিসি রংপুর-শ্যামনগর (নৈশ))
-- **Total Stops**: 8 stops
+- **Total Stops**: 9 stops
 - **Origin / Starting Terminal**: rangpur
 - **Destination Terminal**: shyamnagar
 
 ## Complete Stop Sequence
 1. **rangpur**
 2. **dinajpur**
-3. **pabna**
-4. **kushtia**
-5. **jessore**
-6. **khulna**
-7. **satkhira**
-8. **shyamnagar**
+3. **bogra**
+4. **pabna**
+5. **kushtia**
+6. **jessore**
+7. **khulna**
+8. **satkhira**
+9. **shyamnagar**
 
 ---
 ### How to Ride & Fares

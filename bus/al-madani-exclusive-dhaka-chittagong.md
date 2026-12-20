@@ -3,16 +3,17 @@
 > Official route profile, stops list, and commuter travel info for Al-Madani Exclusive (Dhaka-Chittagong) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Al-Madani Exclusive (Dhaka-Chittagong) (আল-মাদানী এক্সক্লুসিভ (ঢাকা-চট্টগ্রাম))
-- **Total Stops**: 5 stops
+- **Total Stops**: 6 stops
 - **Origin / Starting Terminal**: kamalapur
 - **Destination Terminal**: chittagong
 
 ## Complete Stop Sequence
 1. **kamalapur**
-2. **sayedabad**
-3. **comilla**
-4. **feni**
-5. **chittagong**
+2. **maniknagar**
+3. **sayedabad**
+4. **comilla**
+5. **feni**
+6. **chittagong**
 
 ---
 ### How to Ride & Fares

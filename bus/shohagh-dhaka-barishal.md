@@ -3,14 +3,15 @@
 > Official route profile, stops list, and commuter travel info for Shohagh Paribahan (Dhaka-Barishal) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Shohagh Paribahan (Dhaka-Barishal) (শোহাগ পরিবহন (ঢাকা-বরিশাল))
-- **Total Stops**: 3 stops
+- **Total Stops**: 4 stops
 - **Origin / Starting Terminal**: sayedabad
 - **Destination Terminal**: barisal
 
 ## Complete Stop Sequence
 1. **sayedabad**
 2. **faridpur**
-3. **barisal**
+3. **gopalganj**
+4. **barisal**
 
 ---
 ### How to Ride & Fares

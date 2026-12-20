@@ -3,31 +3,46 @@
 > Official route profile, stops list, and commuter travel info for Savar Poribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Savar Poribahan (সাভার পরিবহন)
-- **Total Stops**: 20 stops
+- **Total Stops**: 35 stops
 - **Origin / Starting Terminal**: savar
 - **Destination Terminal**: motijheel
 
 ## Complete Stop Sequence
 1. **savar**
-2. **hemayetpur**
-3. **boliarpur**
-4. **modhumoti**
-5. **amin_bazar**
-6. **parbat**
-7. **gabtoli**
-8. **mazar_road**
-9. **technical**
-10. **kallyanpur**
-11. **shyamoli**
-12. **college_gate**
-13. **asad_gate**
-14. **farmgate**
-15. **kawran_bazar**
-16. **bangla_motor**
-17. **shahbag**
-18. **paltan**
-19. **gulistan**
-20. **motijheel**
+2. **nabinagar_savar**
+3. **bank_town**
+4. **hemayetpur**
+5. **boliarpur**
+6. **bilamalia**
+7. **modhumoti**
+8. **amin_bazar**
+9. **parbat**
+10. **gabtoli**
+11. **mazar_road**
+12. **technical**
+13. **darussalam**
+14. **kallyanpur**
+15. **shyamoli**
+16. **shishu_mela**
+17. **college_gate**
+18. **chinese**
+19. **asad_gate**
+20. **farmgate**
+21. **bot_tola**
+22. **kawran_bazar**
+23. **bangla_motor**
+24. **shahbag**
+25. **matsya_bhaban**
+26. **engineering_institute**
+27. **high_court**
+28. **press_club**
+29. **paltan**
+30. **gpo**
+31. **golap_shah_mazar**
+32. **gulistan**
+33. **ittefaq_moor**
+34. **dainik_bangla_moor**
+35. **motijheel**
 
 ---
 ### How to Ride & Fares

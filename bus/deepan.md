@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Deepan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Deepan (দীপন)
-- **Total Stops**: 15 stops
+- **Total Stops**: 21 stops
 - **Origin / Starting Terminal**: mohammadpur
 - **Destination Terminal**: motijheel
 
@@ -15,14 +15,20 @@
 5. **jigatola**
 6. **city_college**
 7. **science_lab**
-8. **katabon**
-9. **shahbag**
-10. **high_court**
-11. **press_club**
-12. **paltan**
-13. **gpo**
-14. **gulistan**
-15. **motijheel**
+8. **bata_signal**
+9. **katabon**
+10. **shahbag**
+11. **matsya_bhaban**
+12. **engineering_institute**
+13. **high_court**
+14. **press_club**
+15. **paltan**
+16. **gpo**
+17. **golap_shah_mazar**
+18. **gulistan**
+19. **ittefaq_moor**
+20. **dainik_bangla_moor**
+21. **motijheel**
 
 ---
 ### How to Ride & Fares

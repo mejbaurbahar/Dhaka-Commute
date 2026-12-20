@@ -3,33 +3,43 @@
 > Official route profile, stops list, and commuter travel info for Bihanga operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Bihanga (বিহঙ্গ)
-- **Total Stops**: 22 stops
+- **Total Stops**: 32 stops
 - **Origin / Starting Terminal**: mirpur12
-- **Destination Terminal**: azimpur
+- **Destination Terminal**: eden_college
 
 ## Complete Stop Sequence
 1. **mirpur12**
-2. **mirpur11**
-3. **mirpur10**
-4. **mirpur9**
-5. **mirpur2**
-6. **sony_cinema**
-7. **mirpur1**
-8. **ansar_camp**
-9. **technical**
-10. **kallyanpur**
-11. **shyamoli**
-12. **shishu_mela**
-13. **college_gate**
-14. **asad_gate**
-15. **dhanmondi27**
-16. **dhanmondi32**
-17. **shukrabad**
-18. **kalabagan**
-19. **city_college**
-20. **newmarket**
-21. **nilkhet**
-22. **azimpur**
+2. **pallabi**
+3. **purobi**
+4. **mirpur11**
+5. **mirpur10**
+6. **mirpur9**
+7. **mirpur8**
+8. **mirpur2**
+9. **sony_cinema**
+10. **mirpur1**
+11. **ansar_camp**
+12. **tolarbag**
+13. **bangla_college**
+14. **mazar_road**
+15. **technical**
+16. **darussalam**
+17. **kallyanpur**
+18. **shyamoli**
+19. **shishu_mela**
+20. **college_gate**
+21. **chinese**
+22. **asad_gate**
+23. **dhanmondi27**
+24. **shukrabad**
+25. **dhanmondi32**
+26. **kalabagan**
+27. **city_college**
+28. **bata_signal**
+29. **azimpur**
+30. **nilkhet**
+31. **newmarket**
+32. **eden_college**
 
 ---
 ### How to Ride & Fares

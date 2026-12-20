@@ -3,20 +3,21 @@
 > Official route profile, stops list, and commuter travel info for Shohagh Paribahan (Dhaka-Benapole via Muksudpur) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Shohagh Paribahan (Dhaka-Benapole via Muksudpur) (শোহাগ পরিবহন (মুকসুদপুর-বেনাপোল))
-- **Total Stops**: 9 stops
+- **Total Stops**: 10 stops
 - **Origin / Starting Terminal**: kamalapur
 - **Destination Terminal**: benapole
 
 ## Complete Stop Sequence
 1. **kamalapur**
-2. **sayedabad**
-3. **gulistan**
-4. **muksudpur**
-5. **narail**
-6. **jessore**
-7. **navaron**
+2. **maniknagar**
+3. **sayedabad**
+4. **gulistan**
+5. **muksudpur**
+6. **narail**
+7. **jessore**
 8. **jhikargacha**
-9. **benapole**
+9. **navaron**
+10. **benapole**
 
 ---
 ### How to Ride & Fares

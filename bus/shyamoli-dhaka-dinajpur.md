@@ -3,17 +3,19 @@
 > Official route profile, stops list, and commuter travel info for Shyamoli Paribahan (Dhaka-Dinajpur) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Shyamoli Paribahan (Dhaka-Dinajpur) (শ্যামলী পরিবহন (ঢাকা-দিনাজপুর))
-- **Total Stops**: 6 stops
+- **Total Stops**: 8 stops
 - **Origin / Starting Terminal**: sayedabad
 - **Destination Terminal**: dinajpur
 
 ## Complete Stop Sequence
 1. **sayedabad**
-2. **gobindaganj**
-3. **ghoraghat**
-4. **birampur**
-5. **fulbari_din**
-6. **dinajpur**
+2. **bogra**
+3. **mokamtola**
+4. **gobindaganj**
+5. **ghoraghat**
+6. **birampur**
+7. **fulbari_din**
+8. **dinajpur**
 
 ---
 ### How to Ride & Fares

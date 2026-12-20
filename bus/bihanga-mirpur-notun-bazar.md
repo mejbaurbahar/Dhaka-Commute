@@ -3,31 +3,37 @@
 > Official route profile, stops list, and commuter travel info for Bihanga (Mirpur-Notun Bazar) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Bihanga (Mirpur-Notun Bazar) (বিহঙ্গ)
-- **Total Stops**: 20 stops
+- **Total Stops**: 26 stops
 - **Origin / Starting Terminal**: mirpur12
 - **Destination Terminal**: notun_bazar
 
 ## Complete Stop Sequence
 1. **mirpur12**
-2. **mirpur11**
-3. **mirpur10**
-4. **kazipara**
-5. **shewrapara**
-6. **taltola**
-7. **agargaon**
-8. **bijoy_sarani**
-9. **jahangir_gate**
-10. **mohakhali**
-11. **mohakhali_flyover**
-12. **wireless**
-13. **gulshan_bridge**
-14. **gulshan1**
-15. **badda_link_road**
-16. **badda**
-17. **uttar_badda**
-18. **shahjadpur**
-19. **bashtola**
-20. **notun_bazar**
+2. **pallabi**
+3. **purobi**
+4. **mirpur11**
+5. **mirpur10**
+6. **kazipara**
+7. **shewrapara**
+8. **taltola**
+9. **agargaon**
+10. **zia_uddyan**
+11. **bijoy_sarani**
+12. **tejgaon**
+13. **jahangir_gate**
+14. **mohakhali**
+15. **mohakhali_flyover**
+16. **mohakhali_bus_stand**
+17. **wireless**
+18. **gulshan_bridge**
+19. **gulshan1**
+20. **badda**
+21. **badda_link_road**
+22. **madhya_badda**
+23. **uttar_badda**
+24. **shahjadpur**
+25. **bashtola**
+26. **notun_bazar**
 
 ---
 ### How to Ride & Fares

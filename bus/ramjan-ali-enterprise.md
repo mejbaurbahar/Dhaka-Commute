@@ -3,35 +3,43 @@
 > Official route profile, stops list, and commuter travel info for Ramjan Ali Enterprise operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Ramjan Ali Enterprise (রমজান আলী এন্টারপ্রাইজ (৬-কোম্পানি ফ্র্যাঞ্চাইজি))
-- **Total Stops**: 24 stops
+- **Total Stops**: 32 stops
 - **Origin / Starting Terminal**: ghatar_char
 - **Destination Terminal**: demra
 
 ## Complete Stop Sequence
 1. **ghatar_char**
 2. **bosila**
-3. **mohammadpur**
-4. **shankar**
-5. **star_kabab**
-6. **dhanmondi15**
-7. **jigatola**
-8. **city_college**
-9. **science_lab**
-10. **bata_signal**
-11. **shahbag**
-12. **matsya_bhaban**
-13. **high_court**
-14. **press_club**
-15. **paltan**
-16. **gpo**
-17. **motijheel**
-18. **ittefaq_moor**
-19. **sayedabad**
-20. **janapath_moor**
-21. **jatrabari**
-22. **dhalpur**
-23. **golapbagh**
-24. **demra**
+3. **dhaka_uddan**
+4. **mohammadpur**
+5. **shankar**
+6. **star_kabab**
+7. **dhanmondi15**
+8. **jigatola**
+9. **city_college**
+10. **science_lab**
+11. **newmarket**
+12. **nilkhet**
+13. **azimpur**
+14. **bata_signal**
+15. **katabon**
+16. **shahbag**
+17. **high_court**
+18. **matsya_bhaban**
+19. **engineering_institute**
+20. **press_club**
+21. **paltan**
+22. **gpo**
+23. **gulistan**
+24. **ittefaq_moor**
+25. **dainik_bangla_moor**
+26. **motijheel**
+27. **sayedabad**
+28. **janapath_moor**
+29. **jatrabari**
+30. **dhalpur**
+31. **golapbagh**
+32. **demra**
 
 ---
 ### How to Ride & Fares

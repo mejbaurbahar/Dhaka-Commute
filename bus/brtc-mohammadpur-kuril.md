@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC Mohammadpur-Kuril operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Mohammadpur-Kuril (বিআরটিসি মোহাম্মদপুর-কুড়িল)
-- **Total Stops**: 12 stops
+- **Total Stops**: 18 stops
 - **Origin / Starting Terminal**: mohammadpur
 - **Destination Terminal**: kuril
 
@@ -11,15 +11,21 @@
 1. **mohammadpur**
 2. **asad_gate**
 3. **farmgate**
-4. **bangla_motor**
-5. **sahjalal**
-6. **mohakhali**
-7. **banani**
-8. **gulshan1**
-9. **gulshan2**
-10. **badda**
-11. **shahjadpur**
-12. **kuril**
+4. **bot_tola**
+5. **kawran_bazar**
+6. **bangla_motor**
+7. **sahjalal**
+8. **mohakhali**
+9. **banani**
+10. **kakali**
+11. **post_office_gulshan**
+12. **gulshan2**
+13. **gulshan1**
+14. **badda**
+15. **badda_link_road**
+16. **uttar_badda**
+17. **shahjadpur**
+18. **kuril**
 
 ---
 ### How to Ride & Fares

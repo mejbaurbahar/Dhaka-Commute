@@ -3,15 +3,18 @@
 > Official route profile, stops list, and commuter travel info for BRTC Elevated operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Elevated (বিআরটিসি এলিভেটেড)
-- **Total Stops**: 4 stops
+- **Total Stops**: 7 stops
 - **Origin / Starting Terminal**: rajlakshmi
 - **Destination Terminal**: bijoy_sarani
 
 ## Complete Stop Sequence
 1. **rajlakshmi**
-2. **airport**
-3. **farmgate**
-4. **bijoy_sarani**
+2. **rajlakshmi_crossing**
+3. **jashimuddin**
+4. **jasimuddin_square**
+5. **airport**
+6. **farmgate**
+7. **bijoy_sarani**
 
 ---
 ### How to Ride & Fares

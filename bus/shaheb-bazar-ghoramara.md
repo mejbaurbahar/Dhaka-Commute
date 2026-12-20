@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Shaheb Bazar–Ghoramara operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Shaheb Bazar–Ghoramara (সাহেব বাজার–ঘোড়ামারা)
-- **Total Stops**: 5 stops
+- **Total Stops**: 6 stops
 - **Origin / Starting Terminal**: shaheb_bazar
 - **Destination Terminal**: ghoramara
 
@@ -11,8 +11,9 @@
 1. **shaheb_bazar**
 2. **loco_shed_raj**
 3. **zero_point_raj**
-4. **rajpara**
-5. **ghoramara**
+4. **court_raj**
+5. **rajpara**
+6. **ghoramara**
 
 ---
 ### How to Ride & Fares

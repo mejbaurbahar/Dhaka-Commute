@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Al Makka operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Al Makka (আল মক্কা)
-- **Total Stops**: 23 stops
+- **Total Stops**: 37 stops
 - **Origin / Starting Terminal**: motijheel
 - **Destination Terminal**: mirpur1
 
@@ -11,26 +11,40 @@
 1. **motijheel**
 2. **dainik_bangla_moor**
 3. **gulistan**
-4. **gpo**
-5. **paltan**
-6. **kakrail**
-7. **shantinagar**
-8. **malibagh**
-9. **mouchak**
-10. **mogbazar**
-11. **satrasta**
-12. **nabisco**
-13. **mohakhali**
-14. **amtola**
-15. **chairman_bari**
-16. **kakali**
-17. **banani**
-18. **ecb**
-19. **kalshi**
-20. **purobi**
-21. **mirpur10**
-22. **mirpur2**
-23. **mirpur1**
+4. **golap_shah_mazar**
+5. **gpo**
+6. **paltan**
+7. **press_club**
+8. **high_court**
+9. **matsya_bhaban**
+10. **kakrail**
+11. **shantinagar**
+12. **malibagh**
+13. **mouchak**
+14. **moghbazar_crossing**
+15. **mogbazar**
+16. **nabisco**
+17. **satrasta**
+18. **mohakhali**
+19. **mohakhali_flyover**
+20. **mohakhali_bus_stand**
+21. **amtola**
+22. **chairman_bari**
+23. **sainik_club**
+24. **banani**
+25. **kakali**
+26. **mes**
+27. **ecb**
+28. **kalshi**
+29. **pallabi**
+30. **purobi**
+31. **mirpur11**
+32. **mirpur10**
+33. **mirpur9**
+34. **mirpur8**
+35. **mirpur2**
+36. **sony_cinema**
+37. **mirpur1**
 
 ---
 ### How to Ride & Fares

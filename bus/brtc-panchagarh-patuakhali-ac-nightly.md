@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC Panchagarh-Patuakhali (AC Nightly) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Panchagarh-Patuakhali (AC Nightly) (বিআরটিসি পঞ্চগড়-পটুয়াখালী (এসি নৈশ))
-- **Total Stops**: 9 stops
+- **Total Stops**: 10 stops
 - **Origin / Starting Terminal**: panchagarh
 - **Destination Terminal**: patuakhali
 
@@ -13,10 +13,11 @@
 3. **dinajpur**
 4. **bogra**
 5. **pabna**
-6. **faridpur**
-7. **gopalganj**
-8. **barisal**
-9. **patuakhali**
+6. **kushtia**
+7. **faridpur**
+8. **gopalganj**
+9. **barisal**
+10. **patuakhali**
 
 ---
 ### How to Ride & Fares

@@ -3,25 +3,44 @@
 > Official route profile, stops list, and commuter travel info for Unique Service operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Unique Service (ইউনিক সার্ভিস)
-- **Total Stops**: 14 stops
+- **Total Stops**: 33 stops
 - **Origin / Starting Terminal**: mirpur12
 - **Destination Terminal**: motijheel
 
 ## Complete Stop Sequence
 1. **mirpur12**
-2. **pallabi**
-3. **mirpur11**
-4. **mirpur10**
-5. **mirpur2**
-6. **mirpur1**
-7. **ansar_camp**
-8. **technical**
-9. **kallyanpur**
-10. **shyamoli**
-11. **farmgate**
-12. **kawran_bazar**
-13. **paltan**
-14. **motijheel**
+2. **buet_market**
+3. **pallabi**
+4. **purobi**
+5. **mirpur11**
+6. **mirpur10**
+7. **mirpur9**
+8. **mirpur8**
+9. **mirpur2**
+10. **sony_cinema**
+11. **mirpur1**
+12. **ansar_camp**
+13. **tolarbag**
+14. **bangla_college**
+15. **mazar_road**
+16. **technical**
+17. **darussalam**
+18. **kallyanpur**
+19. **shyamoli**
+20. **farmgate**
+21. **bot_tola**
+22. **kawran_bazar**
+23. **bangla_motor**
+24. **shahbag**
+25. **matsya_bhaban**
+26. **high_court**
+27. **press_club**
+28. **paltan**
+29. **gpo**
+30. **gulistan**
+31. **ittefaq_moor**
+32. **dainik_bangla_moor**
+33. **motijheel**
 
 ---
 ### How to Ride & Fares

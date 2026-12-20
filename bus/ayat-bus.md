@@ -3,28 +3,34 @@
 > Official route profile, stops list, and commuter travel info for Ayat Bus operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Ayat Bus (আয়াত বাস)
-- **Total Stops**: 17 stops
+- **Total Stops**: 23 stops
 - **Origin / Starting Terminal**: chiriyakhana
 - **Destination Terminal**: kamalapur
 
 ## Complete Stop Sequence
 1. **chiriyakhana**
-2. **sony_cinema**
-3. **mirpur2**
-4. **mirpur10**
-5. **kazipara**
-6. **shewrapara**
-7. **taltola**
-8. **agargaon**
-9. **khamar_bari**
-10. **farmgate**
-11. **kawran_bazar**
-12. **bangla_motor**
-13. **mogbazar**
-14. **mouchak**
-15. **malibagh**
-16. **rajarbag**
-17. **kamalapur**
+2. **rainkhola**
+3. **shial_bari**
+4. **sony_cinema**
+5. **mirpur2**
+6. **mirpur8**
+7. **mirpur9**
+8. **mirpur10**
+9. **kazipara**
+10. **shewrapara**
+11. **taltola**
+12. **agargaon**
+13. **khamar_bari**
+14. **farmgate**
+15. **bot_tola**
+16. **kawran_bazar**
+17. **bangla_motor**
+18. **mogbazar**
+19. **moghbazar_crossing**
+20. **mouchak**
+21. **malibagh**
+22. **rajarbag**
+23. **kamalapur**
 
 ---
 ### How to Ride & Fares

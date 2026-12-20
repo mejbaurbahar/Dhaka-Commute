@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Imperial Express (Dhaka-Moulvibazar) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Imperial Express (Dhaka-Moulvibazar) (ইম্পেরিয়াল এক্সপ্রেস (ঢাকা-মৌলভিবাজার))
-- **Total Stops**: 6 stops
+- **Total Stops**: 7 stops
 - **Origin / Starting Terminal**: arambagh
 - **Destination Terminal**: moulvibazar
 
@@ -11,9 +11,10 @@
 1. **arambagh**
 2. **sayedabad**
 3. **velanagar**
-4. **shaistaganj**
-5. **sreemangal**
-6. **moulvibazar**
+4. **madhabpur**
+5. **shaistaganj**
+6. **sreemangal**
+7. **moulvibazar**
 
 ---
 ### How to Ride & Fares

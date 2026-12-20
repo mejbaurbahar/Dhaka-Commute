@@ -3,17 +3,22 @@
 > Official route profile, stops list, and commuter travel info for Dola Paribahan (Dhaka-Khulna) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Dola Paribahan (Dhaka-Khulna) (দোলা পরিবহন (ঢাকা-খুলনা))
-- **Total Stops**: 6 stops
+- **Total Stops**: 11 stops
 - **Origin / Starting Terminal**: sayedabad
 - **Destination Terminal**: phultala
 
 ## Complete Stop Sequence
 1. **sayedabad**
 2. **gulistan**
-3. **gopalganj**
-4. **fakirhat**
-5. **khulna**
-6. **phultala**
+3. **cbs_2**
+4. **dhaka**
+5. **munshiganj**
+6. **madaripur**
+7. **gopalganj**
+8. **mollahat**
+9. **fakirhat**
+10. **khulna**
+11. **phultala**
 
 ---
 ### How to Ride & Fares

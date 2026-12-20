@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Patenga–Oxygen (Express) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Patenga–Oxygen (Express) (পতেঙ্গা–অক্সিজেন)
-- **Total Stops**: 7 stops
+- **Total Stops**: 14 stops
 - **Origin / Starting Terminal**: patenga
 - **Destination Terminal**: oxygen
 
@@ -11,10 +11,17 @@
 1. **patenga**
 2. **cepz**
 3. **two_no_gate**
-4. **agrabad**
-5. **gec_circle**
-6. **muradpur**
-7. **oxygen**
+4. **bahaddarhat**
+5. **new_market_ctg**
+6. **akshar_dighi**
+7. **kotwali_ctg**
+8. **agrabad**
+9. **lalkhan_bazar**
+10. **dampara**
+11. **jubilee_road**
+12. **gec_circle**
+13. **muradpur**
+14. **oxygen**
 
 ---
 ### How to Ride & Fares

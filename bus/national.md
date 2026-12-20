@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for National Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: National Paribahan (ন্যাশনাল পরিবহন)
-- **Total Stops**: 15 stops
+- **Total Stops**: 26 stops
 - **Origin / Starting Terminal**: gabtoli
 - **Destination Terminal**: sadarghat
 
@@ -11,18 +11,29 @@
 1. **gabtoli**
 2. **mazar_road**
 3. **technical**
-4. **kallyanpur**
-5. **shyamoli**
-6. **asad_gate**
-7. **bangla_motor**
-8. **farmgate**
-9. **kawran_bazar**
-10. **shahbag**
-11. **press_club**
-12. **paltan**
-13. **gulistan**
-14. **golap_shah_mazar**
-15. **sadarghat**
+4. **darussalam**
+5. **kallyanpur**
+6. **shyamoli**
+7. **shishu_mela**
+8. **college_gate**
+9. **asad_gate**
+10. **khamar_bari**
+11. **farmgate**
+12. **bot_tola**
+13. **kawran_bazar**
+14. **bangla_motor**
+15. **shahbag**
+16. **matsya_bhaban**
+17. **engineering_institute**
+18. **high_court**
+19. **press_club**
+20. **paltan**
+21. **gpo**
+22. **golap_shah_mazar**
+23. **gulistan**
+24. **naya_bazar**
+25. **ray_saheb_bazar**
+26. **sadarghat**
 
 ---
 ### How to Ride & Fares

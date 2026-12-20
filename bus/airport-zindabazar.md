@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Airport–Zindabazar operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Airport–Zindabazar (বিমানবন্দর–জিন্দাবাজার)
-- **Total Stops**: 8 stops
+- **Total Stops**: 11 stops
 - **Origin / Starting Terminal**: airport_syl
 - **Destination Terminal**: zindabazar
 
@@ -13,9 +13,12 @@
 3. **tilagor**
 4. **medical_syl**
 5. **ambarkhana**
-6. **chouhatta**
-7. **taltola_syl**
-8. **zindabazar**
+6. **pathantula**
+7. **chouhatta**
+8. **taltola_syl**
+9. **bondor_bazar_syl**
+10. **kazir_bazar**
+11. **zindabazar**
 
 ---
 ### How to Ride & Fares

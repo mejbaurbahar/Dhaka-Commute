@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC Panchagarh-Pirojpur (Nightly) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Panchagarh-Pirojpur (Nightly) (বিআরটিসি পঞ্চগড়-পিরোজপুর (নৈশ))
-- **Total Stops**: 8 stops
+- **Total Stops**: 10 stops
 - **Origin / Starting Terminal**: panchagarh
 - **Destination Terminal**: pirojpur
 
@@ -13,9 +13,11 @@
 3. **dinajpur**
 4. **bogra**
 5. **pabna**
-6. **faridpur**
-7. **barisal**
-8. **pirojpur**
+6. **kushtia**
+7. **faridpur**
+8. **gopalganj**
+9. **barisal**
+10. **pirojpur**
 
 ---
 ### How to Ride & Fares

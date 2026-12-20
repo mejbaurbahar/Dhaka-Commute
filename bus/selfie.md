@@ -3,15 +3,16 @@
 > Official route profile, stops list, and commuter travel info for Selfie Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Selfie Paribahan (সেলফি পরিবহন)
-- **Total Stops**: 4 stops
+- **Total Stops**: 5 stops
 - **Origin / Starting Terminal**: gabtoli
 - **Destination Terminal**: paturia
 
 ## Complete Stop Sequence
 1. **gabtoli**
 2. **savar**
-3. **manikganj**
-4. **paturia**
+3. **nobinagar**
+4. **manikganj**
+5. **paturia**
 
 ---
 ### How to Ride & Fares

@@ -3,15 +3,16 @@
 > Official route profile, stops list, and commuter travel info for Station–Khalishpur operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Station–Khalishpur (স্টেশন–খালিশপুর)
-- **Total Stops**: 4 stops
+- **Total Stops**: 5 stops
 - **Origin / Starting Terminal**: khulna_station
 - **Destination Terminal**: khalishpur
 
 ## Complete Stop Sequence
 1. **khulna_station**
-2. **khu_bus_terminal**
-3. **sonadanga**
-4. **khalishpur**
+2. **majhirghat**
+3. **khu_bus_terminal**
+4. **sonadanga**
+5. **khalishpur**
 
 ---
 ### How to Ride & Fares

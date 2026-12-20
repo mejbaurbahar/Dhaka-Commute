@@ -3,25 +3,41 @@
 > Official route profile, stops list, and commuter travel info for Dip Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Dip Paribahan (দ্বীপ পরিবহন)
-- **Total Stops**: 14 stops
+- **Total Stops**: 30 stops
 - **Origin / Starting Terminal**: azimpur
 - **Destination Terminal**: kuril
 
 ## Complete Stop Sequence
 1. **azimpur**
-2. **city_college**
-3. **kalabagan**
-4. **panthapath**
-5. **kawran_bazar**
-6. **satrasta**
-7. **nabisco**
-8. **mohakhali**
-9. **wireless**
-10. **gulshan1**
-11. **badda_link_road**
-12. **notun_bazar**
-13. **bashundhara**
-14. **kuril**
+2. **eden_college**
+3. **nilkhet**
+4. **newmarket**
+5. **science_lab**
+6. **city_college**
+7. **kalabagan**
+8. **panthapath**
+9. **kawran_bazar**
+10. **bot_tola**
+11. **satrasta**
+12. **nabisco**
+13. **mohakhali**
+14. **mohakhali_flyover**
+15. **mohakhali_bus_stand**
+16. **wireless**
+17. **brac_square**
+18. **post_office_gulshan**
+19. **gulshan1**
+20. **badda**
+21. **badda_link_road**
+22. **madhya_badda**
+23. **uttar_badda**
+24. **shahjadpur**
+25. **bashtola**
+26. **notun_bazar**
+27. **bashundhara**
+28. **jamuna_future_park**
+29. **kuril_chourasta**
+30. **kuril**
 
 ---
 ### How to Ride & Fares

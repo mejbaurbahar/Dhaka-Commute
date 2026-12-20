@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC Barisal-Chapainawabganj operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Barisal-Chapainawabganj (বিআরটিসি বরিশাল-চাঁপাইনবাবগঞ্জ)
-- **Total Stops**: 6 stops
+- **Total Stops**: 7 stops
 - **Origin / Starting Terminal**: barisal
 - **Destination Terminal**: nawabganj
 
@@ -11,9 +11,10 @@
 1. **barisal**
 2. **gopalganj**
 3. **faridpur**
-4. **pabna**
-5. **rajshahi**
-6. **nawabganj**
+4. **kushtia**
+5. **pabna**
+6. **rajshahi**
+7. **nawabganj**
 
 ---
 ### How to Ride & Fares

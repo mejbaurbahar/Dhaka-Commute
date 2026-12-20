@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Ayath operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Ayath (আয়াত)
-- **Total Stops**: 20 stops
+- **Total Stops**: 23 stops
 - **Origin / Starting Terminal**: chiriyakhana
 - **Destination Terminal**: kamalapur
 
@@ -13,21 +13,24 @@
 3. **shial_bari**
 4. **sony_cinema**
 5. **mirpur2**
-6. **mirpur10**
-7. **kazipara**
-8. **shewrapara**
-9. **taltola**
-10. **agargaon**
-11. **khamar_bari**
-12. **farmgate**
-13. **kawran_bazar**
-14. **bot_tola**
-15. **bangla_motor**
-16. **mogbazar**
-17. **mouchak**
-18. **malibagh**
-19. **rajarbag**
-20. **kamalapur**
+6. **mirpur8**
+7. **mirpur9**
+8. **mirpur10**
+9. **kazipara**
+10. **shewrapara**
+11. **taltola**
+12. **agargaon**
+13. **khamar_bari**
+14. **farmgate**
+15. **bot_tola**
+16. **kawran_bazar**
+17. **bangla_motor**
+18. **mogbazar**
+19. **moghbazar_crossing**
+20. **mouchak**
+21. **malibagh**
+22. **rajarbag**
+23. **kamalapur**
 
 ---
 ### How to Ride & Fares

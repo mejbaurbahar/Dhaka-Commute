@@ -3,29 +3,38 @@
 > Official route profile, stops list, and commuter travel info for Rongdhonu Express operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Rongdhonu Express (রংধনু এক্সপ্রেস)
-- **Total Stops**: 18 stops
+- **Total Stops**: 27 stops
 - **Origin / Starting Terminal**: adabor
 - **Destination Terminal**: postagola
 
 ## Complete Stop Sequence
 1. **adabor**
-2. **mohammadpur**
+2. **japan_garden**
 3. **shia_masjid**
-4. **shyamoli**
-5. **college_gate**
-6. **asad_gate**
-7. **kalabagan**
-8. **science_lab**
-9. **katabon**
-10. **bata_signal**
-11. **shahbag**
-12. **kakrail**
-13. **fokirapul**
-14. **motijheel**
-15. **dayaganj**
-16. **jurain**
-17. **dholairpar**
-18. **postagola**
+4. **mohammadpur**
+5. **ring_road**
+6. **shyamoli**
+7. **shishu_mela**
+8. **college_gate**
+9. **chinese**
+10. **asad_gate**
+11. **kalabagan**
+12. **city_college**
+13. **science_lab**
+14. **bata_signal**
+15. **katabon**
+16. **shahbag**
+17. **matsya_bhaban**
+18. **kakrail**
+19. **fokirapul**
+20. **motijheel**
+21. **ittefaq_moor**
+22. **tikatuli**
+23. **dayaganj**
+24. **gandaria**
+25. **jurain**
+26. **dholairpar**
+27. **postagola**
 
 ---
 ### How to Ride & Fares

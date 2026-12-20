@@ -3,18 +3,21 @@
 > Official route profile, stops list, and commuter travel info for BRTC Dhaka-Shyamnagar (AC) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Dhaka-Shyamnagar (AC) (বিআরটিসি ঢাকা-শ্যামনগর (এসি))
-- **Total Stops**: 7 stops
+- **Total Stops**: 10 stops
 - **Origin / Starting Terminal**: gulistan
 - **Destination Terminal**: shyamnagar
 
 ## Complete Stop Sequence
 1. **gulistan**
 2. **cbs_2**
-3. **faridpur**
-4. **gopalganj**
-5. **khulna**
-6. **satkhira**
-7. **shyamnagar**
+3. **dhaka**
+4. **dohar**
+5. **nawabganj_dhaka**
+6. **faridpur**
+7. **gopalganj**
+8. **khulna**
+9. **satkhira**
+10. **shyamnagar**
 
 ---
 ### How to Ride & Fares

@@ -3,29 +3,32 @@
 > Official route profile, stops list, and commuter travel info for Mirpur Link operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Mirpur Link (মিরপুর লিংক)
-- **Total Stops**: 18 stops
+- **Total Stops**: 21 stops
 - **Origin / Starting Terminal**: ecb
-- **Destination Terminal**: azimpur
+- **Destination Terminal**: eden_college
 
 ## Complete Stop Sequence
 1. **ecb**
 2. **kalshi**
-3. **purobi**
-4. **mirpur11**
-5. **mirpur10**
-6. **kazipara**
-7. **shewrapara**
-8. **taltola**
-9. **agargaon**
-10. **khamar_bari**
-11. **dhanmondi27**
+3. **pallabi**
+4. **purobi**
+5. **mirpur11**
+6. **mirpur10**
+7. **kazipara**
+8. **shewrapara**
+9. **taltola**
+10. **agargaon**
+11. **khamar_bari**
 12. **shukrabad**
 13. **dhanmondi32**
-14. **kalabagan**
-15. **city_college**
-16. **newmarket**
-17. **nilkhet**
+14. **dhanmondi27**
+15. **kalabagan**
+16. **city_college**
+17. **bata_signal**
 18. **azimpur**
+19. **nilkhet**
+20. **newmarket**
+21. **eden_college**
 
 ---
 ### How to Ride & Fares

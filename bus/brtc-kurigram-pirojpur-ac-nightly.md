@@ -3,19 +3,23 @@
 > Official route profile, stops list, and commuter travel info for BRTC Kurigram-Pirojpur (AC Nightly) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Kurigram-Pirojpur (AC Nightly) (বিআরটিসি কুড়িগ্রাম-পিরোজপুর (এসি নৈশ))
-- **Total Stops**: 8 stops
+- **Total Stops**: 12 stops
 - **Origin / Starting Terminal**: kurigram
 - **Destination Terminal**: pirojpur
 
 ## Complete Stop Sequence
 1. **kurigram**
 2. **rangpur**
-3. **bogra**
-4. **pabna**
-5. **faridpur**
-6. **gopalganj**
-7. **barisal**
-8. **pirojpur**
+3. **palashbari**
+4. **gobindaganj**
+5. **mokamtola**
+6. **bogra**
+7. **pabna**
+8. **kushtia**
+9. **faridpur**
+10. **gopalganj**
+11. **barisal**
+12. **pirojpur**
 
 ---
 ### How to Ride & Fares

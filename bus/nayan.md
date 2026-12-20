@@ -3,16 +3,20 @@
 > Official route profile, stops list, and commuter travel info for Nayan Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Nayan Paribahan (নয়ন পরিবহন)
-- **Total Stops**: 5 stops
+- **Total Stops**: 9 stops
 - **Origin / Starting Terminal**: gulistan
 - **Destination Terminal**: munshiganj
 
 ## Complete Stop Sequence
 1. **gulistan**
 2. **jatrabari**
-3. **sayedabad**
-4. **postagola**
-5. **munshiganj**
+3. **janapath_moor**
+4. **sayedabad**
+5. **jurain**
+6. **dholairpar**
+7. **postagola**
+8. **kadamtoli**
+9. **munshiganj**
 
 ---
 ### How to Ride & Fares

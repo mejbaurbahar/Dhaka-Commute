@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for 8 No. operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: 8 No. (৮নং)
-- **Total Stops**: 23 stops
+- **Total Stops**: 29 stops
 - **Origin / Starting Terminal**: jatrabari
 - **Destination Terminal**: gabtoli
 
@@ -11,26 +11,32 @@
 1. **jatrabari**
 2. **janapath_moor**
 3. **sayedabad**
-4. **motijheel**
+4. **ittefaq_moor**
 5. **dainik_bangla_moor**
-6. **paltan**
-7. **press_club**
-8. **matsya_bhaban**
-9. **high_court**
-10. **shahbag**
-11. **bangla_motor**
-12. **kawran_bazar**
-13. **bot_tola**
-14. **farmgate**
-15. **khamar_bari**
-16. **asad_gate**
-17. **college_gate**
-18. **shishu_mela**
-19. **shyamoli**
-20. **kallyanpur**
-21. **technical**
-22. **mazar_road**
-23. **gabtoli**
+6. **motijheel**
+7. **gulistan**
+8. **gpo**
+9. **paltan**
+10. **press_club**
+11. **high_court**
+12. **engineering_institute**
+13. **matsya_bhaban**
+14. **shahbag**
+15. **bangla_motor**
+16. **bot_tola**
+17. **kawran_bazar**
+18. **farmgate**
+19. **khamar_bari**
+20. **asad_gate**
+21. **chinese**
+22. **college_gate**
+23. **shishu_mela**
+24. **shyamoli**
+25. **kallyanpur**
+26. **darussalam**
+27. **mazar_road**
+28. **technical**
+29. **gabtoli**
 
 ---
 ### How to Ride & Fares

@@ -3,20 +3,22 @@
 > Official route profile, stops list, and commuter travel info for Laxmi Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Laxmi Paribahan (লক্ষ্মী পরিবহন)
-- **Total Stops**: 9 stops
+- **Total Stops**: 11 stops
 - **Origin / Starting Terminal**: mohammadpur
 - **Destination Terminal**: azimpur
 
 ## Complete Stop Sequence
 1. **mohammadpur**
 2. **shankar**
-3. **dhanmondi15**
-4. **jigatola**
-5. **city_college**
-6. **science_lab**
-7. **newmarket**
-8. **nilkhet**
-9. **azimpur**
+3. **star_kabab**
+4. **dhanmondi15**
+5. **jigatola**
+6. **city_college**
+7. **science_lab**
+8. **newmarket**
+9. **nilkhet**
+10. **eden_college**
+11. **azimpur**
 
 ---
 ### How to Ride & Fares

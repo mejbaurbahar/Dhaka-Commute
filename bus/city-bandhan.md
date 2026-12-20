@@ -3,31 +3,51 @@
 > Official route profile, stops list, and commuter travel info for City Bandhan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: City Bandhan (সিটি বন্ধন)
-- **Total Stops**: 20 stops
+- **Total Stops**: 40 stops
 - **Origin / Starting Terminal**: motijheel
 - **Destination Terminal**: hemayetpur
 
 ## Complete Stop Sequence
 1. **motijheel**
-2. **gulistan**
-3. **shahbag**
-4. **farmgate**
-5. **jahangir_gate**
-6. **mohakhali**
-7. **wireless**
-8. **gulshan1**
-9. **agargaon**
-10. **shishu_mela**
-11. **shyamoli**
-12. **kallyanpur**
-13. **technical**
-14. **mazar_road**
-15. **gabtoli**
-16. **parbat**
-17. **amin_bazar**
-18. **modhumoti**
-19. **boliarpur**
-20. **hemayetpur**
+2. **dainik_bangla_moor**
+3. **ittefaq_moor**
+4. **gulistan**
+5. **golap_shah_mazar**
+6. **gpo**
+7. **paltan**
+8. **press_club**
+9. **high_court**
+10. **engineering_institute**
+11. **matsya_bhaban**
+12. **shahbag**
+13. **bangla_motor**
+14. **kawran_bazar**
+15. **bot_tola**
+16. **farmgate**
+17. **bijoy_sarani**
+18. **tejgaon**
+19. **jahangir_gate**
+20. **mohakhali**
+21. **mohakhali_flyover**
+22. **mohakhali_bus_stand**
+23. **wireless**
+24. **brac_square**
+25. **post_office_gulshan**
+26. **gulshan1**
+27. **agargaon**
+28. **shyamoli**
+29. **shishu_mela**
+30. **kallyanpur**
+31. **darussalam**
+32. **mazar_road**
+33. **technical**
+34. **gabtoli**
+35. **parbat**
+36. **amin_bazar**
+37. **modhumoti**
+38. **bilamalia**
+39. **boliarpur**
+40. **hemayetpur**
 
 ---
 ### How to Ride & Fares

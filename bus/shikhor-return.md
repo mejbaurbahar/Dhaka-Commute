@@ -3,33 +3,38 @@
 > Official route profile, stops list, and commuter travel info for Shikhor Paribahan (Return) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Shikhor Paribahan (Return) (শিখর পরিবহন)
-- **Total Stops**: 22 stops
+- **Total Stops**: 27 stops
 - **Origin / Starting Terminal**: jatrabari
 - **Destination Terminal**: mirpur12
 
 ## Complete Stop Sequence
 1. **jatrabari**
-2. **sayedabad**
-3. **gulistan**
-4. **gpo**
-5. **paltan**
-6. **press_club**
-7. **high_court**
-8. **matsya_bhaban**
-9. **shahbag**
-10. **bangla_motor**
-11. **kawran_bazar**
-12. **farmgate**
-13. **bijoy_sarani**
-14. **agargaon**
-15. **taltola**
-16. **shewrapara**
-17. **kazipara**
-18. **mirpur10**
-19. **mirpur11**
-20. **pallabi**
-21. **purobi**
-22. **mirpur12**
+2. **janapath_moor**
+3. **sayedabad**
+4. **gulistan**
+5. **golap_shah_mazar**
+6. **gpo**
+7. **paltan**
+8. **press_club**
+9. **matsya_bhaban**
+10. **high_court**
+11. **engineering_institute**
+12. **shahbag**
+13. **bangla_motor**
+14. **bot_tola**
+15. **kawran_bazar**
+16. **farmgate**
+17. **bijoy_sarani**
+18. **zia_uddyan**
+19. **taltola**
+20. **agargaon**
+21. **shewrapara**
+22. **kazipara**
+23. **mirpur10**
+24. **purobi**
+25. **mirpur11**
+26. **pallabi**
+27. **mirpur12**
 
 ---
 ### How to Ride & Fares

@@ -3,16 +3,17 @@
 > Official route profile, stops list, and commuter travel info for Shohagh Paribahan (Dhaka-Benapole via Magura, AC) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Shohagh Paribahan (Dhaka-Benapole via Magura, AC) (শোহাগ পরিবহন (মাগুরা-বেনাপোল, এসি))
-- **Total Stops**: 5 stops
+- **Total Stops**: 6 stops
 - **Origin / Starting Terminal**: kamalapur
 - **Destination Terminal**: benapole
 
 ## Complete Stop Sequence
 1. **kamalapur**
-2. **sayedabad**
-3. **magura**
-4. **jessore**
-5. **benapole**
+2. **maniknagar**
+3. **sayedabad**
+4. **magura**
+5. **jessore**
+6. **benapole**
 
 ---
 ### How to Ride & Fares

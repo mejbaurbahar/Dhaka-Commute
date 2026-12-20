@@ -3,19 +3,21 @@
 > Official route profile, stops list, and commuter travel info for Padma Line operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Padma Line (পদ্মা লাইন)
-- **Total Stops**: 8 stops
+- **Total Stops**: 10 stops
 - **Origin / Starting Terminal**: gabtoli
 - **Destination Terminal**: paturia
 
 ## Complete Stop Sequence
 1. **gabtoli**
-2. **amin_bazar**
-3. **hemayetpur**
-4. **savar_bus_stand**
-5. **nabinagar_bazar**
-6. **dhamrai**
-7. **manikganj_bazar**
-8. **paturia**
+2. **parbat**
+3. **amin_bazar**
+4. **hemayetpur**
+5. **savar_bus_stand**
+6. **nabinagar_bazar**
+7. **dhamrai**
+8. **manikganj_bazar**
+9. **aricha_ghat**
+10. **paturia**
 
 ---
 ### How to Ride & Fares

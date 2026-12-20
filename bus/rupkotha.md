@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Rupkotha operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Rupkotha (রুপকথা)
-- **Total Stops**: 23 stops
+- **Total Stops**: 34 stops
 - **Origin / Starting Terminal**: gabtoli
 - **Destination Terminal**: abdullahpur
 
@@ -11,26 +11,37 @@
 1. **gabtoli**
 2. **mazar_road**
 3. **technical**
-4. **ansar_camp**
-5. **mirpur1**
-6. **sony_cinema**
-7. **mirpur2**
-8. **mirpur10**
-9. **mirpur11**
-10. **purobi**
-11. **kalshi**
-12. **ecb**
-13. **mes**
-14. **shewra**
-15. **kuril**
-16. **kuril_chourasta**
-17. **khilkhet**
-18. **airport**
-19. **jashimuddin**
-20. **rajlakshmi**
-21. **azampur**
-22. **uttara**
-23. **abdullahpur**
+4. **bangla_college**
+5. **tolarbag**
+6. **ansar_camp**
+7. **mirpur1**
+8. **mirpur2**
+9. **sony_cinema**
+10. **mirpur8**
+11. **mirpur9**
+12. **mirpur10**
+13. **purobi**
+14. **mirpur11**
+15. **pallabi**
+16. **kalshi**
+17. **ecb**
+18. **mes**
+19. **shewra**
+20. **kuril_chourasta**
+21. **kuril**
+22. **khilkhet**
+23. **kawla**
+24. **airport**
+25. **jasimuddin_square**
+26. **jashimuddin**
+27. **rajlakshmi_crossing**
+28. **rajlakshmi**
+29. **azampur**
+30. **uttara_sector7**
+31. **uttara_sector5**
+32. **uttara**
+33. **house_building**
+34. **abdullahpur**
 
 ---
 ### How to Ride & Fares

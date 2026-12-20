@@ -3,26 +3,35 @@
 > Official route profile, stops list, and commuter travel info for Robrob operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Robrob (রবরব)
-- **Total Stops**: 15 stops
+- **Total Stops**: 24 stops
 - **Origin / Starting Terminal**: gabtoli
 - **Destination Terminal**: airport
 
 ## Complete Stop Sequence
 1. **gabtoli**
-2. **technical**
-3. **ansar_camp**
-4. **mirpur1**
-5. **mirpur2**
-6. **mirpur10**
-7. **mirpur11**
-8. **purobi**
-9. **kalshi**
-10. **ecb**
-11. **mes**
-12. **shewrapara**
-13. **kuril**
-14. **khilkhet**
-15. **airport**
+2. **mazar_road**
+3. **technical**
+4. **bangla_college**
+5. **tolarbag**
+6. **ansar_camp**
+7. **mirpur1**
+8. **sony_cinema**
+9. **mirpur2**
+10. **mirpur8**
+11. **mirpur9**
+12. **mirpur10**
+13. **purobi**
+14. **mirpur11**
+15. **pallabi**
+16. **kalshi**
+17. **ecb**
+18. **mes**
+19. **shewrapara**
+20. **kuril**
+21. **kuril_chourasta**
+22. **khilkhet**
+23. **kawla**
+24. **airport**
 
 ---
 ### How to Ride & Fares

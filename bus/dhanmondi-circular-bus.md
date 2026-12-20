@@ -3,23 +3,27 @@
 > Official route profile, stops list, and commuter travel info for Dhanmondi Circular Bus operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Dhanmondi Circular Bus (ধানমন্ডি সার্কুলার বাস)
-- **Total Stops**: 12 stops
+- **Total Stops**: 16 stops
 - **Origin / Starting Terminal**: dhanmondi27
-- **Destination Terminal**: dhanmondi15
+- **Destination Terminal**: shankar
 
 ## Complete Stop Sequence
 1. **dhanmondi27**
-2. **dhanmondi32**
-3. **kalabagan**
-4. **science_lab**
-5. **newmarket**
-6. **nilkhet**
-7. **azimpur**
-8. **bata_signal**
-9. **city_college**
-10. **jigatola**
-11. **shankar**
-12. **dhanmondi15**
+2. **shukrabad**
+3. **dhanmondi32**
+4. **kalabagan**
+5. **city_college**
+6. **science_lab**
+7. **newmarket**
+8. **nilkhet**
+9. **eden_college**
+10. **azimpur**
+11. **bata_signal**
+12. **katabon**
+13. **jigatola**
+14. **dhanmondi15**
+15. **star_kabab**
+16. **shankar**
 
 ---
 ### How to Ride & Fares

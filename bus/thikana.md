@@ -3,19 +3,41 @@
 > Official route profile, stops list, and commuter travel info for Thikana Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Thikana Paribahan (ঠিকানা পরিবহন)
-- **Total Stops**: 8 stops
+- **Total Stops**: 30 stops
 - **Origin / Starting Terminal**: sayedabad
 - **Destination Terminal**: savar
 
 ## Complete Stop Sequence
 1. **sayedabad**
-2. **jatrabari**
-3. **gulistan**
-4. **shahbag**
-5. **science_lab**
-6. **kallyanpur**
-7. **gabtoli**
-8. **savar**
+2. **janapath_moor**
+3. **jatrabari**
+4. **gulistan**
+5. **golap_shah_mazar**
+6. **gpo**
+7. **paltan**
+8. **press_club**
+9. **high_court**
+10. **engineering_institute**
+11. **matsya_bhaban**
+12. **shahbag**
+13. **bata_signal**
+14. **katabon**
+15. **science_lab**
+16. **city_college**
+17. **jigatola**
+18. **dhanmondi15**
+19. **shankar**
+20. **mohammadpur**
+21. **asad_gate**
+22. **college_gate**
+23. **shishu_mela**
+24. **shyamoli**
+25. **kallyanpur**
+26. **darussalam**
+27. **technical**
+28. **mazar_road**
+29. **gabtoli**
+30. **savar**
 
 ---
 ### How to Ride & Fares

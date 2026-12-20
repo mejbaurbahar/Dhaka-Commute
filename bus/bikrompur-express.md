@@ -3,21 +3,25 @@
 > Official route profile, stops list, and commuter travel info for Bikrompur Express operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Bikrompur Express (বিক্রমপুর এক্সপ্রেস)
-- **Total Stops**: 10 stops
+- **Total Stops**: 14 stops
 - **Origin / Starting Terminal**: gulistan
 - **Destination Terminal**: maowa
 
 ## Complete Stop Sequence
 1. **gulistan**
 2. **jatrabari**
-3. **sayedabad**
-4. **postagola**
-5. **kadamtoli**
-6. **hasnabad**
-7. **nimtola**
-8. **kuchimura**
-9. **sreenagar**
-10. **maowa**
+3. **janapath_moor**
+4. **sayedabad**
+5. **jurain**
+6. **dholairpar**
+7. **postagola**
+8. **kadamtoli**
+9. **hasnabad**
+10. **rajendrapur**
+11. **kuchimura**
+12. **nimtola**
+13. **sreenagar**
+14. **maowa**
 
 ---
 ### How to Ride & Fares

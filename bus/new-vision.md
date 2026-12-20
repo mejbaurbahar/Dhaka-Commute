@@ -3,9 +3,9 @@
 > Official route profile, stops list, and commuter travel info for New Vision operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: New Vision (নিউ ভিশন)
-- **Total Stops**: 23 stops
+- **Total Stops**: 31 stops
 - **Origin / Starting Terminal**: chiriyakhana
-- **Destination Terminal**: motijheel
+- **Destination Terminal**: dainik_bangla_moor
 
 ## Complete Stop Sequence
 1. **chiriyakhana**
@@ -13,24 +13,32 @@
 3. **shial_bari**
 4. **mirpur1**
 5. **ansar_camp**
-6. **technical**
-7. **mazar_road**
-8. **kallyanpur**
-9. **shyamoli**
-10. **shishu_mela**
-11. **college_gate**
-12. **asad_gate**
-13. **khamar_bari**
-14. **farmgate**
-15. **kawran_bazar**
-16. **bot_tola**
-17. **bangla_motor**
-18. **shahbag**
-19. **high_court**
-20. **press_club**
-21. **paltan**
-22. **dainik_bangla_moor**
-23. **motijheel**
+6. **tolarbag**
+7. **bangla_college**
+8. **mazar_road**
+9. **technical**
+10. **darussalam**
+11. **kallyanpur**
+12. **shyamoli**
+13. **shishu_mela**
+14. **college_gate**
+15. **chinese**
+16. **asad_gate**
+17. **khamar_bari**
+18. **farmgate**
+19. **bot_tola**
+20. **kawran_bazar**
+21. **bangla_motor**
+22. **shahbag**
+23. **matsya_bhaban**
+24. **engineering_institute**
+25. **high_court**
+26. **press_club**
+27. **paltan**
+28. **gpo**
+29. **gulistan**
+30. **motijheel**
+31. **dainik_bangla_moor**
 
 ---
 ### How to Ride & Fares

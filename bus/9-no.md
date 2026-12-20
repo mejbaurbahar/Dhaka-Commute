@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for 9 No. operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: 9 No. (৯নং)
-- **Total Stops**: 16 stops
+- **Total Stops**: 18 stops
 - **Origin / Starting Terminal**: college_gate
 - **Destination Terminal**: mirpur12
 
@@ -12,18 +12,20 @@
 2. **shishu_mela**
 3. **shyamoli**
 4. **kallyanpur**
-5. **darussalam**
-6. **technical**
-7. **bangla_college**
-8. **tolarbag**
-9. **ansar_camp**
-10. **mirpur1**
-11. **sony_cinema**
+5. **technical**
+6. **darussalam**
+7. **mazar_road**
+8. **bangla_college**
+9. **tolarbag**
+10. **ansar_camp**
+11. **mirpur1**
 12. **mirpur2**
-13. **proshika_moor**
-14. **pallabi**
-15. **buet_market**
-16. **mirpur12**
+13. **sony_cinema**
+14. **mirpur3**
+15. **proshika_moor**
+16. **pallabi**
+17. **buet_market**
+18. **mirpur12**
 
 ---
 ### How to Ride & Fares

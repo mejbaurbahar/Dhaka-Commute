@@ -3,19 +3,22 @@
 > Official route profile, stops list, and commuter travel info for BRTC Netrokona-Mongla operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Netrokona-Mongla (বিআরটিসি নেত্রকোনা-মংলা)
-- **Total Stops**: 8 stops
+- **Total Stops**: 11 stops
 - **Origin / Starting Terminal**: netrokona
 - **Destination Terminal**: mongla
 
 ## Complete Stop Sequence
 1. **netrokona**
 2. **mymensingh**
-3. **dhaka**
-4. **faridpur**
-5. **gopalganj**
-6. **khulna**
-7. **bagerhat**
-8. **mongla**
+3. **gazipur**
+4. **dhaka**
+5. **dohar**
+6. **nawabganj_dhaka**
+7. **faridpur**
+8. **gopalganj**
+9. **khulna**
+10. **bagerhat**
+11. **mongla**
 
 ---
 ### How to Ride & Fares

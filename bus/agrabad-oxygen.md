@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Agrabad–Oxygen operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Agrabad–Oxygen (আগ্রাবাদ–অক্সিজেন)
-- **Total Stops**: 15 stops
+- **Total Stops**: 18 stops
 - **Origin / Starting Terminal**: patenga
 - **Destination Terminal**: oxygen
 
@@ -14,15 +14,18 @@
 4. **bahaddarhat**
 5. **new_market_ctg**
 6. **akshar_dighi**
-7. **kotwali_ctg**
-8. **agrabad**
-9. **lalkhan_bazar**
-10. **dampara**
-11. **jubilee_road**
-12. **gec_circle**
-13. **sholoshahar**
-14. **muradpur**
-15. **oxygen**
+7. **reazuddin_bazar**
+8. **chawkbazar_ctg**
+9. **anderkilla**
+10. **kotwali_ctg**
+11. **agrabad**
+12. **dampara**
+13. **lalkhan_bazar**
+14. **jubilee_road**
+15. **gec_circle**
+16. **sholoshahar**
+17. **muradpur**
+18. **oxygen**
 
 ---
 ### How to Ride & Fares

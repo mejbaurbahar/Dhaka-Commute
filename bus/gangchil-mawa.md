@@ -3,28 +3,37 @@
 > Official route profile, stops list, and commuter travel info for Gangchil (Mawa) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Gangchil (Mawa) (গাংচিল)
-- **Total Stops**: 17 stops
+- **Total Stops**: 26 stops
 - **Origin / Starting Terminal**: mohammadpur
 - **Destination Terminal**: mawa
 
 ## Complete Stop Sequence
 1. **mohammadpur**
 2. **shankar**
-3. **dhanmondi15**
-4. **jigatola**
-5. **city_college**
-6. **newmarket**
-7. **nilkhet**
+3. **star_kabab**
+4. **dhanmondi15**
+5. **jigatola**
+6. **city_college**
+7. **bata_signal**
 8. **azimpur**
-9. **bakshi_bazar**
-10. **gulistan**
-11. **jatrabari**
-12. **jurain**
-13. **postagola**
-14. **keraniganj**
-15. **kuchimura**
-16. **sreenagar**
-17. **mawa**
+9. **nilkhet**
+10. **newmarket**
+11. **eden_college**
+12. **dhakeshwari**
+13. **bakshi_bazar**
+14. **chankhar_pul**
+15. **gulistan**
+16. **jatrabari**
+17. **shanir_akhra**
+18. **shonir_akhra**
+19. **postagola**
+20. **jurain**
+21. **dholairpar**
+22. **keraniganj**
+23. **kuchimura**
+24. **nimtola**
+25. **sreenagar**
+26. **mawa**
 
 ---
 ### How to Ride & Fares

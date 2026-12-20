@@ -3,35 +3,52 @@
 > Official route profile, stops list, and commuter travel info for Active Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Active Paribahan (এক্টিভ পরিবহন)
-- **Total Stops**: 24 stops
+- **Total Stops**: 41 stops
 - **Origin / Starting Terminal**: shia_masjid
 - **Destination Terminal**: abdullahpur
 
 ## Complete Stop Sequence
 1. **shia_masjid**
-2. **adabor**
-3. **shyamoli**
-4. **technical**
-5. **ansar_camp**
-6. **mirpur1**
-7. **sony_cinema**
-8. **mirpur2**
-9. **mirpur10**
-10. **mirpur11**
-11. **purobi**
-12. **kalshi**
-13. **ecb**
-14. **mes**
-15. **shewrapara**
-16. **kuril**
-17. **kuril_chourasta**
-18. **khilkhet**
-19. **airport**
-20. **jashimuddin**
-21. **rajlakshmi**
-22. **azampur**
-23. **uttara**
-24. **abdullahpur**
+2. **japan_garden**
+3. **ring_road**
+4. **adabor**
+5. **mohammadpur**
+6. **shyamoli**
+7. **kallyanpur**
+8. **darussalam**
+9. **mazar_road**
+10. **technical**
+11. **bangla_college**
+12. **tolarbag**
+13. **ansar_camp**
+14. **mirpur1**
+15. **mirpur2**
+16. **sony_cinema**
+17. **mirpur8**
+18. **mirpur9**
+19. **mirpur10**
+20. **purobi**
+21. **mirpur11**
+22. **pallabi**
+23. **kalshi**
+24. **ecb**
+25. **mes**
+26. **shewrapara**
+27. **kuril**
+28. **kuril_chourasta**
+29. **khilkhet**
+30. **kawla**
+31. **airport**
+32. **jasimuddin_square**
+33. **jashimuddin**
+34. **rajlakshmi_crossing**
+35. **rajlakshmi**
+36. **azampur**
+37. **uttara_sector7**
+38. **uttara_sector5**
+39. **uttara**
+40. **house_building**
+41. **abdullahpur**
 
 ---
 ### How to Ride & Fares

@@ -3,20 +3,27 @@
 > Official route profile, stops list, and commuter travel info for Projapati operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Projapati (প্রজাপতি)
-- **Total Stops**: 9 stops
+- **Total Stops**: 16 stops
 - **Origin / Starting Terminal**: bosila
 - **Destination Terminal**: mirpur10
 
 ## Complete Stop Sequence
 1. **bosila**
-2. **mohammadpur**
-3. **kallyanpur**
-4. **bangla_college**
-5. **ansar_camp**
-6. **mirpur1**
-7. **sony_cinema**
-8. **mirpur2**
-9. **mirpur10**
+2. **dhaka_uddan**
+3. **mohammadpur**
+4. **kallyanpur**
+5. **darussalam**
+6. **mazar_road**
+7. **technical**
+8. **bangla_college**
+9. **tolarbag**
+10. **ansar_camp**
+11. **mirpur1**
+12. **mirpur2**
+13. **sony_cinema**
+14. **mirpur8**
+15. **mirpur9**
+16. **mirpur10**
 
 ---
 ### How to Ride & Fares

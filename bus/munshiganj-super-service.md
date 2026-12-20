@@ -3,17 +3,20 @@
 > Official route profile, stops list, and commuter travel info for Munshiganj Super Service operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Munshiganj Super Service (মুন্সীগঞ্জ সুপার সার্ভিস)
-- **Total Stops**: 6 stops
+- **Total Stops**: 9 stops
 - **Origin / Starting Terminal**: gulistan
 - **Destination Terminal**: munshiganj
 
 ## Complete Stop Sequence
 1. **gulistan**
 2. **jatrabari**
-3. **sayedabad**
-4. **postagola**
-5. **kadamtoli**
-6. **munshiganj**
+3. **janapath_moor**
+4. **sayedabad**
+5. **jurain**
+6. **dholairpar**
+7. **postagola**
+8. **kadamtoli**
+9. **munshiganj**
 
 ---
 ### How to Ride & Fares

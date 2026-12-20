@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC Rangpur-Gopalganj (AC) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Rangpur-Gopalganj (AC) (বিআরটিসি রংপুর-গোপালগঞ্জ (এসি))
-- **Total Stops**: 6 stops
+- **Total Stops**: 7 stops
 - **Origin / Starting Terminal**: rangpur
 - **Destination Terminal**: gopalganj
 
@@ -12,8 +12,9 @@
 2. **dinajpur**
 3. **bogra**
 4. **pabna**
-5. **faridpur**
-6. **gopalganj**
+5. **kushtia**
+6. **faridpur**
+7. **gopalganj**
 
 ---
 ### How to Ride & Fares

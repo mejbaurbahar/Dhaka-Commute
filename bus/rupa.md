@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Rupa Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Rupa Paribahan (রুপা পরিবহন)
-- **Total Stops**: 9 stops
+- **Total Stops**: 13 stops
 - **Origin / Starting Terminal**: gabtoli
 - **Destination Terminal**: mirpur14
 
@@ -11,12 +11,16 @@
 1. **gabtoli**
 2. **mazar_road**
 3. **technical**
-4. **ansar_camp**
-5. **mirpur1**
-6. **sony_cinema**
-7. **mirpur2**
-8. **mirpur10**
-9. **mirpur14**
+4. **bangla_college**
+5. **tolarbag**
+6. **ansar_camp**
+7. **mirpur1**
+8. **mirpur2**
+9. **sony_cinema**
+10. **mirpur8**
+11. **mirpur9**
+12. **mirpur10**
+13. **mirpur14**
 
 ---
 ### How to Ride & Fares

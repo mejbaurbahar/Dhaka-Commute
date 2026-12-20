@@ -3,30 +3,38 @@
 > Official route profile, stops list, and commuter travel info for Meghla Transport operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Meghla Transport (মেঘলা ট্রান্সপোর্ট)
-- **Total Stops**: 19 stops
+- **Total Stops**: 27 stops
 - **Origin / Starting Terminal**: kalabagan
 - **Destination Terminal**: vulta
 
 ## Complete Stop Sequence
 1. **kalabagan**
-2. **science_lab**
-3. **katabon**
+2. **city_college**
+3. **science_lab**
 4. **bata_signal**
-5. **shahbag**
-6. **matsya_bhaban**
+5. **katabon**
+6. **shahbag**
 7. **high_court**
-8. **press_club**
-9. **paltan**
-10. **gpo**
-11. **gulistan**
-12. **sayedabad**
-13. **janapath_moor**
-14. **jatrabari**
-15. **shonir_akhra**
-16. **signboard**
-17. **kanchpur**
-18. **tarabo**
-19. **vulta**
+8. **matsya_bhaban**
+9. **engineering_institute**
+10. **press_club**
+11. **paltan**
+12. **gpo**
+13. **golap_shah_mazar**
+14. **gulistan**
+15. **sayedabad**
+16. **janapath_moor**
+17. **jatrabari**
+18. **kazla**
+19. **shanir_akhra**
+20. **shonir_akhra**
+21. **rayerbag**
+22. **matuail**
+23. **signboard**
+24. **chittagong_road**
+25. **kanchpur**
+26. **tarabo**
+27. **vulta**
 
 ---
 ### How to Ride & Fares

@@ -3,15 +3,34 @@
 > Official route profile, stops list, and commuter travel info for Master Travels (Dhaka-Khulna) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Master Travels (Dhaka-Khulna) (মাস্টার ট্রাভেলস (ঢাকা-খুলনা))
-- **Total Stops**: 4 stops
+- **Total Stops**: 23 stops
 - **Origin / Starting Terminal**: abdullahpur
 - **Destination Terminal**: khulna
 
 ## Complete Stop Sequence
 1. **abdullahpur**
-2. **sayedabad**
-3. **gopalganj**
-4. **khulna**
+2. **rajlakshmi**
+3. **jashimuddin**
+4. **airport**
+5. **khilkhet**
+6. **kuril_chourasta**
+7. **kuril**
+8. **jamuna_future_park**
+9. **bashundhara**
+10. **nadda**
+11. **notun_bazar**
+12. **bashtola**
+13. **uttar_badda**
+14. **merul**
+15. **rampura**
+16. **rampura_bazar**
+17. **malibagh**
+18. **mugdapara**
+19. **sayedabad**
+20. **gulistan**
+21. **vatiapara**
+22. **gopalganj**
+23. **khulna**
 
 ---
 ### How to Ride & Fares

@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Trust Transport AC operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Trust Transport AC (ট্রাস্ট ট্রান্সপোর্ট এসি)
-- **Total Stops**: 9 stops
+- **Total Stops**: 14 stops
 - **Origin / Starting Terminal**: mirpur_dohs
 - **Destination Terminal**: kawran_bazar
 
@@ -12,11 +12,16 @@
 2. **kalshi**
 3. **ecb**
 4. **cantonment**
-5. **workshop**
-6. **saudi_colony**
-7. **jahangir_gate**
-8. **farmgate**
-9. **kawran_bazar**
+5. **adamjee_college**
+6. **garrison**
+7. **workshop**
+8. **saudi_colony**
+9. **jahangir_gate**
+10. **tejgaon**
+11. **bijoy_sarani**
+12. **farmgate**
+13. **bot_tola**
+14. **kawran_bazar**
 
 ---
 ### How to Ride & Fares

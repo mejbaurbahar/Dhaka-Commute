@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Mirpur Circular Bus (DTCA) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Mirpur Circular Bus (DTCA) (মিরপুর চক্রাকার বাস (ডিটিসিএ))
-- **Total Stops**: 6 stops
+- **Total Stops**: 16 stops
 - **Origin / Starting Terminal**: mirpur1
 - **Destination Terminal**: ansar_camp
 
@@ -11,9 +11,19 @@
 1. **mirpur1**
 2. **kachukhet**
 3. **sainik_club**
-4. **jahangir_gate**
-5. **agargaon**
-6. **ansar_camp**
+4. **chairman_bari**
+5. **amtola**
+6. **mohakhali_bus_stand**
+7. **mohakhali_flyover**
+8. **mohakhali**
+9. **jahangir_gate**
+10. **agargaon**
+11. **shishu_mela**
+12. **shyamoli**
+13. **kallyanpur**
+14. **mazar_road**
+15. **technical**
+16. **ansar_camp**
 
 ---
 ### How to Ride & Fares

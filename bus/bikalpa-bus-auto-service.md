@@ -3,32 +3,43 @@
 > Official route profile, stops list, and commuter travel info for Bikalpa Bus Auto Service operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Bikalpa Bus Auto Service (বিকল্প বাস অটো সার্ভিস)
-- **Total Stops**: 21 stops
+- **Total Stops**: 32 stops
 - **Origin / Starting Terminal**: mirpur12
 - **Destination Terminal**: motijheel
 
 ## Complete Stop Sequence
 1. **mirpur12**
-2. **mirpur11**
-3. **mirpur10**
-4. **mirpur1**
-5. **kazipara**
-6. **shewrapara**
-7. **taltola**
-8. **agargaon**
-9. **bijoy_sarani**
-10. **farmgate**
-11. **kawran_bazar**
-12. **bot_tola**
-13. **bangla_motor**
-14. **shahbag**
-15. **matsya_bhaban**
-16. **high_court**
-17. **press_club**
-18. **paltan**
-19. **gpo**
-20. **gulistan**
-21. **motijheel**
+2. **pallabi**
+3. **purobi**
+4. **mirpur11**
+5. **mirpur10**
+6. **mirpur9**
+7. **mirpur8**
+8. **mirpur2**
+9. **sony_cinema**
+10. **mirpur1**
+11. **kazipara**
+12. **shewrapara**
+13. **taltola**
+14. **agargaon**
+15. **zia_uddyan**
+16. **bijoy_sarani**
+17. **farmgate**
+18. **bot_tola**
+19. **kawran_bazar**
+20. **bangla_motor**
+21. **shahbag**
+22. **high_court**
+23. **matsya_bhaban**
+24. **engineering_institute**
+25. **press_club**
+26. **paltan**
+27. **gpo**
+28. **golap_shah_mazar**
+29. **gulistan**
+30. **ittefaq_moor**
+31. **dainik_bangla_moor**
+32. **motijheel**
 
 ---
 ### How to Ride & Fares

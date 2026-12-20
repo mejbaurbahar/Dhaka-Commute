@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC Tongi-Motijheel operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Tongi-Motijheel (বিআরটিসি টঙ্গী-মতিঝিল)
-- **Total Stops**: 13 stops
+- **Total Stops**: 26 stops
 - **Origin / Starting Terminal**: tongi
 - **Destination Terminal**: motijheel
 
@@ -11,16 +11,29 @@
 1. **tongi**
 2. **bardo_bari_tongi**
 3. **abdullahpur**
-4. **jasimuddin**
-5. **airport**
-6. **banani**
-7. **mohakhali**
-8. **farmgate**
-9. **bangla_motor**
-10. **shahbag**
-11. **press_club**
-12. **paltan**
-13. **motijheel**
+4. **uttara**
+5. **jasimuddin**
+6. **airport**
+7. **banani**
+8. **mohakhali**
+9. **jahangir_gate**
+10. **tejgaon**
+11. **bijoy_sarani**
+12. **farmgate**
+13. **bot_tola**
+14. **kawran_bazar**
+15. **bangla_motor**
+16. **shahbag**
+17. **matsya_bhaban**
+18. **engineering_institute**
+19. **high_court**
+20. **press_club**
+21. **paltan**
+22. **gpo**
+23. **gulistan**
+24. **ittefaq_moor**
+25. **dainik_bangla_moor**
+26. **motijheel**
 
 ---
 ### How to Ride & Fares

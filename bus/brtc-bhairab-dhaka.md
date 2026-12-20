@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC Bhairab-Dhaka operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Bhairab-Dhaka (বিআরটিসি ভৈরব-ঢাকা)
-- **Total Stops**: 7 stops
+- **Total Stops**: 13 stops
 - **Origin / Starting Terminal**: bhairab
 - **Destination Terminal**: gulistan
 
@@ -12,9 +12,15 @@
 2. **narsingdi**
 3. **narayanganj**
 4. **demra**
-5. **jatrabari**
-6. **motijheel**
-7. **gulistan**
+5. **golapbagh**
+6. **dhalpur**
+7. **jatrabari**
+8. **janapath_moor**
+9. **sayedabad**
+10. **ittefaq_moor**
+11. **dainik_bangla_moor**
+12. **motijheel**
+13. **gulistan**
 
 ---
 ### How to Ride & Fares

@@ -3,19 +3,45 @@
 > Official route profile, stops list, and commuter travel info for VIP 27 operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: VIP 27 (ভিআইপি ২৭)
-- **Total Stops**: 8 stops
+- **Total Stops**: 34 stops
 - **Origin / Starting Terminal**: azimpur
 - **Destination Terminal**: gazipur
 
 ## Complete Stop Sequence
 1. **azimpur**
-2. **newmarket**
-3. **science_lab**
-4. **farmgate**
-5. **mohakhali**
-6. **banani**
-7. **airport**
-8. **gazipur**
+2. **eden_college**
+3. **nilkhet**
+4. **newmarket**
+5. **science_lab**
+6. **city_college**
+7. **shahbag**
+8. **bangla_motor**
+9. **farmgate**
+10. **bijoy_sarani**
+11. **tejgaon**
+12. **jahangir_gate**
+13. **mohakhali**
+14. **banani**
+15. **airport**
+16. **jasimuddin_square**
+17. **jashimuddin**
+18. **rajlakshmi_crossing**
+19. **rajlakshmi**
+20. **azampur**
+21. **uttara_sector7**
+22. **uttara_sector5**
+23. **uttara**
+24. **abdullahpur**
+25. **tongi**
+26. **tongi_college_gate**
+27. **cherag_ali**
+28. **hotapara**
+29. **station_road**
+30. **mill_gate**
+31. **board_bazar**
+32. **gazipur_bypass**
+33. **bhogra**
+34. **gazipur**
 
 ---
 ### How to Ride & Fares

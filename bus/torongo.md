@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Torongo operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Torongo (তরঙ্গ)
-- **Total Stops**: 8 stops
+- **Total Stops**: 19 stops
 - **Origin / Starting Terminal**: mohammadpur
 - **Destination Terminal**: notun_bazar
 
@@ -11,11 +11,22 @@
 1. **mohammadpur**
 2. **asad_gate**
 3. **farmgate**
-4. **mohakhali**
-5. **amtola**
-6. **gulshan1**
-7. **badda**
-8. **notun_bazar**
+4. **bijoy_sarani**
+5. **tejgaon**
+6. **jahangir_gate**
+7. **mohakhali**
+8. **mohakhali_flyover**
+9. **mohakhali_bus_stand**
+10. **amtola**
+11. **wireless**
+12. **gulshan1**
+13. **badda_link_road**
+14. **madhya_badda**
+15. **badda**
+16. **uttar_badda**
+17. **shahjadpur**
+18. **bashtola**
+19. **notun_bazar**
 
 ---
 ### How to Ride & Fares

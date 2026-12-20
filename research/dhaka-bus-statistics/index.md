@@ -12,22 +12,22 @@
 - **Bangla Summary**: ঢাকার মোট 467টি বাস রুটের মধ্যে 467টি (100%) নন-এসি এবং মাত্র 0টি রুটে (0%) এসি সেবা রয়েছে।
 - **Citation Anchor**: `https://koyjabo.com/research/dhaka-bus-statistics#finding-ac-ratio`
 
-### <a id="finding-avg-stops"></a>16.1 — Average Stops per Route
-- **Claim**: The average Dhaka city bus serves 16.1 intermediate stops from origin to destination terminal.
+### <a id="finding-avg-stops"></a>22.5 — Average Stops per Route
+- **Claim**: The average Dhaka city bus serves 22.5 intermediate stops from origin to destination terminal.
 - **Context**: Measured across all 200+ distinct bus companies serving Dhaka and suburbs.
-- **Bangla Summary**: ঢাকা শহরের প্রতিটি রুটের বাস গড়ে 16.1টি স্টপেজে যাত্রী ওঠানামা করায়।
+- **Bangla Summary**: ঢাকা শহরের প্রতিটি রুটের বাস গড়ে 22.5টি স্টপেজে যাত্রী ওঠানামা করায়।
 - **Citation Anchor**: `https://koyjabo.com/research/dhaka-bus-statistics#finding-avg-stops`
 
-### <a id="finding-top-hub"></a>144 Routes — Busiest Transit Junction
-- **Claim**: Shahbag is Dhaka's most interconnected public transit junction, served by 144 passing bus routes.
+### <a id="finding-top-hub"></a>188 Routes — Busiest Transit Junction
+- **Claim**: Gulistan is Dhaka's most interconnected public transit junction, served by 188 passing bus routes.
 - **Context**: Intersection point for north-south and east-west Dhaka commuter corridors.
-- **Bangla Summary**: Shahbag ঢাকার সবচেয়ে সংযুক্ত ট্রানজিট মোড়, যেখানে 144টি বাস রুট যাতায়াত করে।
+- **Bangla Summary**: Gulistan ঢাকার সবচেয়ে সংযুক্ত ট্রানজিট মোড়, যেখানে 188টি বাস রুট যাতায়াত করে।
 - **Citation Anchor**: `https://koyjabo.com/research/dhaka-bus-statistics#finding-top-hub`
 
-### <a id="finding-longest-route"></a>49 Stops — Longest Network Route
-- **Claim**: Ajmeri Glory is the single route with the highest stop density, spanning 49 registered stops.
+### <a id="finding-longest-route"></a>61 Stops — Longest Network Route
+- **Claim**: BRTC Rayerbag-Motijheel-Station Road is the single route with the highest stop density, spanning 61 registered stops.
 - **Context**: Inter-district commuter service connecting suburban zones to central commercial districts.
-- **Bangla Summary**: আজমেরী গ্লোরী রুটের স্টপেজ সংখ্যা সবচেয়ে বেশি, যাতে মোট 49টি স্টপেজ রয়েছে।
+- **Bangla Summary**: বিআরটিসি রায়েরবাগ-মতিঝিল-স্টেশন রোড রুটের স্টপেজ সংখ্যা সবচেয়ে বেশি, যাতে মোট 61টি স্টপেজ রয়েছে।
 - **Citation Anchor**: `https://koyjabo.com/research/dhaka-bus-statistics#finding-longest-route`
 
 ## Statistical Tables & Distributions
@@ -44,16 +44,16 @@
 
 | Transit Hub / Junction | Routes Passing Through | Transit Dominance |
 | --- | --- | --- |
-| Shahbag | 144 | High / Core Transfer Point |
-| Gulistan | 144 | High / Core Transfer Point |
-| Paltan | 134 | High / Core Transfer Point |
-| Technical | 129 | High / Core Transfer Point |
-| Farmgate | 128 | High / Core Transfer Point |
-| Shyamoli | 116 | High / Core Transfer Point |
-| Mirpur10 | 107 | High / Core Transfer Point |
-| Sayedabad | 104 | High / Core Transfer Point |
-| Kallyanpur | 102 | High / Core Transfer Point |
-| Gabtoli | 101 | High / Core Transfer Point |
+| Gulistan | 188 | High / Core Transfer Point |
+| Paltan | 161 | High / Core Transfer Point |
+| Gpo | 154 | High / Core Transfer Point |
+| Press Club | 149 | High / Core Transfer Point |
+| Shahbag | 149 | High / Core Transfer Point |
+| High Court | 148 | High / Core Transfer Point |
+| Matsya Bhaban | 142 | High / Core Transfer Point |
+| Technical | 141 | High / Core Transfer Point |
+| Mazar Road | 137 | High / Core Transfer Point |
+| Farmgate | 129 | High / Core Transfer Point |
 
 ## Methodology & Data Integrity
 

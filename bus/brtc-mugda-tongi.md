@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC Mugda-Tongi operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Mugda-Tongi (বিআরটিসি মুগদা-টঙ্গী)
-- **Total Stops**: 14 stops
+- **Total Stops**: 27 stops
 - **Origin / Starting Terminal**: mugda
 - **Destination Terminal**: tongi
 
@@ -12,16 +12,29 @@
 2. **khilgaon**
 3. **mouchak**
 4. **malibagh**
-5. **rampura**
-6. **banasree**
-7. **aftabnagar**
-8. **badda**
-9. **shahjadpur**
-10. **kuril**
-11. **airport**
-12. **jasimuddin**
-13. **abdullahpur**
-14. **tongi**
+5. **moghbazar_crossing**
+6. **malibagh_railgate**
+7. **khidma_hospital**
+8. **hazipara**
+9. **rampura_bazar**
+10. **rampura**
+11. **merul**
+12. **banasree**
+13. **aftabnagar**
+14. **badda**
+15. **badda_link_road**
+16. **uttar_badda**
+17. **shahjadpur**
+18. **kuril**
+19. **kuril_chourasta**
+20. **khilkhet**
+21. **kawla**
+22. **airport**
+23. **jasimuddin**
+24. **uttara**
+25. **abdullahpur**
+26. **tongi_college_gate**
+27. **tongi**
 
 ---
 ### How to Ride & Fares

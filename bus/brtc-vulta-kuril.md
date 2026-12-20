@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC (Vulta-Kuril) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC (Vulta-Kuril) (বি আর টিসি)
-- **Total Stops**: 6 stops
+- **Total Stops**: 9 stops
 - **Origin / Starting Terminal**: vulta
 - **Destination Terminal**: kuril
 
@@ -13,7 +13,10 @@
 3. **nila_market**
 4. **300_feet**
 5. **bashundhara_300_feet**
-6. **kuril**
+6. **bashundhara**
+7. **jamuna_future_park**
+8. **kuril_chourasta**
+9. **kuril**
 
 ---
 ### How to Ride & Fares

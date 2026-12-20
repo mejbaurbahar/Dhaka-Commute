@@ -3,15 +3,20 @@
 > Official route profile, stops list, and commuter travel info for Bandhan Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Bandhan Paribahan (বন্ধন পরিবহন)
-- **Total Stops**: 4 stops
+- **Total Stops**: 9 stops
 - **Origin / Starting Terminal**: gulistan
 - **Destination Terminal**: narayanganj
 
 ## Complete Stop Sequence
 1. **gulistan**
 2. **jatrabari**
-3. **signboard**
-4. **narayanganj**
+3. **kazla**
+4. **shonir_akhra**
+5. **shanir_akhra**
+6. **rayerbag**
+7. **matuail**
+8. **signboard**
+9. **narayanganj**
 
 ---
 ### How to Ride & Fares

@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Aram Paribahan operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Aram Paribahan (আরাম পরিবহন)
-- **Total Stops**: 10 stops
+- **Total Stops**: 12 stops
 - **Origin / Starting Terminal**: gabtoli
 - **Destination Terminal**: savar
 
@@ -12,12 +12,14 @@
 2. **parbat**
 3. **amin_bazar**
 4. **modhumoti**
-5. **boliarpur**
-6. **alomnagar**
-7. **hemayetpur**
-8. **bank_town**
-9. **nabinagar_savar**
-10. **savar**
+5. **bilamalia**
+6. **boliarpur**
+7. **alomnagar**
+8. **hemayetpur**
+9. **bank_town**
+10. **savar_bus_stand**
+11. **nabinagar_savar**
+12. **savar**
 
 ---
 ### How to Ride & Fares

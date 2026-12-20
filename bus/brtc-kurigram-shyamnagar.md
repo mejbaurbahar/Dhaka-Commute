@@ -3,20 +3,23 @@
 > Official route profile, stops list, and commuter travel info for BRTC Kurigram-Shyamnagar operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Kurigram-Shyamnagar (বিআরটিসি কুড়িগ্রাম-শ্যামনগর)
-- **Total Stops**: 9 stops
+- **Total Stops**: 12 stops
 - **Origin / Starting Terminal**: kurigram
 - **Destination Terminal**: shyamnagar
 
 ## Complete Stop Sequence
 1. **kurigram**
 2. **rangpur**
-3. **bogra**
-4. **pabna**
-5. **kushtia**
-6. **jessore**
-7. **khulna**
-8. **satkhira**
-9. **shyamnagar**
+3. **palashbari**
+4. **gobindaganj**
+5. **mokamtola**
+6. **bogra**
+7. **pabna**
+8. **kushtia**
+9. **jessore**
+10. **khulna**
+11. **satkhira**
+12. **shyamnagar**
 
 ---
 ### How to Ride & Fares

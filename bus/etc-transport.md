@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for ETC Transport operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: ETC Transport (ইটিসি ট্রান্সপোর্ট)
-- **Total Stops**: 21 stops
+- **Total Stops**: 23 stops
 - **Origin / Starting Terminal**: golap_shah_mazar
 - **Destination Terminal**: mirpur12
 
@@ -12,23 +12,25 @@
 2. **gpo**
 3. **paltan**
 4. **press_club**
-5. **high_court**
-6. **matsya_bhaban**
-7. **shahbag**
-8. **bangla_motor**
-9. **kawran_bazar**
+5. **matsya_bhaban**
+6. **high_court**
+7. **engineering_institute**
+8. **shahbag**
+9. **bangla_motor**
 10. **bot_tola**
-11. **farmgate**
-12. **khamar_bari**
-13. **agargaon**
-14. **taltola**
-15. **shewrapara**
-16. **kazipara**
-17. **mirpur10**
-18. **mirpur11**
+11. **kawran_bazar**
+12. **farmgate**
+13. **khamar_bari**
+14. **agargaon**
+15. **taltola**
+16. **shewrapara**
+17. **kazipara**
+18. **mirpur10**
 19. **purobi**
-20. **pallabi**
-21. **mirpur12**
+20. **mirpur11**
+21. **pallabi**
+22. **buet_market**
+23. **mirpur12**
 
 ---
 ### How to Ride & Fares

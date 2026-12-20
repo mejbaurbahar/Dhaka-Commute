@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for Taranga Plus operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: Taranga Plus (তরঙ্গ প্লাস)
-- **Total Stops**: 21 stops
+- **Total Stops**: 28 stops
 - **Origin / Starting Terminal**: mohammadpur
 - **Destination Terminal**: south_banasree
 
@@ -15,20 +15,27 @@
 5. **jigatola**
 6. **city_college**
 7. **science_lab**
-8. **bata_signal**
-9. **shahbag**
-10. **matsya_bhaban**
-11. **kakrail**
-12. **shantinagar**
-13. **malibagh**
-14. **mouchak**
-15. **malibagh_railgate**
-16. **khidma_hospital**
-17. **hazipara**
-18. **rampura_bazar**
-19. **rampura**
-20. **banasree**
-21. **south_banasree**
+8. **newmarket**
+9. **nilkhet**
+10. **azimpur**
+11. **bata_signal**
+12. **katabon**
+13. **shahbag**
+14. **high_court**
+15. **matsya_bhaban**
+16. **kakrail**
+17. **shantinagar**
+18. **malibagh**
+19. **mouchak**
+20. **moghbazar_crossing**
+21. **malibagh_railgate**
+22. **khidma_hospital**
+23. **hazipara**
+24. **rampura_bazar**
+25. **rampura**
+26. **merul**
+27. **banasree**
+28. **south_banasree**
 
 ---
 ### How to Ride & Fares
