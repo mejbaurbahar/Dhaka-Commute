@@ -16,7 +16,7 @@
        <script>/<style>. Switching to nonces would force every ads / Tailwind
        drop-in to opt in too. Everything else has been narrowed to a fixed
        origin list — no `https:` wildcards, no open connect-src. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://fundingchoicesmessages.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://www.googleadservices.com https://www.google.com https://adservice.google.com https://aistudiocdn.com https://shop.daamdekhi.com https://cdn.tailwindcss.com https://apis.google.com https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' http://127.0.0.1:5858 http://localhost:5858 ws://localhost:* ws://127.0.0.1:* https://dtca-backend.bondstein.net https://koyjabo-auth-proxy.fagun115946.workers.dev https://koyjabo-push.fagun115946.workers.dev https://koyjabo-bus-live.fagun115946.workers.dev https://api.koyjabo.com https://*.koyjabo.com https://api.github.com https://raw.githubusercontent.com https://challenges.cloudflare.com https://www.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.google.com https://*.googletagmanager.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://stats.g.doubleclick.net https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://csi.gstatic.com https://www.google.com.bd https://api.tomtom.com https://api.maptiler.com https://router.project-osrm.org https://*.basemaps.cartocdn.com https://*.tile.openstreetmap.org https://ipwho.is https://firebaseremoteconfig.googleapis.com https://firebaseinstallations.googleapis.com https://*.googleapis.com https://*.firebaseio.com https://www.googleapis.com https://aistudiocdn.com https://fundingchoicesmessages.google.com https://shop.daamdekhi.com https://connect.facebook.net https://graph.facebook.com https://www.facebook.com https://tag.leadstore.xyz; frame-src https://challenges.cloudflare.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://fundingchoicesmessages.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://www.googleadservices.com https://connect.facebook.net https://www.facebook.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com https://static.cloudflareinsights.com https://www.googletagmanager.com https://www.google-analytics.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://fundingchoicesmessages.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://www.googleadservices.com https://www.google.com https://adservice.google.com https://aistudiocdn.com https://shop.daamdekhi.com https://cdn.tailwindcss.com https://apis.google.com https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; worker-src 'self' blob:; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' http://127.0.0.1:5858 http://localhost:5858 ws://localhost:* ws://127.0.0.1:* https://tiles.openfreemap.org https://server.arcgisonline.com https://dtca-backend.bondstein.net https://koyjabo-auth-proxy.fagun115946.workers.dev https://koyjabo-push.fagun115946.workers.dev https://koyjabo-bus-live.fagun115946.workers.dev https://api.koyjabo.com https://*.koyjabo.com https://api.github.com https://raw.githubusercontent.com https://challenges.cloudflare.com https://www.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.google.com https://*.googletagmanager.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://stats.g.doubleclick.net https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://csi.gstatic.com https://www.google.com.bd https://api.tomtom.com https://api.maptiler.com https://api.open-meteo.com https://marine-api.open-meteo.com https://router.project-osrm.org https://*.basemaps.cartocdn.com https://*.tile.openstreetmap.org https://ipwho.is https://firebaseremoteconfig.googleapis.com https://firebaseinstallations.googleapis.com https://*.googleapis.com https://*.firebaseio.com https://www.googleapis.com https://aistudiocdn.com https://fundingchoicesmessages.google.com https://shop.daamdekhi.com https://connect.facebook.net https://graph.facebook.com https://www.facebook.com https://tag.leadstore.xyz; frame-src https://challenges.cloudflare.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://www.google.com https://fundingchoicesmessages.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://www.googleadservices.com https://connect.facebook.net https://www.facebook.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;" />
 
 
   <!-- GitHub Pages SPA path restore — convert /?/bus/achia/ back to /bus/achia/ -->
@@ -30,19 +30,6 @@
     })();
   </script>
 
-  <!-- Prevent Flash of Wrong Theme — apply stored theme before page renders.
-       Default = Light (no class). Only an explicit Dark choice sets .dark + a
-       dark background so dark users never see a white flash. Must run before
-       paint; the app reads the same 'theme' key (KoyJaboApp.getInitialTheme). -->
-  <script>
-    (function () {
-      var theme = null;
-      try { theme = localStorage.getItem('theme'); } catch (e) {}
-      if (theme === 'dark') {
-        document.documentElement.classList.add('dark');
-      }
-    })();
-  </script>
   <style>
     /* FOLM: dark users get a dark backdrop before React paints (app draws its
        own bg via inline tokens after mount). !important beats the splash-time
@@ -117,6 +104,13 @@
     window.dataLayer = window.dataLayer || [];
     function gtag() { dataLayer.push(arguments); }
     // Initialize Google Consent Mode v2 (required for Google AdSense + GA4 compliance & revenue attribution)
+    // GitHub Pages ignores public/_headers, so X-Frame-Options never applies: refuse to run inside someone else's frame.
+    try { if (window.top !== window.self) window.top.location.href = window.self.location.href; } catch (e) { document.documentElement.innerHTML = ''; }
+    // EEA, UK and Switzerland start with everything denied (no consent banner exists yet, so ads there stay non-personalised).
+    gtag('consent', 'default', {
+      'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied',
+      'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
+    });
     gtag('consent', 'default', {
       'ad_storage': 'granted',
       'ad_user_data': 'granted',
@@ -235,14 +229,6 @@
           "applicationCategory": "TravelApplication",
           "operatingSystem": "Any",
           "inLanguage": ["bn", "en"],
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.8",
-            "ratingCount": "12850",
-            "reviewCount": "12850",
-            "bestRating": "5",
-            "worstRating": "1"
-          },
           "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BDT" },
           "featureList": "Dhaka Bus Route Finder, Metro Rail Guide MRT-6, Intercity Bus Routes, Train Schedule Bangladesh, Live Train Telemetry Tracking, DTCA Live Bus Tracker, Flight Routes Bangladesh, Launch Ferry Routes, Fare Calculator, AI Travel Assistant, Offline Mode, Bilingual Bengali English",
           "author": { "@type": "Person", "name": "Mejbaur Bahar Fagun", "url": "https://linkedin.com/in/mejbaur/" }
@@ -342,14 +328,6 @@
           "url": "https://koyjabo.com/",
           "downloadUrl": "https://play.google.com/store/apps/details?id=com.koyjabo.app",
           "applicationPackage": "com.koyjabo.app",
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.8",
-            "ratingCount": "12850",
-            "reviewCount": "12850",
-            "bestRating": "5",
-            "worstRating": "1"
-          },
           "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BDT" }
         },
         {
@@ -806,13 +784,13 @@
 
   <!-- Google Fonts with font-display: swap for better performance -->
   <link rel="preload" as="style"
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap">
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Instrument+Serif&family=Noto+Serif+Bengali:wght@500&display=swap">
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Instrument+Serif&family=Noto+Serif+Bengali:wght@500&display=swap"
     rel="stylesheet" media="print" onload="this.media='all'">
   <noscript>
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Instrument+Serif&family=Noto+Serif+Bengali:wght@500&display=swap"
       rel="stylesheet">
   </noscript>
   <style>
@@ -823,8 +801,8 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      background: radial-gradient(circle at 50% 38%, #0b1733 0%, #05060b 70%);
-      color: #eafcff;
+      background: radial-gradient(circle at 50% 42%, #ffffff 0%, #fffdf8 70%);
+      color: #0b1a14;
       font-family: 'Inter', 'Hind Siliguri', system-ui, sans-serif;
     }
     #kj-splash .kj-splash-col { display: flex; flex-direction: column; align-items: center; }
@@ -833,9 +811,9 @@
     #kj-splash .kj-splash-logo { width: 68px; height: 68px; border-radius: 18px; background: #05060b; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; box-shadow: 0 14px 40px -10px rgba(0,200,230,0.65), inset 0 0 0 1px rgba(255,255,255,0.12); }
     #kj-splash .kj-splash-logo img { width: 100%; height: 100%; -o-object-fit: contain; object-fit: contain; display: block; }
     #kj-splash .kj-splash-title { font-family: 'Hind Siliguri', 'Inter', system-ui, sans-serif; font-weight: 700; font-size: 30px; letter-spacing: 0; }
-    #kj-splash .kj-splash-sub { font-size: 11px; font-weight: 700; letter-spacing: 4px; color: #4ad6ee; margin-top: 4px; }
-    #kj-splash .kj-splash-bar { width: 168px; height: 4px; border-radius: 999px; background: rgba(255,255,255,0.1); margin-top: 22px; overflow: hidden; }
-    #kj-splash .kj-splash-bar i { display: block; height: 100%; width: 42%; border-radius: 999px; background: linear-gradient(90deg, #22f5ff, #ff2a6d); animation: kjLoadBar 1.2s ease-in-out infinite; }
+    #kj-splash .kj-splash-sub { font-size: 11px; font-weight: 700; letter-spacing: 4px; color: #006848; margin-top: 4px; }
+    #kj-splash .kj-splash-bar { width: 168px; height: 4px; border-radius: 999px; background: rgba(0,104,72,0.12); margin-top: 22px; overflow: hidden; }
+    #kj-splash .kj-splash-bar i { display: block; height: 100%; width: 42%; border-radius: 999px; background: linear-gradient(90deg, #006848, #f02840); animation: kjLoadBar 1.2s ease-in-out infinite; }
     #kj-splash .kj-splash-tag { font-size: 11px; color: #6b7a91; margin-top: 14px; }
     @keyframes kjLoadBar { 0% { transform: translateX(-120%); } 100% { transform: translateX(330%); } }
     @keyframes kjWheel { from { transform: rotate(0); } to { transform: rotate(360deg); } }
@@ -872,17 +850,18 @@
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-NNR2RDVF');</script>
   <!-- End Google Tag Manager -->
-    <script type="module" crossorigin src="/assets/index-CUe0UJIf.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/train-data-CgtXhCnq.js">
-    <link rel="modulepreload" crossorigin href="/assets/intercity-data-B_J-z9O1.js">
-    <link rel="modulepreload" crossorigin href="/assets/ai-service-C7ydiRVK.js">
+    <script type="module" crossorigin src="/assets/index-Bfc3sfin.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/train-data-Bx-6-b--.js">
+    <link rel="modulepreload" crossorigin href="/assets/intercity-data-DwhMbuo7.js">
+    <link rel="modulepreload" crossorigin href="/assets/ai-service-BDDbz0Br.js">
     <link rel="modulepreload" crossorigin href="/assets/leaflet-BdVKSRIn.js">
     <link rel="modulepreload" crossorigin href="/assets/react-USqSMMEU.js">
-    <link rel="modulepreload" crossorigin href="/assets/vendor-CUI6-cC5.js">
-    <link rel="modulepreload" crossorigin href="/assets/react-dom-B74vamzW.js">
-    <link rel="modulepreload" crossorigin href="/assets/lucide-isqBP3Jz.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-C9zbk89B.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-dom-C9O7yQ6r.js">
+    <link rel="modulepreload" crossorigin href="/assets/lucide-Dp2XAerj.js">
     <link rel="stylesheet" crossorigin href="/assets/leaflet-Dgihpmma.css">
-    <link rel="stylesheet" crossorigin href="/assets/index-BgRlsDNb.css">
+    <link rel="stylesheet" crossorigin href="/assets/vendor-B-YMMjus.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-Dcm6mWcP.css">
   <link rel="manifest" href="/manifest.webmanifest">  <meta name="ai-summary" content="BRTC Bhairab-Narsingdi-Kanchpur bus route from bhairab to Kanchpur. See stops, approx fare ৳30, route map and live location in Bengali and English on KoyJabo." />
   <meta name="ai-content-type" content="reference" />
   <link rel="alternate" type="text/markdown" href="https://koyjabo.com/bus/brtc-bhairab-narsingdi-kanchpur.md" />
@@ -909,9 +888,9 @@
     <div class="kj-splash-col">
       <div class="kj-splash-ring">
         <svg viewBox="0 0 132 132" width="132" height="132" fill="none" aria-hidden="true">
-          <circle cx="66" cy="66" r="60" stroke="rgba(255,255,255,0.08)" stroke-width="3"/>
-          <circle cx="66" cy="66" r="60" stroke="#22f5ff" stroke-width="3" stroke-linecap="round" stroke-dasharray="60 320"/>
-          <circle cx="126" cy="66" r="4" fill="#ff2a6d"/>
+          <circle cx="66" cy="66" r="60" stroke="rgba(0,104,72,0.15)" stroke-width="3"/>
+          <circle cx="66" cy="66" r="60" stroke="#006848" stroke-width="3" stroke-linecap="round" stroke-dasharray="60 320"/>
+          <circle cx="126" cy="66" r="4" fill="#f02840"/>
         </svg>
         <div class="kj-splash-logo"><img src="/logo.png" alt="KoyJabo" width="68" height="68"></div>
       </div>

@@ -45,11 +45,11 @@ Context: 6-coach electric train sets with dedicated women-only coaches.
 Data collected via direct route GPS mapping, BRTA gazette notifications, and operator timetables across all 64 wards of Dhaka.,Only operational bus services with active route permits running as of 2026 are included in this benchmark.,Stop counts reflect distinct designated passenger boarding and dropping points along both directions.
 
 ### 100% — Non-AC Route Dominance
-466 of 466 registered Dhaka bus routes (100%) operate strictly without air conditioning, leaving only 0 routes (0%) with AC options.
+467 of 467 registered Dhaka bus routes (100%) operate strictly without air conditioning, leaving only 0 routes (0%) with AC options.
 Context: Based on active route permits and commuter schedules analyzed across Dhaka Metropolitan Area.
 
-### 16.2 — Average Stops per Route
-The average Dhaka city bus serves 16.2 intermediate stops from origin to destination terminal.
+### 16.1 — Average Stops per Route
+The average Dhaka city bus serves 16.1 intermediate stops from origin to destination terminal.
 Context: Measured across all 200+ distinct bus companies serving Dhaka and suburbs.
 
 ### 144 Routes — Busiest Transit Junction
@@ -68,8 +68,8 @@ Station records verified against Bangladesh Railway timetable, live train teleme
 Bangladesh Railway operates across 534 active stations across the country, spanning East and West operational zones.
 Context: Full rail network station directory verified from Bangladesh Railway telemetry.
 
-### 258 — Intercity Train Routes
-A scheduled network of 258 intercity train routes connects Dhaka with district headquarters across all 8 divisions.
+### 266 — Intercity Train Routes
+A scheduled network of 266 intercity train routes connects Dhaka with district headquarters across all 8 divisions.
 Context: Exclusive of suburban commuter shuttles, mail trains, and goods freight trains.
 
 ### Dhaka – Chattogram — Busiest Rail Corridor

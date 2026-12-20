@@ -1,0 +1,1 @@
+import{r as e,j as r}from"./react-USqSMMEU.js";import{r as a}from"./react-dom-C9O7yQ6r.js";function l({children:t}){const[o,s]=e.useState(null);return e.useEffect(()=>{s(document.getElementById("kj-hero-slot"))},[]),o?a.createPortal(t,o):r.jsx(r.Fragment,{children:t})}export{l as H};

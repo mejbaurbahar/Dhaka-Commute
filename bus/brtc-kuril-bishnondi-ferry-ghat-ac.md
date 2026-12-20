@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC Kuril-Bishnondi Ferry Ghat (AC) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Kuril-Bishnondi Ferry Ghat (AC) (বিআরটিসি কুড়িল-বিশনন্দী (এসি))
-- **Total Stops**: 12 stops
+- **Total Stops**: 11 stops
 - **Origin / Starting Terminal**: kuril
 - **Destination Terminal**: bishnondi_ferry
 
@@ -15,11 +15,10 @@
 5. **uttara**
 6. **abdullahpur**
 7. **tongi**
-8. **kaliakoir**
-9. **gazipur**
-10. **sreepur**
-11. **kapasia**
-12. **bishnondi_ferry**
+8. **gazipur**
+9. **sreepur**
+10. **kapasia**
+11. **bishnondi_ferry**
 
 ---
 ### How to Ride & Fares

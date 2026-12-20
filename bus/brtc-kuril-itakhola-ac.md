@@ -3,7 +3,7 @@
 > Official route profile, stops list, and commuter travel info for BRTC Kuril-Itakhola (AC) operating in Dhaka Metropolitan Area.
 
 - **Bus Service**: BRTC Kuril-Itakhola (AC) (বিআরটিসি কুড়িল-ইটাখোলা (এসি))
-- **Total Stops**: 11 stops
+- **Total Stops**: 9 stops
 - **Origin / Starting Terminal**: kuril
 - **Destination Terminal**: itakhola
 
@@ -15,10 +15,8 @@
 5. **abdullahpur**
 6. **tongi**
 7. **board_bazar**
-8. **kaliakoir**
-9. **pubail**
-10. **salehpur**
-11. **itakhola**
+8. **pubail**
+9. **itakhola**
 
 ---
 ### How to Ride & Fares
