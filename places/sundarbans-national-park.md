@@ -4,7 +4,7 @@
 
 - **Destination**: Sundarbans National Park (সুন্দরবন জাতীয় উদ্যান)
 - **Division**: Khulna
-- **District**: Satkhira/Bagerhat
+- **District**: Bagerhat
 - **Category**: tourist
 
 ## Overview & How to Reach
