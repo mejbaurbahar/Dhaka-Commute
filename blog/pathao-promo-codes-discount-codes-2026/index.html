@@ -906,7 +906,7 @@
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-NNR2RDVF');</script>
   <!-- End Google Tag Manager -->
-    <script type="module" crossorigin src="/assets/index-DDruJJHZ.js"></script>
+    <script type="module" crossorigin src="/assets/index-C3si_fnx.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/train-data-YAkirWWq.js">
     <link rel="modulepreload" crossorigin href="/assets/intercity-data-DpsDwHUd.js">
     <link rel="modulepreload" crossorigin href="/assets/ai-service-ODXas2uP.js">
@@ -1274,6 +1274,10 @@
       var loaded = false;
       var loadAll = function () {
         if (loaded) return;
+        if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+          window.addEventListener('online', loadAll, { once: true });
+          return;
+        }
         loaded = true;
         SCRIPTS.forEach(function (s) {
           var el = document.createElement('script');
