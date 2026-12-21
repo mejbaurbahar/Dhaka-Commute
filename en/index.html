@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Koy Jabo (কই যাবো) – Bangladesh Bus, Metro, Train, Launch & Flight Route Finder</title>
-  <meta name="description" content="200+ Dhaka local bus routes, Metro Rail MRT-6, intercity bus/train/launch/flight fares & schedules across all 64 districts. 10 languages, free, works offline." />
+  <title>Koy Jabo (কই যাবো) – Bangladesh Bus, Metro, Train, Launch &amp; Flight Route Finder</title>
+  <meta name="description" content="Find buses, trains, metro, launches, flights, routes, fares and travel information across Bangladesh — all in one place." />
   <link rel="canonical" href="https://koyjabo.com/en/" />
-    <link rel="alternate" hreflang="bn" href="https://koyjabo.com/bn/" />
     <link rel="alternate" hreflang="en" href="https://koyjabo.com/en/" />
+    <link rel="alternate" hreflang="bn" href="https://koyjabo.com/bn/" />
     <link rel="alternate" hreflang="hi" href="https://koyjabo.com/hi/" />
     <link rel="alternate" hreflang="ja" href="https://koyjabo.com/ja/" />
     <link rel="alternate" hreflang="ko" href="https://koyjabo.com/ko/" />
@@ -19,10 +19,17 @@
     <link rel="alternate" hreflang="x-default" href="https://koyjabo.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://koyjabo.com/en/" />
-  <meta property="og:title" content="Koy Jabo (কই যাবো) – Bangladesh Bus, Metro, Train, Launch & Flight Route Finder" />
-  <meta property="og:description" content="200+ Dhaka local bus routes, Metro Rail MRT-6, intercity bus/train/launch/flight fares & schedules across all 64 districts. 10 languages, free, works offline." />
+  <meta property="og:title" content="Koy Jabo (কই যাবো) – Bangladesh Bus, Metro, Train, Launch &amp; Flight Route Finder" />
+  <meta property="og:description" content="Find buses, trains, metro, launches, flights, routes, fares and travel information across Bangladesh — all in one place." />
+  <meta property="og:image" content="https://koyjabo.com/og-image.png" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="Koy Jabo" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Koy Jabo (কই যাবো) – Bangladesh Bus, Metro, Train, Launch &amp; Flight Route Finder" />
+  <meta name="twitter:description" content="Find buses, trains, metro, launches, flights, routes, fares and travel information across Bangladesh — all in one place." />
+  <meta name="twitter:image" content="https://koyjabo.com/og-image.png" />
   <meta name="robots" content="index,follow" />
+  <link rel="icon" type="image/png" href="/logo.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -30,37 +37,544 @@
     "name": "Koy Jabo (কই যাবো)",
     "url": "https://koyjabo.com/en/",
     "inLanguage": "en",
-    "description": "200+ Dhaka local bus routes, Metro Rail MRT-6, intercity bus/train/launch/flight fares & schedules across all 64 districts. 10 languages, free, works offline.",
-    "potentialAction": { "@type": "SearchAction", "target": "https://koyjabo.com/?q={search_term_string}", "query-input": "required name=search_term_string" }
+    "description": "Find buses, trains, metro, launches, flights, routes, fares and travel information across Bangladesh — all in one place.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://koyjabo.com/?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
   }
   </script>
   <style>
-    body { margin:0; font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; background: #0f172a; color:#e2e8f0; line-height:1.7; }
-    .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 72px; }
-    h1 { font-size: 30px; margin: 16px 0 12px; line-height: 1.3; }
-    p { font-size: 16px; color:#94a3b8; }
-    .cta { display:inline-block; margin-top: 20px; background: #22d3ee; color:#0f172a; font-weight:700; text-decoration:none; padding: 14px 28px; border-radius: 999px; font-size: 17px; }
-    .feat { display:grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 28px 0 0; padding:0; list-style:none; }
-    .feat li { background:#1e293b; border:1px solid #334155; border-radius:12px; padding:12px 14px; font-size:14px; }
-    @media (max-width:560px){ .feat { grid-template-columns: 1fr; } }
+    :root {
+      --bg: #f8faf9;
+      --surface: #ffffff;
+      --surface-alt: #eef5f0;
+      --ink: #0f1f17;
+      --muted: #42594d;
+      --brand: #0c6b47;
+      --brand-dark: #084f34;
+      --accent: #e11d48;
+      --border: #d5e3db;
+      --radius: 16px;
+      --max: 1120px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans Bengali', 'Noto Sans', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: clip;
+    }
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+      outline: 3px solid var(--brand);
+      outline-offset: 2px;
+    }
+    .skip-link {
+      position: absolute;
+      inset-inline-start: -9999px;
+      top: 8px;
+      background: var(--brand);
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: 8px;
+      z-index: 100;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .skip-link:focus { inset-inline-start: 12px; }
+    .container {
+      width: 100%;
+      max-width: var(--max);
+      margin-inline: auto;
+      padding-inline: 16px;
+    }
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      min-height: 64px;
+      flex-wrap: wrap;
+      padding-block: 8px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: -0.01em;
+      min-width: 0;
+    }
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .lang-select {
+      appearance: auto;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      min-height: 40px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      border-radius: 12px;
+      padding: 10px 16px;
+      font-size: 14px;
+      min-height: 42px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--brand);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: var(--brand-dark); }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+    .btn-secondary:hover { background: var(--surface-alt); }
+    .hero {
+      padding-block: 32px 40px;
+      background: linear-gradient(160deg, #e8f5ee 0%, #f8faf9 55%, #fff5f6 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .badge {
+      display: inline-block;
+      background: #d8efe2;
+      color: var(--brand-dark);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(28px, 4.4vw, 46px);
+      line-height: 1.16;
+      letter-spacing: -0.02em;
+    }
+    .hero p {
+      margin: 0 0 20px;
+      font-size: 17px;
+      color: var(--muted);
+      max-width: 58ch;
+    }
+    .search-box {
+      display: flex;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 6px;
+      box-shadow: 0 8px 24px rgba(15, 31, 23, 0.06);
+      margin-bottom: 18px;
+      max-width: 560px;
+    }
+    .search-box input {
+      flex: 1;
+      min-width: 0;
+      border: 0;
+      background: transparent;
+      padding: 10px 12px;
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .hero-ctas {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .hero-visual {
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 16px 40px rgba(12, 107, 71, 0.12);
+      background: #0f1f17;
+    }
+    .hero-visual img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+    section { padding-block: 44px; }
+    .sec-head { margin-bottom: 22px; }
+    .sec-head h2 {
+      margin: 0 0 6px;
+      font-size: clamp(22px, 3vw, 30px);
+      line-height: 1.25;
+    }
+    .sec-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .card, .step-card, .feat-card {
+      display: block;
+      text-decoration: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover, .dest-card:hover, .feat-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--brand);
+      box-shadow: 0 10px 24px rgba(15, 31, 23, 0.06);
+    }
+    .card-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--surface-alt);
+      font-size: 22px;
+      margin-bottom: 12px;
+    }
+    .card h3, .step-card h3, .feat-card h3, .dest-body h3 {
+      margin: 0 0 6px;
+      font-size: 18px;
+    }
+    .card p, .step-card p, .feat-card p, .dest-body p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .alt-bg {
+      background: var(--surface-alt);
+      border-block: 1px solid var(--border);
+    }
+    .dest-card {
+      display: block;
+      text-decoration: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .dest-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .dest-body { padding: 16px; }
+    .step-num {
+      display: inline-block;
+      font-weight: 800;
+      font-size: 13px;
+      color: var(--brand);
+      background: var(--surface-alt);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .cta-banner {
+      background: linear-gradient(135deg, #0c6b47 0%, #084f34 100%);
+      color: #ffffff;
+      border-radius: 20px;
+      padding: 32px 24px;
+      text-align: center;
+    }
+    .cta-banner h2 { margin: 0 0 8px; font-size: clamp(22px, 3vw, 30px); }
+    .cta-banner p { margin: 0 auto 20px; max-width: 56ch; color: #dcf2e6; }
+    .cta-banner .btn-primary {
+      background: #ffffff;
+      color: var(--brand-dark);
+    }
+    .site-footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding-block: 28px 36px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .footer-langs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 14px;
+      margin-top: 12px;
+    }
+    .footer-langs a {
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .footer-langs a[aria-current="page"] {
+      color: var(--brand);
+      text-decoration: underline;
+    }
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 600px) {
+      .grid-3, .grid-4 { grid-template-columns: 1fr; }
+      .search-box { flex-direction: column; }
+      .search-box .btn { width: 100%; }
+      .hero-ctas .btn { width: 100%; }
+      .header-inner { gap: 8px; }
+      .nav-cta-text { display: none; }
+    }
+    @media (max-width: 380px) {
+      .brand span { font-size: 14px; }
+      .lang-select { padding: 6px 8px; font-size: 13px; }
+      .btn { padding: 8px 12px; font-size: 13px; }
+    }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <div style="font-size:13px;letter-spacing:2px;color:#22d3ee;font-weight:700">KOY JABO · কই যাবো</div>
-    <h1>Where to go? Routes, fares & times for all of Bangladesh.</h1>
-    <p>Plan any journey in Bangladesh: local buses, Metro Rail, intercity buses, trains, launches and flights — with fares, schedules and the best route. Also 84+ tourist destinations and a tour-plan generator.</p>
-    <a class="cta" href="/">Open Koy Jabo →</a>
-    <ul class="feat">
-      <li>🚌 200+ Dhaka local bus routes</li>
-      <li>🚇 Metro Rail MRT-6 fares & stations</li>
-      <li>🚆 Intercity trains with seats & fares</li>
-      <li>⛴️ Launch routes from Sadarghat</li>
-      <li>✈️ Domestic flights (Cox's Bazar, Sylhet…)</li>
-      <li>🧭 84+ tourist destinations</li>
-      <li>📅 Tour-plan generator</li>
-      <li>🤖 AI transport assistant</li>
-    </ul>
-  </div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img src="/logo.png" alt="KoyJabo" width="34" height="34" />
+        <span>KoyJabo · কই যাবো</span>
+      </a>
+      <div class="header-actions">
+        <label for="lang-switcher" class="skip-link">Language</label>
+        <select id="lang-switcher" class="lang-select" aria-label="Language" onchange="if(this.value)window.location.href=this.value">
+          <option value="/en/" selected>English</option><option value="/bn/">বাংলা</option><option value="/hi/">हिन्दी</option><option value="/ja/">日本語</option><option value="/ko/">한국어</option><option value="/zh/">中文</option><option value="/fr/">Français</option><option value="/de/">Deutsch</option><option value="/es/">Español</option><option value="/ar/">العربية</option>
+        </select>
+        <a class="btn btn-primary" href="/">Explore KoyJabo</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">BANGLADESH TRANSIT &amp; TRAVEL GUIDE</span>
+          <h1>Explore Bangladesh. Find Your Way.</h1>
+          <p>Find buses, trains, metro, launches, flights, routes, fares and travel information across Bangladesh — all in one place.</p>
+          <form class="search-box" action="/" method="get" role="search">
+            <input type="search" name="q" placeholder="Search bus, train, station or destination…" aria-label="Search bus, train, station or destination…" />
+            <button class="btn btn-primary" type="submit">Search</button>
+          </form>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="/">Explore Bangladesh Transport</a>
+            <a class="btn btn-secondary" href="/discover">Discover Routes</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="/hero/koyjabo-bg.webp" alt="Bangladesh bus and highway transport view" width="800" height="500" loading="eager" />
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="sec-head">
+          <h2>Every Way to Move Across Bangladesh</h2>
+          <p>Jump directly into live routes, schedules, stops and fare guides.</p>
+        </div>
+        <div class="grid-3">
+        <a class="card" href="/local-bus">
+          <span class="card-icon" aria-hidden="true">🚌</span>
+          <h3>Local Bus</h3>
+          <p>Dhaka city bus routes, stoppages and fare guidance.</p>
+        </a>
+        <a class="card" href="/train">
+          <span class="card-icon" aria-hidden="true">🚆</span>
+          <h3>Train</h3>
+          <p>Bangladesh Railway routes, stations, schedules and classes.</p>
+        </a>
+        <a class="card" href="/metro">
+          <span class="card-icon" aria-hidden="true">🚇</span>
+          <h3>Metro Rail</h3>
+          <p>Dhaka MRT-6 stations, timings and fare matrix.</p>
+        </a>
+        <a class="card" href="/launch">
+          <span class="card-icon" aria-hidden="true">⛴️</span>
+          <h3>Launch</h3>
+          <p>River launch routes, terminals and schedules from Sadarghat.</p>
+        </a>
+        <a class="card" href="/flights">
+          <span class="card-icon" aria-hidden="true">✈️</span>
+          <h3>Flights</h3>
+          <p>Domestic flight corridors connecting Dhaka, Chattogram, Sylhet and Cox’s Bazar.</p>
+        </a>
+        <a class="card" href="/intercity">
+          <span class="card-icon" aria-hidden="true">🧭</span>
+          <h3>Intercity</h3>
+          <p>District-to-district bus corridors and highway connections.</p>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt-bg">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Popular Destinations in Bangladesh</h2>
+          <p>Explore routes and travel plans to iconic places across all 64 districts.</p>
+        </div>
+        <div class="grid-3">
+        <a class="dest-card" href="/destinations/coxs-bazar/">
+          <img src="/hero/coxs-bazar.webp" alt="Cox’s Bazar" loading="lazy" width="640" height="360" />
+          <div class="dest-body">
+            <h3>Cox’s Bazar</h3>
+            <p>Coastal highway buses, direct flights and rail corridors.</p>
+          </div>
+        </a>
+        <a class="dest-card" href="/destinations/sundarbans/">
+          <img src="/hero/sundarbans.webp" alt="Sundarbans &amp; Khulna" loading="lazy" width="640" height="360" />
+          <div class="dest-body">
+            <h3>Sundarbans &amp; Khulna</h3>
+            <p>River launches, trains and southwestern intercity routes.</p>
+          </div>
+        </a>
+        <a class="dest-card" href="/destinations/rangamati/">
+          <img src="/hero/rangamati.webp" alt="Rangamati &amp; Hill Tracts" loading="lazy" width="640" height="360" />
+          <div class="dest-body">
+            <h3>Rangamati &amp; Hill Tracts</h3>
+            <p>Chattogram gateway connections and scenic hill routes.</p>
+          </div>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="sec-head">
+          <h2>How KoyJabo Works</h2>
+        </div>
+        <div class="grid-3">
+        <div class="step-card">
+          <span class="step-num">01</span>
+          <h3>Pick Your Origin &amp; Destination</h3>
+          <p>Search by stop, station, district or transport mode.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">02</span>
+          <h3>Compare Modes &amp; Fares</h3>
+          <p>View buses, trains, metro, launches and flights side by side.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">03</span>
+          <h3>Open &amp; Travel Offline</h3>
+          <p>Save favourite routes and access key transit guides even without data.</p>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt-bg">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Built for Everyday Commuters &amp; Travelers</h2>
+        </div>
+        <div class="grid-4">
+        <a class="feat-card" href="/local-bus">
+          <h3>Dhaka Local Bus Network</h3>
+          <p>Searchable stoppages, route directions and fare estimates.</p>
+        </a>
+        <a class="feat-card" href="/fare">
+          <h3>Fare Calculator</h3>
+          <p>Quickly estimate bus and metro fares before you board.</p>
+        </a>
+        <a class="feat-card" href="/ai">
+          <h3>Bilingual AI Assistant</h3>
+          <p>Ask route questions naturally in English or Bangla.</p>
+        </a>
+        <a class="feat-card" href="/travel-guides/bangladesh-travel-guide/">
+          <h3>Bangladesh Travel Guide</h3>
+          <p>Essential international guide to destinations, transport &amp; offline PWA.</p>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta-banner">
+          <h2>Ready to Plan Your Next Journey?</h2>
+          <p>Open the full interactive KoyJabo web app to search routes, check fares and explore Bangladesh.</p>
+          <a class="btn btn-primary" href="/">Open KoyJabo App</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>KoyJabo (কই যাবো) — Bangladesh Transport &amp; Travel Discovery</div>
+      <nav class="footer-langs" aria-label="Language">
+        <a href="/en/" hreflang="en" aria-current="page">English</a>
+        <a href="/bn/" hreflang="bn">বাংলা</a>
+        <a href="/hi/" hreflang="hi">हिन्दी</a>
+        <a href="/ja/" hreflang="ja">日本語</a>
+        <a href="/ko/" hreflang="ko">한국어</a>
+        <a href="/zh/" hreflang="zh">中文</a>
+        <a href="/fr/" hreflang="fr">Français</a>
+        <a href="/de/" hreflang="de">Deutsch</a>
+        <a href="/es/" hreflang="es">Español</a>
+        <a href="/ar/" hreflang="ar">العربية</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

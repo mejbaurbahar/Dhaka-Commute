@@ -103,24 +103,28 @@
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag() { dataLayer.push(arguments); }
-    // Initialize Google Consent Mode v2 (required for Google AdSense + GA4 compliance & revenue attribution)
-    // GitHub Pages ignores public/_headers, so X-Frame-Options never applies: refuse to run inside someone else's frame.
+    // Conservative Consent Mode v2 default: all optional storage denied until explicit user choice.
     try { if (window.top !== window.self) window.top.location.href = window.self.location.href; } catch (e) { document.documentElement.innerHTML = ''; }
-    // EEA, UK and Switzerland start with everything denied (no consent banner exists yet, so ads there stay non-personalised).
     gtag('consent', 'default', {
-      'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied', 'analytics_storage': 'denied',
-      'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']
-    });
-    gtag('consent', 'default', {
-      'ad_storage': 'granted',
-      'ad_user_data': 'granted',
-      'ad_personalization': 'granted',
-      'analytics_storage': 'granted',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'analytics_storage': 'denied',
       'functionality_storage': 'granted',
-      'personalization_storage': 'granted',
       'security_storage': 'granted',
       'wait_for_update': 500
     });
+    try {
+      var _kjSavedConsent = JSON.parse(localStorage.getItem('kj_consent_v1') || 'null');
+      if (_kjSavedConsent && typeof _kjSavedConsent === 'object') {
+        gtag('consent', 'update', {
+          'ad_storage': _kjSavedConsent.ad_storage === 'granted' ? 'granted' : 'denied',
+          'ad_user_data': _kjSavedConsent.ad_user_data === 'granted' ? 'granted' : 'denied',
+          'ad_personalization': _kjSavedConsent.ad_personalization === 'granted' ? 'granted' : 'denied',
+          'analytics_storage': _kjSavedConsent.analytics_storage === 'granted' ? 'granted' : 'denied'
+        });
+      }
+    } catch (e) {}
     gtag('js', new Date());
     gtag('config', 'G-7L601M5G9R', {
       send_page_view: true,
@@ -129,6 +133,7 @@
     });
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7L601M5G9R"></script>
+  <script defer src="/consent-manager.js"></script>
 
   <!-- Google Play App Indexing & Deep Link Attribution -->
   <meta name="google-play-app" content="app-id=com.koyjabo.app" />
@@ -147,18 +152,68 @@
   <meta property="fb:pages" content="857945850742920" />
   <meta property="fb:app_id" content="857945850742920" />
 
-  <!-- Meta Pixel Code (KoyJabo Pixel ID: 857945850742920) -->
+  <!-- Meta Pixel Code (KoyJabo Pixel ID: 857945850742920) — gated behind ad_storage consent -->
   <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '857945850742920');
-    fbq('track', 'PageView');
+    (function () {
+      var PIXEL_ID = '857945850742920';
+      function readAdConsent() {
+        try {
+          var raw = localStorage.getItem('kj_consent_v1');
+          if (!raw) return false;
+          var parsed = JSON.parse(raw);
+          return !!(parsed && parsed.ad_storage === 'granted');
+        } catch (e) {
+          return false;
+        }
+      }
+      function loadAndInitMetaPixel() {
+        if (window.__kjMetaPixelInit) {
+          if (typeof window.fbq === 'function') {
+            window.fbq('consent', 'grant');
+            window.__kjMetaPixelRevoked = false;
+            if (!window.__kjMetaPixelPageViewSent) {
+              window.fbq('track', 'PageView');
+              window.__kjMetaPixelPageViewSent = true;
+            }
+          }
+          return;
+        }
+        window.__kjMetaPixelInit = true;
+        window.__kjMetaPixelRevoked = false;
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        window.fbq('consent', 'grant');
+        window.fbq('init', PIXEL_ID);
+        window.fbq('track', 'PageView');
+        window.__kjMetaPixelPageViewSent = true;
+      }
+      function revokeMetaPixel() {
+        window.__kjMetaPixelRevoked = true;
+        if (typeof window.fbq === 'function') {
+          window.fbq('consent', 'revoke');
+        }
+      }
+      window.__kjSyncMetaPixel = function (granted) {
+        if (granted) loadAndInitMetaPixel();
+        else revokeMetaPixel();
+      };
+      if (readAdConsent()) {
+        loadAndInitMetaPixel();
+      }
+      if (!window.__kjMetaConsentListener) {
+        window.__kjMetaConsentListener = true;
+        window.addEventListener('koyjabo:consent-changed', function (e) {
+          var detail = e && e.detail ? e.detail : null;
+          window.__kjSyncMetaPixel(!!(detail && detail.ad_storage === 'granted'));
+        });
+      }
+    })();
   </script>
   <!-- End Meta Pixel Code -->
 
@@ -850,7 +905,7 @@
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-NNR2RDVF');</script>
   <!-- End Google Tag Manager -->
-    <script type="module" crossorigin src="/assets/index-V0xkhJVr.js"></script>
+    <script type="module" crossorigin src="/assets/index-Dbjh2jTX.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/train-data-Bx-6-b--.js">
     <link rel="modulepreload" crossorigin href="/assets/intercity-data-DACkzhKD.js">
     <link rel="modulepreload" crossorigin href="/assets/ai-service-BirNx2Va.js">
@@ -861,7 +916,7 @@
     <link rel="modulepreload" crossorigin href="/assets/lucide-Dp2XAerj.js">
     <link rel="stylesheet" crossorigin href="/assets/leaflet-Dgihpmma.css">
     <link rel="stylesheet" crossorigin href="/assets/vendor-B-YMMjus.css">
-    <link rel="stylesheet" crossorigin href="/assets/index-Dcm6mWcP.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-djzVTDPD.css">
   <link rel="manifest" href="/manifest.webmanifest">  <meta name="ai-summary" content="Advertise with KoyJabo to reach Bangladesh commuters and travelers searching for Dhaka bus routes, metro, train and intercity travel." />
   <meta name="ai-content-type" content="website" />
   <link rel="alternate" type="text/markdown" href="https://koyjabo.com/advertise.md" />
