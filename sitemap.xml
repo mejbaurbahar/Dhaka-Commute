@@ -805,7 +805,7 @@
     <priority>0.8</priority>
   </url>
 
-  <!-- Bus Routes (445) -->
+  <!-- Bus Routes (446) -->
   <url>
     <loc>https://koyjabo.com/bus/vip-dtca-6-company/</loc>
     <lastmod>2026-12-21</lastmod>
@@ -838,6 +838,12 @@
   </url>
   <url>
     <loc>https://koyjabo.com/bus/dhaka-chaka-ac-service/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://koyjabo.com/bus/dhaka-chaka-ac-elevated-expressway/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

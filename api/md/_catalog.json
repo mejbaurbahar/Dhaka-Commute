@@ -96,7 +96,7 @@
     "byteSize": 2153,
     "lastModified": "2026-12-21",
     "category": "research",
-    "contentHash": "dca9593129018e42"
+    "contentHash": "38e854a054c4d9cf"
   },
   {
     "path": "/research/index.md",
@@ -107,7 +107,7 @@
     "byteSize": 2153,
     "lastModified": "2026-12-21",
     "category": "research",
-    "contentHash": "dca9593129018e42"
+    "contentHash": "38e854a054c4d9cf"
   },
   {
     "path": "/research/dhaka-bus-statistics.md",
@@ -118,7 +118,7 @@
     "byteSize": 4660,
     "lastModified": "2026-12-21",
     "category": "research",
-    "contentHash": "d2c262fb01a6a79a"
+    "contentHash": "79b474e8654de40a"
   },
   {
     "path": "/research/dhaka-bus-statistics/index.md",
@@ -129,7 +129,7 @@
     "byteSize": 4660,
     "lastModified": "2026-12-21",
     "category": "research",
-    "contentHash": "d2c262fb01a6a79a"
+    "contentHash": "79b474e8654de40a"
   },
   {
     "path": "/research/bangladesh-railway-statistics.md",
@@ -240,6 +240,17 @@
     "lastModified": "2026-12-21",
     "category": "bus",
     "contentHash": "4a7c844ded31c78c"
+  },
+  {
+    "path": "/bus/dhaka-chaka-ac-elevated-expressway.md",
+    "url": "https://koyjabo.com/bus/dhaka-chaka-ac-elevated-expressway",
+    "mdUrl": "https://koyjabo.com/bus/dhaka-chaka-ac-elevated-expressway.md",
+    "title": "Dhaka Chaka AC (Elevated Expressway) Bus Route, Stops & Map — Dhaka Commute",
+    "description": "Complete stop list and route information for Dhaka Chaka AC (Elevated Expressway) (ঢাকা চাকা এসি বাস (এলিভেটেড এক্সপ্রেসওয়ে)) in Dhaka.",
+    "byteSize": 1509,
+    "lastModified": "2026-12-21",
+    "category": "bus",
+    "contentHash": "2b7f8d18a10483d0"
   },
   {
     "path": "/bus/13-no.md",

@@ -45,7 +45,7 @@ Context: 6-coach electric train sets with dedicated women-only coaches.
 Data collected via direct route GPS mapping, BRTA gazette notifications, and operator timetables across all 64 wards of Dhaka.,Only operational bus services with active route permits running as of 2026 are included in this benchmark.,Stop counts reflect distinct designated passenger boarding and dropping points along both directions.
 
 ### 100% — Non-AC Route Dominance
-467 of 467 registered Dhaka bus routes (100%) operate strictly without air conditioning, leaving only 0 routes (0%) with AC options.
+468 of 468 registered Dhaka bus routes (100%) operate strictly without air conditioning, leaving only 0 routes (0%) with AC options.
 Context: Based on active route permits and commuter schedules analyzed across Dhaka Metropolitan Area.
 
 ### 22.5 — Average Stops per Route

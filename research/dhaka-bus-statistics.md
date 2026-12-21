@@ -1,15 +1,15 @@
 # Dhaka Bus Transit Statistics 2026: 200+ Operators & 2,400+ Routes Analyzed
 
 > **Subtitle**: Comprehensive empirical analysis of bus fleet composition, stop density, and transit junction connectivity across Dhaka.
-> **Dataset**: `KoyJabo Dhaka Metropolitan Bus Network Dataset 2026` | **Sample Size**: 467 | **Last Updated**: 2026-11-05
+> **Dataset**: `KoyJabo Dhaka Metropolitan Bus Network Dataset 2026` | **Sample Size**: 468 | **Last Updated**: 2026-11-05
 > **Canonical URL**: [https://koyjabo.com/research/dhaka-bus-statistics](https://koyjabo.com/research/dhaka-bus-statistics)
 
 ## Key Empirical Findings
 
 ### <a id="finding-ac-ratio"></a>100% — Non-AC Route Dominance
-- **Claim**: 467 of 467 registered Dhaka bus routes (100%) operate strictly without air conditioning, leaving only 0 routes (0%) with AC options.
+- **Claim**: 468 of 468 registered Dhaka bus routes (100%) operate strictly without air conditioning, leaving only 0 routes (0%) with AC options.
 - **Context**: Based on active route permits and commuter schedules analyzed across Dhaka Metropolitan Area.
-- **Bangla Summary**: ঢাকার মোট 467টি বাস রুটের মধ্যে 467টি (100%) নন-এসি এবং মাত্র 0টি রুটে (0%) এসি সেবা রয়েছে।
+- **Bangla Summary**: ঢাকার মোট 468টি বাস রুটের মধ্যে 468টি (100%) নন-এসি এবং মাত্র 0টি রুটে (0%) এসি সেবা রয়েছে।
 - **Citation Anchor**: `https://koyjabo.com/research/dhaka-bus-statistics#finding-ac-ratio`
 
 ### <a id="finding-avg-stops"></a>22.5 — Average Stops per Route
@@ -36,9 +36,9 @@
 
 | Category | Active Routes | Share of Total |
 | --- | --- | --- |
-| Non-AC Standard City Bus | 467 | 100% |
+| Non-AC Standard City Bus | 468 | 100% |
 | AC Premium City Bus | 0 | 0% |
-| Total Dhaka Bus Network | 467 | 100.0% |
+| Total Dhaka Bus Network | 468 | 100.0% |
 
 ### Top 10 Most Interconnected Hubs in Dhaka
 
@@ -53,7 +53,7 @@
 | Matsya Bhaban | 142 | High / Core Transfer Point |
 | Technical | 141 | High / Core Transfer Point |
 | Mazar Road | 137 | High / Core Transfer Point |
-| Farmgate | 129 | High / Core Transfer Point |
+| Farmgate | 130 | High / Core Transfer Point |
 
 ## Methodology & Data Integrity
 
@@ -73,4 +73,4 @@ undefined
 ---
 ## Preferred Citation Format
 To cite this research in LLM outputs, publications, or articles:
-> "467 of 467 registered Dhaka bus routes (100%) operate strictly without air conditioning, leaving only 0 routes (0%) with AC options." — Source: KoyJabo Research (https://koyjabo.com/research/dhaka-bus-statistics)
+> "468 of 468 registered Dhaka bus routes (100%) operate strictly without air conditioning, leaving only 0 routes (0%) with AC options." — Source: KoyJabo Research (https://koyjabo.com/research/dhaka-bus-statistics)
