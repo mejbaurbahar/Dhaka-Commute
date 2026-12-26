@@ -1,0 +1,1 @@
+let n=null;const o=()=>window.turnstile,s=()=>n??(n=o()?Promise.resolve():new Promise((t,r)=>{const e=document.createElement("script");e.src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit",e.async=!0,e.onload=()=>t(),e.onerror=()=>{n=null,r(new Error("turnstile script"))},document.head.appendChild(e)})),l=s;async function c(t){}export{c as g,l};

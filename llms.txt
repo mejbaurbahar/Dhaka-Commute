@@ -9,6 +9,7 @@
 - [Intercity Bus Operators](https://koyjabo.com/intercity.md): Nationwide long-distance bus operators, counter phone numbers, routes, and fares.
 - [Freight Truck & Cargo](https://koyjabo.com/truck.md): Nationwide 7-ton to 15-ton truck and covered van hire rates and booking hotline.
 - [Bangladesh Travel & Tourism](https://koyjabo.com/discover.md): Transport travel guides and transit options for top tourist destinations.
+- [Bangladesh Trip Planner](https://koyjabo.com/trip-planner/): Budget-first trip finder. Pick a budget, days and travellers; get destinations with an estimated total cost, a day-by-day plan, weather, and the nearest hospitals, bus stations, ferry terminals and railway stations. Costs are estimates; fares come from KoyJabo data and are for trips from Dhaka.
 - [Transit Fare Calculator](https://koyjabo.com/fare.md): Government-approved fare calculators for buses, trains, and metro.
 
 ## Research & Empirical Transit Datasets
@@ -16,6 +17,12 @@
 - [Dhaka Bus Transit Statistics 2026](https://koyjabo.com/research/dhaka-bus-statistics.md): Statistical analysis of 200+ bus services and 2,400+ stops in Dhaka.
 - [Bangladesh Railway Statistics 2026](https://koyjabo.com/research/bangladesh-railway-statistics.md): Station distribution across 8 divisions and intercity fleet schedules.
 - [Dhaka Metro Rail MRT-6 Benchmark 2026](https://koyjabo.com/research/dhaka-metro-rail-data.md): Operational metrics, 17 stations, 32-minute traversal, and Rapid Pass savings.
+
+## Data Sources & Licences
+- Nearby hospitals, bus stations, ferry terminals, railway stations, bridges and highways: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright). Distances are straight-line, not road distance.
+- Place names and coordinates for extra destinations: Wikidata (CC0) and OpenStreetMap.
+- Weather in the Trip Planner: Open-Meteo.com.
+- Fares and schedules: KoyJabo's own datasets. Trip costs are planning estimates, not official fares or quotes.
 
 ## Machine-Readable API
 - [Markdown API Catalog](https://koyjabo.com/api/md/_catalog.json): Complete catalog of all AI-readable markdown files with byte sizes and content hashes.

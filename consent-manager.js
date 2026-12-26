@@ -150,18 +150,18 @@
     var style = document.createElement('style');
     style.id = 'kj-consent-styles';
     style.textContent = [
-      '#kj-consent-banner{position:fixed;inset-inline:12px;bottom:12px;z-index:10040;max-width:680px;margin-inline:auto;background:#ffffff;color:#0f1f17;border:1px solid #cfe3d8;border-radius:16px;box-shadow:0 16px 40px rgba(10,46,34,.18);padding:16px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Bengali",sans-serif;box-sizing:border-box}',
+      '#kj-consent-banner{position:fixed;inset-inline:12px;bottom:calc(12px + var(--kj-native-ad-h,0px) + env(safe-area-inset-bottom,var(--safe-area-inset-bottom,0px)));z-index:10040;max-width:680px;margin-inline:auto;background:#ffffff;color:#0f1f17;border:1px solid #cfe3d8;border-radius:16px;box-shadow:0 16px 40px rgba(10,46,34,.18);padding:16px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Bengali",sans-serif;box-sizing:border-box}',
       '#kj-consent-banner[hidden],#kj-consent-modal[hidden]{display:none!important}',
       '#kj-consent-banner *{box-sizing:border-box}',
       '.kj-cb-title{margin:0 0 6px;font-size:15px;font-weight:800;color:#0f1f17}',
       '.kj-cb-desc{margin:0 0 12px;font-size:13px;line-height:1.5;color:#3f5549}',
       '.kj-cb-desc a{color:#084f34;font-weight:600;text-decoration:underline}',
       '.kj-cb-actions{display:flex;flex-wrap:wrap;gap:8px}',
-      '.kj-c-btn{min-height:38px;padding:8px 14px;border-radius:10px;font-size:13px;font-weight:700;cursor:pointer;border:1px solid #cfe3d8;background:#f4f8f6;color:#0f1f17}',
+      '.kj-c-btn{min-height:44px;padding:8px 14px;border-radius:10px;font-size:13px;font-weight:700;cursor:pointer;border:1px solid #cfe3d8;background:#f4f8f6;color:#0f1f17}',
       '.kj-c-btn:focus-visible{outline:3px solid #0c6b47;outline-offset:2px}',
       '.kj-c-btn-primary{background:#0c6b47;color:#ffffff;border-color:#0c6b47}',
       '.kj-c-btn-primary:hover{background:#084f34}',
-      '#kj-consent-modal{position:fixed;inset:0;z-index:10050;background:rgba(10,25,18,.62);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;padding:16px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Bengali",sans-serif}',
+      '#kj-consent-modal{position:fixed;inset:0;z-index:10050;background:rgba(10,25,18,.62);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;padding:16px;padding-bottom:calc(16px + env(safe-area-inset-bottom,var(--safe-area-inset-bottom,0px)));font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Bengali",sans-serif}',
       '.kj-cm-card{width:100%;max-width:540px;max-height:90vh;overflow-y:auto;background:#ffffff;color:#0f1f17;border-radius:18px;border:1px solid #cfe3d8;padding:20px;box-shadow:0 24px 60px rgba(0,0,0,.28)}',
       '.kj-cm-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}',
       '.kj-cm-head h2{margin:0;font-size:18px;font-weight:800}',
@@ -188,6 +188,7 @@
     if (bannerEl) bannerEl.hidden = false;
   }
 
+  var prefOpener = null; // element to refocus when the preferences dialog closes
   function openPreferences() {
     if (!modalEl) buildUi();
     var current = readConsent() || DEFAULT_STATE;
@@ -196,6 +197,7 @@
       var cb = document.getElementById('kj-cm-' + fields[i]);
       if (cb) cb.checked = current[fields[i]] === 'granted';
     }
+    prefOpener = document.activeElement;
     modalEl.hidden = false;
     var closeBtn = document.getElementById('kj-consent-close');
     if (closeBtn) closeBtn.focus();
@@ -203,6 +205,8 @@
 
   function closePreferences() {
     if (modalEl) modalEl.hidden = true;
+    if (prefOpener && prefOpener.focus) prefOpener.focus();
+    prefOpener = null;
   }
 
   function buildUi() {
@@ -295,7 +299,17 @@
       if (e.target === modalEl) closePreferences();
     });
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && modalEl && !modalEl.hidden) closePreferences();
+      if (!modalEl || modalEl.hidden) return;
+      // stopPropagation: the app's window-level Escape = "go back" must not also fire
+      if (e.key === 'Escape') { e.stopPropagation(); closePreferences(); return; }
+      if (e.key !== 'Tab') return;
+      // keep Tab / Shift+Tab inside the modal dialog
+      var f = Array.prototype.filter.call(modalEl.querySelectorAll('button,input,a[href]'), function (x) { return x.offsetWidth > 0; });
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (!modalEl.contains(document.activeElement)) { e.preventDefault(); first.focus(); }
+      else if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     });
   }
 

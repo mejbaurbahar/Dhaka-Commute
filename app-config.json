@@ -1,0 +1,6 @@
+{
+  "_readme": "Public, identifier-free fallback for remote flags. Mirror console changes (maintenance_mode, announcement, show_ads) here. Never put secrets in this file.",
+  "maintenance_mode": false,
+  "announcement": "",
+  "show_ads": "default"
+}

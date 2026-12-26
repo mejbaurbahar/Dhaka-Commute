@@ -4,7 +4,9 @@
     "namespace": "android_app",
     "package_name": "com.koyjabo.app",
     "sha256_cert_fingerprints": [
-      "FC:5A:45:E4:E8:C6:CA:3B:ED:FB:A2:85:41:9A:7C:79:23:D3:DF:9A:0A:95:A2:F2:7F:91:E4:CB:8A:59:FD:1E"
+      "FC:5A:45:E4:E8:C6:CA:3B:ED:FB:A2:85:41:9A:7C:79:23:D3:DF:9A:0A:95:A2:F2:7F:91:E4:CB:8A:59:FD:1E",
+      "70:64:CC:70:DC:9B:58:64:41:98:78:F8:F9:18:65:1A:CC:78:95:E5:8C:A4:A9:CF:48:60:9A:85:AC:53:FD:05",
+      "91:DF:68:E2:5B:D8:3A:E4:37:68:16:27:CE:D0:4B:B7:D7:49:CE:09:7C:2E:BC:44:AA:13:B2:DD:82:DE:09:8C"
     ]
   }
 }]

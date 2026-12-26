@@ -126,11 +126,73 @@
         });
       }
     } catch (e) {}
+    // GA4 is NOT configured until analytics consent (Round 6). gtag.js stays loaded because it carries the
+    // Consent Mode state to AdSense, but with no GA4 property configured it sends no GA4 hits, no client ID,
+    // not even cookieless pings. (`ga-disable-<id>` alone proved unreliable on-device: ads-only still sent hits.)
+    // On withdrawal the disable flag + consent 'denied' stop further hits. Switching back to cookieless pings
+    // (Option A) = call kjGaConfigure() unconditionally.
+    var _kjGaConfigured = false;
+    // Round 15: the GTM container is never a static tag. It is requested only from here, i.e. after analytics
+    // consent (website and Android). On Android (window.__kjGateGoogleTags, set by the build) gtag.js is loaded here
+    // too; on the website gtag.js stays a static tag because it carries the Consent Mode state to AdSense.
+    /*KJ_GATE_GOOGLE_TAGS*/
+    var _kjTagsLoaded = false;
+    function kjLoadGoogleTags() {
+      if (_kjTagsLoaded) return;
+      _kjTagsLoaded = true;
+      if (window.__kjGateGoogleTags) {
+        var g = document.createElement('script'); g.async = true;
+        g.src = 'https://www.googletagmanager.com/gtag/js?id=G-7L601M5G9R'; document.head.appendChild(g);
+      }
+      window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+      var m = document.createElement('script'); m.async = true;
+      m.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-NNR2RDVF'; document.head.appendChild(m);
+    }
+    function kjGaConfigure() {
+      if (_kjGaConfigured) return;
+      _kjGaConfigured = true;
+      kjLoadGoogleTags();
+      window['ga-disable-G-7L601M5G9R'] = false;
+      var cfg = {
+        send_page_view: true,
+        cookie_flags: 'SameSite=None;Secure',
+        google_ad_client: 'ca-pub-8425219156685369'
+      };
+      if (typeof kjIsInternalTraffic === 'function' && kjIsInternalTraffic()) cfg.traffic_type = 'internal'; // matches the GA4 "Internal Traffic" data filter
+      gtag('config', 'G-7L601M5G9R', cfg);
+    }
+    // kj-web-only:start (removed from the Android build: the app never sends internal-traffic tags)
+    // Development/test hosts only. NOT plain "localhost": the Android app's WebView is served from https://localhost
+    // and is real customer traffic, so localhost counts only when it is clearly not the Capacitor/WebView app.
+    function kjIsInternalTraffic() {
+      var h = location.hostname;
+      if (h === '127.0.0.1' || h === 'dev.koyjabo.com' || /\.local$/.test(h) || /^(10|192\.168)\./.test(h)) return true;
+      return h === 'localhost' && !window.Capacitor && !/; wv\)/.test(navigator.userAgent);
+    }
+    // kj-web-only:end
     gtag('js', new Date());
-    gtag('config', 'G-7L601M5G9R', {
-      send_page_view: true,
-      cookie_flags: 'SameSite=None;Secure',
-      google_ad_client: 'ca-pub-8425219156685369'
+    var _kjGaOn = false;
+    try { _kjGaOn = !!_kjSavedConsent && _kjSavedConsent.analytics_storage === 'granted'; } catch (e) {}
+    window['ga-disable-G-7L601M5G9R'] = !_kjGaOn;
+    // Delete GA cookies (_ga, _ga_<id>, _gid, _gat*) for every domain level; used on withdrawal and on load without consent.
+    function kjClearGaCookies() {
+      try {
+        var host = location.hostname, parts = host.split('.'), doms = [host, '.' + host];
+        if (parts.length > 2) doms.push('.' + parts.slice(-2).join('.'));
+        document.cookie.split(';').forEach(function (c) {
+          var name = c.split('=')[0].trim();
+          if (!/^(_ga(_.*)?|_gid|_gat.*)$/.test(name)) return;
+          [''].concat(doms.map(function (d) { return ';domain=' + d; })).forEach(function (d) {
+            document.cookie = name + '=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/' + d + ';SameSite=None;Secure';
+          });
+        });
+      } catch (e) {}
+    }
+    if (_kjGaOn) kjGaConfigure(); else kjClearGaCookies();
+    window.addEventListener('koyjabo:consent-changed', function (ev) {
+      var on = !!(ev && ev.detail && ev.detail.analytics_storage === 'granted');
+      window['ga-disable-G-7L601M5G9R'] = !on;
+      if (on) kjGaConfigure(); else kjClearGaCookies();
     });
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7L601M5G9R"></script>
@@ -168,6 +230,9 @@
         }
       }
       function loadAndInitMetaPixel() {
+        // Round 9: the Meta Pixel never runs inside the Android app (also hard-stripped at build time).
+        if (window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform()) return;
+        if (window.location.protocol === 'capacitor:') return;
         if (window.__kjMetaPixelInit) {
           if (typeof window.fbq === 'function') {
             window.fbq('consent', 'grant');
@@ -234,17 +299,6 @@
 
   <!-- Canonical & Hreflang — one localized landing page per UI language -->
   <link rel="canonical" href="https://koyjabo.com/bus/tetulia/" />
-  <link rel="alternate" hreflang="bn" href="https://koyjabo.com/bn/" />
-  <link rel="alternate" hreflang="en" href="https://koyjabo.com/en/" />
-  <link rel="alternate" hreflang="hi" href="https://koyjabo.com/hi/" />
-  <link rel="alternate" hreflang="ja" href="https://koyjabo.com/ja/" />
-  <link rel="alternate" hreflang="ko" href="https://koyjabo.com/ko/" />
-  <link rel="alternate" hreflang="zh" href="https://koyjabo.com/zh/" />
-  <link rel="alternate" hreflang="fr" href="https://koyjabo.com/fr/" />
-  <link rel="alternate" hreflang="de" href="https://koyjabo.com/de/" />
-  <link rel="alternate" hreflang="es" href="https://koyjabo.com/es/" />
-  <link rel="alternate" hreflang="ar" href="https://koyjabo.com/ar/" />
-  <link rel="alternate" hreflang="x-default" href="https://koyjabo.com/" />
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website" />
@@ -877,9 +931,11 @@
     /* Accessible Skip to Content Link (WCAG 2.4.1 Bypass Blocks) */
     .kj-skip-link {
       position: fixed;
-      top: -100px;
+      top: 0;
       left: 50%;
-      transform: translateX(-50%);
+      /* hidden by its own height so large system fonts (taller, wrapped link) never peek into view */
+      transform: translate(-50%, -150%);
+      max-width: 90vw;
       background: #00d26a;
       color: #05060b !important;
       padding: 12px 24px;
@@ -890,34 +946,27 @@
       border-radius: 0 0 12px 12px;
       box-shadow: 0 8px 30px rgba(0, 210, 106, 0.5);
       z-index: 1000000;
-      transition: top 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
       outline: none;
       border: 2px solid #ffffff;
     }
     .kj-skip-link:focus, .kj-skip-link:focus-visible {
-      top: 0;
+      transform: translate(-50%, 0);
     }
   </style>
 
-  <!-- Google Tag Manager -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-NNR2RDVF');</script>
-  <!-- End Google Tag Manager -->
-    <script type="module" crossorigin src="/assets/index-CyKELYiX.js"></script>
+  <!-- Google Tag Manager is intentionally NOT a static tag: it is injected by kjLoadGoogleTags() only after analytics consent. -->
+    <script type="module" crossorigin src="/assets/index-CXmBd4x2.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/train-data-YAkirWWq.js">
-    <link rel="modulepreload" crossorigin href="/assets/intercity-data-DpsDwHUd.js">
-    <link rel="modulepreload" crossorigin href="/assets/ai-service-ODXas2uP.js">
+    <link rel="modulepreload" crossorigin href="/assets/intercity-data-BW-rLUtr.js">
+    <link rel="modulepreload" crossorigin href="/assets/ai-service-CvZbZagw.js">
     <link rel="modulepreload" crossorigin href="/assets/leaflet-BdVKSRIn.js">
     <link rel="modulepreload" crossorigin href="/assets/react-USqSMMEU.js">
-    <link rel="modulepreload" crossorigin href="/assets/vendor-CV5sodbO.js">
-    <link rel="modulepreload" crossorigin href="/assets/react-dom-BAw0R4zs.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-CRaRQ4vW.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-dom-Cz55FhGx.js">
     <link rel="modulepreload" crossorigin href="/assets/lucide-DJudQ3HX.js">
     <link rel="stylesheet" crossorigin href="/assets/leaflet-Dgihpmma.css">
-    <link rel="stylesheet" crossorigin href="/assets/vendor-B-YMMjus.css">
-    <link rel="stylesheet" crossorigin href="/assets/index-CLY2FSdH.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-QEnNB-To.css">
   <link rel="manifest" href="/manifest.webmanifest">  <meta name="ai-summary" content="Tetulia bus route from Shia Masjid to Abdullahpur. See stops, approx fare ৳30, route map and live location in Bengali and English on KoyJabo." />
   <meta name="ai-content-type" content="reference" />
   <link rel="alternate" type="text/markdown" href="https://koyjabo.com/bus/tetulia.md" />
@@ -930,15 +979,9 @@
   <!-- Accessible Skip to Content Link for keyboard & screen reader navigation -->
   <a href="#main-content" class="kj-skip-link">Skip to content / সরাসরি মূল কনটেন্টে যান</a>
 
-  <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NNR2RDVF"
-  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
+  <!-- No GTM noscript iframe: no-JS visitors cannot give analytics consent. -->
 
-  <!-- Meta Pixel (noscript) -->
-  <noscript><img height="1" width="1" style="display:none"
-  src="https://www.facebook.com/tr?id=857945850742920&ev=PageView&noscript=1" alt="" /></noscript>
-  <!-- End Meta Pixel (noscript) -->
+  <!-- Meta Pixel noscript fallback removed: it fired without consent, and no-JS visitors cannot consent. -->
 
   <div id="kj-splash" role="status" aria-live="polite">
     <div class="kj-splash-col">
@@ -997,8 +1040,8 @@
       </div>
 
       <!-- Question-style headings for AEO -->
-      <h1 style="font-size: 2.5rem; margin-bottom: 20px; color: #006a4e;">কই যাবো - ঢাকার স্মার্ট বাস রুট ফাইন্ডার
-        (Dhaka Bus Route Finder)</h1>
+      <h2 style="font-size: 2.5rem; margin-bottom: 20px; color: #006a4e;">কই যাবো - ঢাকার স্মার্ট বাস রুট ফাইন্ডার
+        (Dhaka Bus Route Finder)</h2>
 
       <section style="margin-bottom: 30px;">
         <h2 style="font-size: 1.8rem; margin-bottom: 15px; color: #004d38;">What is KoyJabo and how does it help with transport in Dhaka and Bangladesh?</h2>
@@ -1128,11 +1171,63 @@
   <script>
     (function () {
       var SCRIPTS = [
-        // GA4 removed here — now handled by GTM (GTM-NNR2RDVF) in head
+        // GA4 and GTM are consent-gated: see kjLoadGoogleTags() in the head
         { src: 'https://fundingchoicesmessages.google.com/i/pub-8425219156685369?ers=1' },
-        { src: 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8425219156685369', crossOrigin: 'anonymous' },
-        { src: 'https://shop.daamdekhi.com/aeo/tag.js', dataset: { site: 'MVZPpZlR' } }
+        { src: 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8425219156685369', crossOrigin: 'anonymous' }
       ];
+      // Leadstore (daamdekhi) tag sets a persistent visitor id + device fingerprint, so it
+      // loads only after analytics consent (kj_consent_v1), now or when granted later.
+      var leadstoreLoaded = false;
+      var analyticsGranted = function () {
+        var c = null;
+        try { c = JSON.parse(localStorage.getItem('kj_consent_v1') || 'null'); } catch (e) {}
+        return !!c && c.analytics_storage === 'granted';
+      };
+      // The tag has no off switch, so once it is running we fence it: while analytics consent is not
+      // granted, its collector calls (beacon/fetch/pixel) and its lsx_* id writes are dropped. The
+      // guard only matches the Leadstore hosts and lsx_ keys; it re-reads consent on every call, so
+      // granting again re-enables it and revoking silences it immediately (no reload needed).
+      var guardLeadstore = function () {
+        var isLs = function (u) { return /^https?:\/\/(tag\.leadstore\.xyz|shop\.daamdekhi\.com)\//.test(String(u && u.url || u)); };
+        try {
+          var sb = navigator.sendBeacon && navigator.sendBeacon.bind(navigator);
+          if (sb) navigator.sendBeacon = function (u, d) { return !analyticsGranted() && isLs(u) ? true : sb(u, d); };
+          var f = window.fetch;
+          if (f) window.fetch = function (u, o) {
+            if (!analyticsGranted() && isLs(u)) return Promise.resolve(new Response(null, { status: 204 }));
+            return f.apply(this, arguments);
+          };
+          var d = Object.getOwnPropertyDescriptor(HTMLImageElement.prototype, 'src');
+          if (d && d.set) Object.defineProperty(HTMLImageElement.prototype, 'src', {
+            configurable: true, enumerable: d.enumerable, get: d.get,
+            set: function (v) { if (!analyticsGranted() && isLs(v)) return; d.set.call(this, v); }
+          });
+          var si = Storage.prototype.setItem;
+          Storage.prototype.setItem = function (k, v) {
+            if (!analyticsGranted() && /^lsx_/.test(String(k))) return;
+            return si.call(this, k, v);
+          };
+        } catch (e) { /* if fencing fails the tag still only loads after consent */ }
+      };
+      var clearLeadstoreIds = function () {
+        try { ['lsx_vid', 'lsx_src'].forEach(function (k) { localStorage.removeItem(k); }); } catch (e) {}
+        try { ['lsx_tid', 'lsx_src'].forEach(function (k) { sessionStorage.removeItem(k); }); } catch (e) {}
+      };
+      var loadLeadstore = function () {
+        if (!analyticsGranted()) { if (leadstoreLoaded) clearLeadstoreIds(); return; }
+        if (leadstoreLoaded) return;
+        leadstoreLoaded = true;
+        guardLeadstore();
+        var t = document.createElement('script');
+        t.async = true;
+        t.setAttribute('data-site', 'MVZPpZlR');
+        t.src = 'https://shop.daamdekhi.com/aeo/tag.js';
+        document.body.appendChild(t);
+        var px = new Image(1, 1);
+        px.referrerPolicy = 'no-referrer';
+        px.src = 'https://shop.daamdekhi.com/aeo/tag/collect.gif?site=MVZPpZlR';
+      };
+      window.addEventListener('koyjabo:consent-changed', loadLeadstore);
       var loaded = false;
       var loadAll = function () {
         if (loaded) return;
@@ -1150,6 +1245,7 @@
           el.src = s.src;
           document.body.appendChild(el);
         });
+        loadLeadstore();
       };
       if ('requestIdleCallback' in window) {
         window.requestIdleCallback(loadAll, { timeout: 3000 });
@@ -1158,7 +1254,6 @@
       }
     })();
   </script>
-  <img src="https://shop.daamdekhi.com/aeo/tag/collect.gif?site=MVZPpZlR" height="1" width="1" alt="" style="display:none;" referrerpolicy="no-referrer" />
 
   <!-- Messenger Chat Plugin — Koy Jabo Page (web only; skipped in Capacitor app) -->
   <script>
@@ -1170,14 +1265,21 @@
       window.fbAsyncInit = function () {
         FB.init({ xfbml: true, version: 'v22.0' });
       };
-      (function (d, s, id) {
-        var js, fjs = d.getElementsByTagName(s)[0];
-        if (d.getElementById(id)) return;
-        js = d.createElement(s); js.id = id;
-        js.src = 'https://connect.facebook.net/en_US/sdk/xfbml.customerchat.js';
-        js.async = true;
-        fjs.parentNode.insertBefore(js, fjs);
-      })(document, 'script', 'facebook-jssdk');
+      // Round 6: Meta's SDK sees the visitor's IP/browser on load, so it starts only after ad_storage consent
+      // (same gate as the Meta Pixel). Visitors who decline do not get the chat bubble until they accept.
+      function kjLoadMessenger() {
+        (function (d, s, id) {
+          var js, fjs = d.getElementsByTagName(s)[0];
+          if (d.getElementById(id)) return;
+          js = d.createElement(s); js.id = id;
+          js.src = 'https://connect.facebook.net/en_US/sdk/xfbml.customerchat.js';
+          js.async = true;
+          fjs.parentNode.insertBefore(js, fjs);
+        })(document, 'script', 'facebook-jssdk');
+      }
+      function kjAdsGranted(c) { return !!c && c.ad_storage === 'granted'; }
+      try { if (kjAdsGranted(JSON.parse(localStorage.getItem('kj_consent_v1') || 'null'))) kjLoadMessenger(); } catch (e) {}
+      window.addEventListener('koyjabo:consent-changed', function (ev) { if (ev && kjAdsGranted(ev.detail)) kjLoadMessenger(); });
     })();
   </script>
   <div id="fb-root"></div>

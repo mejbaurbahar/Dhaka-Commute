@@ -25,20 +25,18 @@
 /*.ttf
   Cache-Control: public, max-age=31536000, immutable
 
-# Cache CSS for 1 year
-/*.css
-  Cache-Control: public, max-age=31536000, immutable
-
-# Cache JavaScript for 1 year
-/*.js
-  Cache-Control: public, max-age=31536000, immutable
+# NOTE: no blanket /*.css or /*.js immutable rule. Hashed bundles live in /assets/* (immutable above); the unhashed
+# root scripts (sw.js, consent-manager.js, ...) must stay revalidated, and Cloudflare Pages JOINS the values of every
+# matching rule, so an immutable catch-all would also poison them.
 
 # HTML - revalidate frequently
 /*.html
   Cache-Control: public, max-age=0, must-revalidate
 
-# Service Worker - no cache
+# Service Worker - no cache (one path per entry: consecutive path lines attach headers only to the last one)
 /sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+
 /workbox-*.js
   Cache-Control: no-cache, no-store, must-revalidate
 

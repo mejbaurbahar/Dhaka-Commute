@@ -42,10 +42,22 @@
       }
     } catch (e) {}
     gtag('js', new Date());
-    gtag('config', 'G-7L601M5G9R', { send_page_view: true, cookie_flags: 'SameSite=None;Secure' });
-    if (_kjAnalyticsGranted) {
+    // GA4 is configured only after analytics consent (now, or when granted later). Rejecting keeps it disabled.
+    window['ga-disable-G-7L601M5G9R'] = !_kjAnalyticsGranted;
+    var _kjGaDone = false;
+    function kjGaOn() {
+      if (_kjGaDone) return;
+      _kjGaDone = true;
+      window['ga-disable-G-7L601M5G9R'] = false;
+      gtag('config', 'G-7L601M5G9R', { send_page_view: true, cookie_flags: 'SameSite=None;Secure' });
       gtag('event', 'seo_guide_view', { guide_path: "/guides/bangladesh-railway-guide/", guide_lang: "en" });
     }
+    if (_kjAnalyticsGranted) kjGaOn();
+    window.addEventListener('koyjabo:consent-changed', function (ev) {
+      var on = !!(ev && ev.detail && ev.detail.analytics_storage === 'granted');
+      window['ga-disable-G-7L601M5G9R'] = !on;
+      if (on) kjGaOn();
+    });
   </script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7L601M5G9R"></script>
   <script defer src="/consent-manager.js"></script>

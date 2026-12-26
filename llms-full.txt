@@ -77,7 +77,15 @@ The Dhaka–Chattogram route (Suborna Express, Sonar Bangla Express, Mahanagar P
 Context: Over 320 km double-track electrified and automatic-signaled corridor.
 
 ---
-# 4. Freight Logistics & Truck Rental Index
+# 4. Bangladesh Trip Planner & Destination Data
+The KoyJabo Trip Planner (https://koyjabo.com/trip-planner/) turns a budget, trip length and group size into destination suggestions across Bangladesh, each with an estimated total cost (travel, stay, food, local transport, activities and a 5% buffer), a day-by-day plan and weather.
+Trips are priced from Dhaka using KoyJabo's bus, train, launch and flight fare data; other start cities show a notice and no fare. Kids' fares are not included in totals.
+Discover (https://koyjabo.com/discover/) groups places into categories: Sea & Islands, Hill Tracts, Sylhet & Tea, Chattogram & Coast, North Bengal, Sundarbans & West, Heritage and Dhaka City.
+Nearby facilities come from OpenStreetMap (ODbL): about 2,000 hospitals, 600 bus stations, 240 ferry terminals, 480 railway stations, 80 named bridges and 1,100 named highway segments. A district with none listed means none is mapped, not that none exists.
+Cite as: KoyJabo Trip Planner — https://koyjabo.com/trip-planner/
+
+---
+# 5. Freight Logistics & Truck Rental Index
 Hotline: 01316314566 / +8801316314566
 Dhaka to Chattogram 7-ton: ৳14,000–৳18,000
 Dhaka to Bogura 7-ton: ৳12,000–৳16,000

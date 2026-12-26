@@ -33,14 +33,18 @@ Cox's Bazar is the world's longest natural sea beach — 120 km of unbroken coas
 
 ---
 
-## Option 2: Train to Dohazari + Bus
+## Option 2: Direct Train (Dhaka → Cox's Bazar)
 
-A direct Dhaka–Cox's Bazar railway is under construction. For now, the closest option is:
+**How long does it take by train?** About 8 hours 20 minutes to 8 hours 25 minutes for the 423 km direct journey, according to KoyJabo's train data.
 
-1. Train: Dhaka → Chittagong (6–7 hours, ৳300–৳800)
-2. Bus: Chittagong → Cox's Bazar (3 hours, ৳150–৳250)
+| Train | Departs Dhaka | Arrives Cox's Bazar | Journey | Weekly off day |
+|-------|---------------|---------------------|---------|----------------|
+| Coxs Bazar Express (814) | 23:00 | 07:20 | 8h 20m | Monday |
+| Parjotak Express (816) | 06:15 | 14:40 | 8h 25m | Wednesday |
 
-This takes longer total but some travelers prefer the train leg for comfort.
+Fares on both trains: Shuvan ৳474, Shuvan Chair ৳626, Snigdha ৳1,197, AC berth ৳2,394. Check the latest times and seats on the official Bangladesh Railway e-ticket site before you travel.
+
+If you can't get a direct seat, the fallback is Dhaka → Chittagong by train (6–7 hours, ৳300–৳800) and then a bus to Cox's Bazar (3 hours, ৳150–৳250).
 
 ---
 
